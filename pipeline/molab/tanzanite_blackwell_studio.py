@@ -211,7 +211,7 @@ def _(mo):
             "foley_prompt": "Gentle warm liquid chocolate pour into ceramic bowl in a quiet velvet-lined room, ultra-clean soft low-frequency studio foley",
             "sample_urls": [
                 "https://images.unsplash.com/photo-1515037893149-de7f840978e2?auto=format&fit=crop&w=1600&q=92",
-                "https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&w=1600&q=92",
+                "https://images.unsplash.com/photo-1564355808539-22fda35bed7e?auto=format&fit=crop&w=1600&q=92",
             ],
             "shots": [
                 {
@@ -781,8 +781,6 @@ def _(
         _rep = {
             r"\bIslamabad\b": "Isslaama-baad",
             r"\bLahore\b": "Laa-hore",
-            r"\bcouverture\b": "koo-ver-tyoor",
-            r"\bCouverture\b": "Koo-ver-tyoor",
             r"\belaichi\b": "eh-lai-chee",
             r"\bElaichi\b": "Eh-lai-chee",
             r"\bachar\b": "aa-chaar",
@@ -1803,12 +1801,13 @@ def _(
                 "total_frames": len(_master_frames),
             },
             "sota_stack": {
-                "director_vlm": "Qwen/Qwen2.5-VL-7B-Instruct" if enable_vlm_director.value else "preset",
+                "hardware_mode": "BLACKWELL_GPU_ACTIVE" if has_cuda else "CPU_DRY_RUN_NO_GPU_ATTACHED",
+                "director_vlm": ("Qwen/Qwen2.5-VL-7B-Instruct" if (has_cuda and enable_vlm_director.value) else "CPU_SKIPPED"),
                 "vlm_cinematography_note": _vlm_insight,
-                "alpha_matting": f"ZhengPeng7/BiRefNet@2048px (closed_object={_cutout_is_closed}, floating_paste=DISABLED)",
-                "scene_keyframe": _t2i_repo,
-                "video_diffusion": f"{_wan_repo} (flow_shift=5.0, num_frames={_wan_num_frames}, 1:1_cadence)",
-                "super_resolution": "RealESRGAN_x2plus (Spandrel GPU)" if enable_realesrgan.value else "Lanczos4",
+                "alpha_matting": f"ZhengPeng7/BiRefNet@2048px (closed_object={_cutout_is_closed}, floating_paste=DISABLED)" if has_cuda else "CPU_SKIPPED",
+                "scene_keyframe": _t2i_repo if has_cuda else "CPU_SAMPLE_STILLS_ONLY",
+                "video_diffusion": f"{_wan_repo} (flow_shift=5.0, num_frames={_wan_num_frames}, 1:1_cadence)" if has_cuda else "CPU_2D_ZOOM_DRY_RUN",
+                "super_resolution": ("RealESRGAN_x2plus (Spandrel GPU)" if (has_cuda and enable_realesrgan.value) else "Lanczos4_CPU"),
                 "audio_master": _audio_engine_used,
             },
             "shot_telemetry": _eval_telemetry,
@@ -1841,10 +1840,15 @@ def _(
     mo.vstack([
         mo.callout(
             mo.md(
-                f"✅ **Commercial Cinema v4.0 Finished in `{_elapsed}s`!** · **Duration:** `{_total_dur}s` (`{len(_master_frames)}` pure frames @ `{_master_fps}fps`) · **Score:** `{_mean_score}` · **Audio:** `{_audio_engine_used}`\n\n"
-                f"**Qwen2.5-VL Cinematographer Note:** *{_vlm_insight}*"
+                (
+                    f"✅ **Commercial Cinema v4.0 GPU Render Finished in `{_elapsed}s`!**"
+                    if has_cuda
+                    else f"⚠️ **CPU DRY-RUN ONLY (`{_elapsed}s`) — NO GPU WAS ATTACHED!** Attach **NVIDIA RTX Pro 6000 Blackwell** in MoLab's top-right runtime menu to run Qwen-Image 20B, Wan 2.2 A14B, RealESRGAN x2 & ACE-Step!"
+                )
+                + f" · **Duration:** `{_total_dur}s` (`{len(_master_frames)}` frames @ `{_master_fps}fps`) · **Score:** `{_mean_score}` · **Audio:** `{_audio_engine_used}`\n\n"
+                + f"**Qwen2.5-VL Cinematographer Note:** *{_vlm_insight}*"
             ),
-            kind="success",
+            kind="success" if has_cuda else "warn",
         ),
         mo.hstack([_dl_mp4, _dl_zip], justify="start", gap=1.5),
         mo.hstack(

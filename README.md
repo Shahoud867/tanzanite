@@ -1,71 +1,73 @@
-# Tanzanite Studio — AI Cinema & Ad Creative Infrastructure (`v2.0`)
+# Tanzanite Studio — Commercial AI Video & Ad Creative Infrastructure (`v4.0`)
 
+[![Live Storefront](https://img.shields.io/badge/Live_Storefront-GitHub_Pages-111111?style=flat-square)](https://shahoud867.github.io/tanzanite/)
 [![Open in molab](https://molab.marimo.io/molab-shield.svg)](https://molab.marimo.io/)
 
 **Co-Founders:** Shahoud Shahid (CEO) · Saif Shahzad (Production Lead) · Noor Ul Haq (CTO)  
 **Handle:** `@tanzanitestudio.pk` · **Email:** `tanzanitestudio.pk@gmail.com` · **Origin:** FAST-NUCES Islamabad
 
-> **Positioning:** *Ordinary product photos in. Hyper-cinematic video ads out. In 48 hours.*  
-> Done-for-you AI video studio for ambitious food, café, and D2C brands in Pakistan and worldwide—combining **100% real product packaging lock (`BiRefNet` MIT)**, **full `Wan 2.2 14B` motion synthesis on `MoLab` NVIDIA RTX Pro 6000 Blackwell (96 GB VRAM)**, **brand-calibrated `Kokoro-82M` neural narration & 48kHz culinary ASMR**, and **3 tested hooks per pack**.
+> **Positioning:** *Ordinary product photos in. Broadcast-finish vertical films and Meta ad sets out. In 48 hours.*  
+> Done-for-you AI video studio for ambitious food, café, and D2C brands in Pakistan and worldwide—combining **100% real product packaging preservation (`BiRefNet 2K` + `Qwen-Image-Edit`)**, **full `Wan 2.2 I2V-A14B` (`flow_shift=5.0`, `1:1` `24 fps`) + `RealESRGAN_x2plus` on MoLab NVIDIA RTX Pro 6000 Blackwell (`96 GB VRAM`)**, **`ACE-Step 48 kHz` studio music + `Kokoro-82M FP32` narration**, and **3 tested hooks per pack** at **`PKR 0`** infrastructure cost.
 
 ---
 
-## Architecture Overview (`v2.0` Upgrade)
+## Architecture Overview (`v4.0`)
 
 ```text
-c:\dev\Tanzanite\
-├── website/                                     # VisibleAI Dark-Cinema Storefront × Anime.js v4 Motion Engine
-│   ├── index.html                               # Obsidian cinema storefront (48h Scrubber, Bento Proof Lab, 9 Films, PKR/USD)
-│   ├── ops.html                                 # Dark Founders Command Center (35+ Prospects CRM, MoLab Hub, T7/T12 Generators)
-│   ├── styles.css                               # Obsidian void (#050509), frosted glass bento, Instrument Serif + Plus Jakarta
-│   ├── app.js                                   # Anime.js v4: splitText, createTimeline, onScroll, createSpring, createDrawable
-│   └── assets/                                  # 1080×1920 Cinema Engine v2 MP4s, 9:16/4:5/1:1 frosted statics & PDF rate cards
+Tanzanite/
+├── website/                                     # Editorial Monochrome Storefront × Anime.js v4.5.0
+│   ├── index.html                               # Live client storefront (JSON-LD SEO, 9 Films, 3-Hook Switcher, PKR/USD)
+│   ├── ops.html                                 # Founders Ops & CRM Hub (35+ Prospects, T7/T12 Proposal & Invoice)
+│   ├── styles.css & app.js                      # Responsive Swiss grid + bundled anime.esm.min.js (zero lag)
+│   ├── robots.txt & sitemap.xml                 # Search engine crawl & indexing config for GitHub Pages
+│   └── assets/                                  # 1080×1920 Blackwell & Cinema v4 MP4s, progressive posters, PDF rate cards
 ├── pipeline/
-│   ├── molab/tanzanite_blackwell_studio.py      # Reactive Marimo SOTA Studio for MoLab RTX Pro 6000 Blackwell (96 GB VRAM)
-│   ├── cinema_engine.py                         # Filmic S-curve LUT, halation bloom, 35mm grain, frosted backdrop-blur & serif/sans
-│   ├── voice_audio.py                           # Kokoro-82M ONNX neural speech (bf_emma, bf_isabella, af_heart, bm_fable) + 48kHz stereo ASMR
-│   ├── assembler.py                             # Optical laser Before/After wipe, architectural café menus & multi-ratio static ads
-│   ├── evaluator.py                             # 5-dimension VBench / VideoScore automatic take ranker
-│   ├── qa_checker.py                            # 9-point automated QA sign-off + C2PA Content Credentials manifest
-│   ├── preview_generator.py                     # 9s 720p private watermarked prospect concept generator
-│   ├── build_portfolio.py                       # Renders all 9 luxury Reels + 3-hook variants + 45s Showreel + sample preview
-│   └── bootstrap_sota_local.py                  # Downloads Kokoro-82M ONNX weights, OFL editorial fonts & 2K culinary macro plates
-├── server/app.py                                # FastAPI + SQLite live intake & CRM backend
+│   ├── molab/tanzanite_blackwell_studio.py      # 7-Stage SOTA Marimo Studio for MoLab RTX Pro 6000 Blackwell (96 GB)
+│   ├── cinema_engine.py                         # Filmic S-curve LUT, upper-bokeh unobstructed typography, frosted glass pills
+│   ├── voice_audio.py                           # Kokoro-82M neural speech + phonetic lexicon + FFmpeg sidechaincompress -14 LUFS
+│   ├── assembler.py                             # Optical laser Before/After wipe, café menu boards & 9:16/4:5/1:1 static ads
+│   ├── evaluator.py                             # 5-dimension VBench / VideoScore take ranker
+│   ├── qa_checker.py                            # 9-point automated QA sign-off + C2PA provenance manifest
+│   ├── preview_generator.py                     # 9s 720p watermarked prospect concept generator
+│   └── build_portfolio.py                       # Builds all 9 portfolio films, 3 hook variants, 45s showreel & web posters
+├── server/app.py                                # Production-hardened FastAPI + SQLite intake & Founders Ops server
 ├── ops/
-│   ├── MoLab_Blackwell_SOTA_Architecture.md     # Tier-1 MoLab 96GB Blackwell compute & socio-economic audio rules
-│   ├── Tanzanite_CRM_Dashboard.xlsx             # 5-tab Google Sheets-ready CRM workbook w/ live formulas & 9pm standup alerts
-│   ├── Platform_and_Outreach_Kit.md             # Copy-paste social/directory profiles & outreach scripts T1–T15
-│   └── sales_assets/                            # 1-page PKR & USD PDF rate cards + Monthly Client Results Report PDF
-└── tests/test_tanzanite_suite.py                # Automated intake, agent, media-QA, DOM asset & API test suite
+│   ├── MoLab_Blackwell_SOTA_Architecture.md     # Blackwell v4.0 technical spec & socio-economic audio rules
+│   ├── Tanzanite_CRM_Dashboard.xlsx             # 5-tab CRM workbook (35 verified prospects + 9pm standup alerts)
+│   ├── Platform_and_Outreach_Kit.md             # Social profiles & outreach scripts T1–T15
+│   └── sales_assets/                            # 1-page PKR & USD PDF rate cards + sample client results report
+├── docs/                                        # Business dossier, financial model, GTM strategy & WhatsApp pitches
+├── .github/workflows/
+│   ├── deploy-pages.yml                         # Automatic GitHub Pages deployment for ./website
+│   └── ci.yml                                   # Automated Marimo DAG check & pytest suite on push/PR
+└── tests/test_tanzanite_suite.py                # End-to-end intake, agent, QA, API & DOM asset verification suite
 ```
 
 ---
 
 ## Quick Start
 
-### 1. Run Live Studio Website & Ops Hub Locally
-```powershell
-& "C:\Users\shaho\AppData\Local\Programs\Python\Python311\python.exe" -m uvicorn server.app:app --host 127.0.0.1 --port 8765
+### 1. Install Dependencies
+```bash
+python -m pip install -r requirements.txt
 ```
-- **Flagship Website:** `http://127.0.0.1:8765/`
+
+### 2. Run Live Storefront & Founders Ops Hub Locally
+```bash
+python -m uvicorn server.app:app --host 127.0.0.1 --port 8765
+```
+- **Client Storefront:** `http://127.0.0.1:8765/`
 - **Founders Command Center:** `http://127.0.0.1:8765/ops`
+- **Health Check:** `http://127.0.0.1:8765/api/health`
 
-### 2. Run SOTA 96 GB Blackwell Pipeline on MoLab (`molab.marimo.io`) or Locally
-```powershell
-# Validate reactive DAG locally:
-marimo check pipeline\molab\tanzanite_blackwell_studio.py
-
-# Edit locally with PEP 723 sandbox dependencies:
-marimo edit --sandbox pipeline\molab\tanzanite_blackwell_studio.py
+### 3. Run the 96 GB Blackwell SOTA Pipeline on MoLab (`molab.marimo.io`)
+```bash
+# Validate Marimo reactive DAG locally:
+marimo check pipeline/molab/tanzanite_blackwell_studio.py
 ```
-On **[molab.marimo.io](https://molab.marimo.io/)**, mirror this GitHub repo, open `pipeline/molab/tanzanite_blackwell_studio.py`, and attach the **NVIDIA RTX Pro 6000 Blackwell (96 GB VRAM)** via the top-right hardware selector to run full `bfloat16` `BiRefNet` + `FLUX.1` + `Wan 2.2 14B`.
+On **[molab.marimo.io](https://molab.marimo.io/)**, open `pipeline/molab/tanzanite_blackwell_studio.py`, attach the **NVIDIA RTX Pro 6000 Blackwell (96 GB)** GPU, and click **Render Commercial v4.0 Blackwell Master** to run `Qwen2.5-VL-7B` + `BiRefNet 2K` + `Qwen-Image 20B / Qwen-Image-Edit` + `Wan 2.2 I2V-A14B` + `RealESRGAN_x2plus` + `ACE-Step 48kHz` + `Kokoro-82M FP32`.
 
-### 3. Generate a Private 720p Prospect Concept in Seconds
-```powershell
-& "C:\Users\shaho\AppData\Local\Programs\Python\Python311\python.exe" -m pipeline.cli preview `
-  --photo assets\raw_v2\crumbsmith_hero_scene.jpg `
-  --business "Baked Islamabad" `
-  --product "Signature Belgian Fudge Cake" `
-  --offer "WINTER ORDERS · F-7" `
-  --lang english
+### 4. Run Automated Verification
+```bash
+pytest tests -v
 ```

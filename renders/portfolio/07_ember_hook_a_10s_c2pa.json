@@ -1,10 +1,10 @@
 {
   "schema": "https://c2pa.org/specifications/specifications/2.1/",
   "claim_generator": "Tanzanite Studio AI Production Pipeline v1.0",
-  "generated_at": "2026-11-27T19:35:51.906866+00:00",
+  "generated_at": "2026-11-28T10:29:31.615612+00:00",
   "asset": {
     "filename": "07_ember_hook_a_10s.mp4",
-    "sha256": "15ebe1adf9fca1d7f6b1988a9c7e3ba86f1a69580c171a916054c9db481b707a",
+    "sha256": "9f84efaa4cc2f9cc7c6ecdd11fa4ad46d0d6e3398ba4afa53c4e0c3d2c6eab56",
     "brand": "Ember & Elaichi Chai"
   },
   "assertions": [
@@ -34,7 +34,7 @@
         "real_human_likeness_used": false,
         "fake_reviews_used": false,
         "voice_engine": "kokoro-82m:bf_emma",
-        "vbench_composite_score": 0.4739
+        "vbench_composite_score": 0.7334
       }
     }
   ]

@@ -207,15 +207,20 @@ def encode_frames_with_audio(
         "-bufsize", "12M",
         "-pix_fmt", "yuv420p",
         "-movflags", "+faststart",
-        "-metadata", "comment=Tanzanite Studio Cinema Engine v4 (Real Product + AI Scene)",
         str(out_mp4),
     ])
 
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
     assert proc.stdin is not None
     for frame in frames_bgr:
-        proc.stdin.write(frame.tobytes())
-    proc.stdin.close()
+        try:
+            proc.stdin.write(frame.tobytes())
+        except (BrokenPipeError, OSError):
+            break
+    try:
+        proc.stdin.close()
+    except OSError:
+        pass
     _, stderr = proc.communicate()
     if proc.returncode != 0:
         raise RuntimeError(f"FFmpeg failed on {out_mp4}: {stderr.decode('utf-8', errors='ignore')[-500:]}")

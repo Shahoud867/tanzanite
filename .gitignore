@@ -1,9 +1,25 @@
-# Ignore transient upload & job scratch directories while keeping portfolio & templates versioned
+# Python & virtual environments
 __pycache__/
 *.py[cod]
+*$py.class
 .venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets & environment
+.env
+.env.*
+
+# Transient uploads, scratch jobs & local databases
 uploads/
 jobs/
 ops/tanzanite_ops.db
+ops/_unit_test_temp.db
 renders/portfolio/_*
 renders/previews/_*
+
+# Large local MoLab download archives & caches
+exports_molab_v4/
+tanzanite_assets/
+*.zip

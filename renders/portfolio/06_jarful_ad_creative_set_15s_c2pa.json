@@ -1,10 +1,10 @@
 {
   "schema": "https://c2pa.org/specifications/specifications/2.1/",
   "claim_generator": "Tanzanite Studio AI Production Pipeline v1.0",
-  "generated_at": "2026-11-27T19:35:06.126549+00:00",
+  "generated_at": "2026-11-28T10:27:38.240478+00:00",
   "asset": {
     "filename": "06_jarful_ad_creative_set_15s.mp4",
-    "sha256": "4a365c030ccef0749d0c40155cb6909f5915226d8d1979031ae9dba3b4db539a",
+    "sha256": "753a5bb60c077ffe2bc061675613da03345318c58d3f8d8ee5e5ab10339ef0c1",
     "brand": "Jarful Achar Co."
   },
   "assertions": [
@@ -34,7 +34,7 @@
         "real_human_likeness_used": false,
         "fake_reviews_used": false,
         "voice_engine": "kokoro-82m:af_heart",
-        "vbench_composite_score": 0.2737
+        "vbench_composite_score": 0.7333
       }
     }
   ]

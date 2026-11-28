@@ -44,8 +44,6 @@ def apply_phonetic_lexicon(text: str) -> tuple[str, list[str]]:
     rules = [
         (r"\bIslamabad\b", "Isslaama-baad", "Islamabad"),
         (r"\bLahore\b", "Laa-hore", "Lahore"),
-        (r"\bcouverture\b", "koo-ver-tyoor", "couverture"),
-        (r"\bCouverture\b", "Koo-ver-tyoor", "Couverture"),
         (r"\belaichi\b", "eh-lai-chee", "elaichi"),
         (r"\bElaichi\b", "Eh-lai-chee", "Elaichi"),
         (r"\bachar\b", "aa-chaar", "achar"),

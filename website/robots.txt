@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /ops
+Disallow: /ops.html
+Disallow: /api/
+
+Sitemap: https://shahoud867.github.io/tanzanite/sitemap.xml

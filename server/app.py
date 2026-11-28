@@ -17,6 +17,7 @@ Zero-cost FastAPI + SQLite + Static Asset Server providing:
 from __future__ import annotations
 import csv
 import json
+import os
 import sqlite3
 import sys
 import uuid
@@ -24,9 +25,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from fastapi import FastAPI, File, Form, HTTPException, UploadFile
+from fastapi import FastAPI, File, Form, HTTPException, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse, HTMLResponse, JSONResponse
+from fastapi.responses import FileResponse, HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
@@ -38,19 +39,34 @@ DB_PATH = ROOT / "ops" / "tanzanite_ops.db"
 CSV_LEADS = ROOT / "ops" / "csv" / "leads_crm.csv"
 UPLOADS_DIR = ROOT / "uploads"
 WEBSITE_DIR = ROOT / "website"
+MAX_UPLOAD_BYTES = 15 * 1024 * 1024
+ALLOWED_IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
 
 app = FastAPI(
     title="Tanzanite Studio API & Operations Hub",
-    version="1.0.0",
+    version="4.0.0",
     description="Backend infrastructure for Tanzanite Studio (AI Video & Ad Creatives for Food & D2C Brands).",
 )
 
+_raw_origins = os.getenv("TANZANITE_ALLOWED_ORIGINS", "*").strip()
+_allowed_origins = ["*"] if _raw_origins == "*" else [o.strip() for o in _raw_origins.split(",") if o.strip()]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
-    allow_methods=["*"],
+    allow_origins=_allowed_origins,
+    allow_methods=["GET", "POST", "PATCH", "OPTIONS"],
     allow_headers=["*"],
 )
+
+
+@app.middleware("http")
+async def add_security_headers(request: Request, call_next: Any) -> Any:
+    response = await call_next(request)
+    response.headers.setdefault("X-Content-Type-Options", "nosniff")
+    response.headers.setdefault("X-Frame-Options", "SAMEORIGIN")
+    response.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
+    response.headers.setdefault("Permissions-Policy", "camera=(), microphone=(), geolocation=()")
+    return response
 
 
 def get_db() -> sqlite3.Connection:
@@ -231,8 +247,13 @@ async def submit_client_brief(
     for up in photos:
         if up and up.filename:
             ext = Path(up.filename).suffix.lower() or ".jpg"
+            if ext not in ALLOWED_IMAGE_EXTS:
+                raise HTTPException(status_code=400, detail=f"Unsupported file type '{ext}'. Upload JPG, PNG, or WEBP.")
+            data = await up.read()
+            if len(data) > MAX_UPLOAD_BYTES:
+                raise HTTPException(status_code=400, detail="Each uploaded image must be under 15 MB.")
             dest = UPLOADS_DIR / f"brief_{uuid.uuid4().hex[:8]}{ext}"
-            dest.write_bytes(await up.read())
+            dest.write_bytes(data)
             saved_paths.append(str(dest))
 
     try:
@@ -402,6 +423,22 @@ Thank you for partnering with Tanzanite Studio!"""
 
 
 # Serve Website Routes
+@app.get("/robots.txt")
+def robots_txt() -> Any:
+    p = WEBSITE_DIR / "robots.txt"
+    if p.exists():
+        return FileResponse(p, media_type="text/plain")
+    raise HTTPException(status_code=404, detail="robots.txt not found")
+
+
+@app.get("/sitemap.xml")
+def sitemap_xml() -> Any:
+    p = WEBSITE_DIR / "sitemap.xml"
+    if p.exists():
+        return FileResponse(p, media_type="application/xml")
+    raise HTTPException(status_code=404, detail="sitemap.xml not found")
+
+
 @app.get("/ops", response_class=HTMLResponse)
 def ops_page() -> Any:
     ops_html = WEBSITE_DIR / "ops.html"
