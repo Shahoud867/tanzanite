@@ -1,0 +1,120 @@
+{
+  "studio": "Tanzanite Studio",
+  "policy": "Every model, voice, font, music bed, and visual asset used in client or portfolio production must permit commercial use. Non-commercial weights are strictly blocked by QA.",
+  "blocked_tools": [
+    {
+      "name": "XTTS-v2",
+      "reason": "Coqui Public Model License (non-commercial) + studio ban on cloning real individuals"
+    },
+    {
+      "name": "MusicGen pretrained weights",
+      "reason": "CC-BY-NC-4.0 non-commercial restriction"
+    },
+    {
+      "name": "MMAudio pretrained checkpoints (hkchengrex/MMAudio)",
+      "reason": "CC-BY-NC-4.0 non-commercial restriction on weights; replaced by ACE-Step (Apache-2.0) and band-limited TangoFlux (Apache-2.0)"
+    },
+    {
+      "name": "gTTS / Robotic Web Translators",
+      "reason": "Banned by Saif's Creative QA Gate — sounds synthetic and damages luxury brand positioning"
+    }
+  ],
+  "compute_tiers": [
+    {
+      "tier": 1,
+      "name": "Marimo MoLab Cloud (molab.marimo.io)",
+      "hardware": "NVIDIA RTX Pro 6000 Blackwell GPU (96 GB VRAM, 125 TFLOPS) + 4 CPUs + 32 GB RAM",
+      "session_limits": "Up to 12 hours continuous runtime (90-min idle timeout), instant startup, GitHub-synced",
+      "cost": "PKR 0 (Free Cloud Tier)"
+    },
+    {
+      "tier": 2,
+      "name": "Kaggle Notebooks Overflow Pool",
+      "hardware": "NVIDIA T4 x2 (30 GB combined VRAM)",
+      "session_limits": "~30h/week per founder = ~90h/week backup pool",
+      "cost": "PKR 0"
+    }
+  ],
+  "approved_assets": [
+    {
+      "id": "wan-2.2-i2v-a14b",
+      "category": "image_to_video_flagship",
+      "name": "Wan 2.2 I2V-A14B Dual-Expert MoE (flow_shift=5.0, 81 native frames @ 24fps on MoLab 96GB Blackwell)",
+      "licence": "Apache-2.0",
+      "commercial_allowed": true,
+      "url": "https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B-Diffusers"
+    },
+    {
+      "id": "qwen-image-and-edit-20b",
+      "category": "keyframe_and_grounded_relighting",
+      "name": "Qwen/Qwen-Image (20B) & Qwen/Qwen-Image-Edit (1:1 Grounded Product Relighting)",
+      "licence": "Apache-2.0",
+      "commercial_allowed": true,
+      "url": "https://huggingface.co/Qwen/Qwen-Image-Edit"
+    },
+    {
+      "id": "birefnet-mit",
+      "category": "high_precision_matting",
+      "name": "BiRefNet (ZhengPeng7/BiRefNet @ 2048px + Border-Integrity Gate)",
+      "licence": "MIT",
+      "commercial_allowed": true,
+      "url": "https://huggingface.co/ZhengPeng7/BiRefNet"
+    },
+    {
+      "id": "realesrgan-x2plus",
+      "category": "gpu_super_resolution",
+      "name": "RealESRGAN_x2plus via Spandrel (720p -> 1440p -> 1080p Supersampling)",
+      "licence": "BSD-3-Clause",
+      "commercial_allowed": true,
+      "url": "https://github.com/xinntao/Real-ESRGAN"
+    },
+    {
+      "id": "acestep-v15-music",
+      "category": "music_foundation_model",
+      "name": "ACE-Step 48kHz Commercial Music Foundation Model + Karplus-Strong Acoustic Hall Score",
+      "licence": "Apache-2.0",
+      "commercial_allowed": true,
+      "url": "https://huggingface.co/ACE-Step/acestep-v15-xl-turbo-diffusers"
+    },
+    {
+      "id": "kokoro-82m-onnx",
+      "category": "tts_editorial_english",
+      "name": "Kokoro-82M v1.0 FP32 / ONNX (bf_emma, bf_isabella, af_heart, bm_fable + Signature Blend)",
+      "licence": "Apache-2.0",
+      "commercial_allowed": true,
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M"
+    },
+    {
+      "id": "chatterbox-multilingual",
+      "category": "tts_expressive_multilingual",
+      "name": "ResembleAI Chatterbox & Chatterbox Multilingual",
+      "licence": "MIT",
+      "commercial_allowed": true,
+      "url": "https://huggingface.co/ResembleAI/chatterbox"
+    },
+    {
+      "id": "tangoflux-foley",
+      "category": "foley_synthesis",
+      "name": "TangoFlux Text-to-Audio Foley (Band-Limited 140Hz-3.6kHz)",
+      "licence": "Apache-2.0",
+      "commercial_allowed": true,
+      "url": "https://huggingface.co/declare-lab/TangoFlux"
+    },
+    {
+      "id": "ofl-editorial-fonts",
+      "category": "typography",
+      "name": "Playfair Display, Plus Jakarta Sans, Space Grotesk",
+      "licence": "SIL Open Font License 1.1",
+      "commercial_allowed": true,
+      "url": "https://fonts.google.com"
+    },
+    {
+      "id": "animejs-v4",
+      "category": "web_motion_engine",
+      "name": "Anime.js v4.5.0 (animate, createTimeline, onScroll, createSpring, splitText, createDraggable, createLayout)",
+      "licence": "MIT",
+      "commercial_allowed": true,
+      "url": "https://animejs.com"
+    }
+  ]
+}

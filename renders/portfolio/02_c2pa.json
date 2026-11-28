@@ -1,0 +1,41 @@
+{
+  "schema": "https://c2pa.org/specifications/specifications/2.1/",
+  "claim_generator": "Tanzanite Studio AI Production Pipeline v1.0",
+  "generated_at": "2026-11-28T10:16:36.896889+00:00",
+  "asset": {
+    "filename": "02_crumbsmith_before_after_10s.mp4",
+    "sha256": "004370b91ff6928bf610ea2b0715960a953deebd36cedcbc4d804e7e23d72afe",
+    "brand": "Crumbsmith Bakery"
+  },
+  "assertions": [
+    {
+      "label": "c2pa.actions",
+      "data": {
+        "actions": [
+          {
+            "action": "c2pa.placed",
+            "description": "Real client/sample product photography & crisp non-AI vector label layer preserved intact.",
+            "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture"
+          },
+          {
+            "action": "c2pa.created",
+            "description": "Background atmosphere, lighting motion, and AI voiceover synthesized under human creative direction.",
+            "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/compositeWithTrainedAlgorithmicMedia"
+          }
+        ]
+      }
+    },
+    {
+      "label": "tanzanite.role_disclosure",
+      "data": {
+        "disclosure_text": "Real product. Scene & voiceover created with AI under human creative QA.",
+        "meta_ai_label_recommended": true,
+        "youtube_synthetic_disclosure_needed": false,
+        "real_human_likeness_used": false,
+        "fake_reviews_used": false,
+        "voice_engine": "pure_asmr_and_music",
+        "vbench_composite_score": 0.3283
+      }
+    }
+  ]
+}

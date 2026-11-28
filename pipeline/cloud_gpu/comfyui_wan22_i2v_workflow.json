@@ -1,0 +1,55 @@
+{
+  "_meta": {
+    "studio": "Tanzanite Studio",
+    "model": "Wan2.2-I2V-5B-FP16 (Apache-2.0)",
+    "rule": "Short 2-4s shots, real product keyframe input, 4 takes per shot, no AI text"
+  },
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "keyframe_with_real_product.png"
+    }
+  },
+  "2": {
+    "class_type": "WanImageToVideoEncode",
+    "inputs": {
+      "width": 720,
+      "height": 1280,
+      "length": 81,
+      "fps": 24,
+      "positive_prompt": "{{wan_prompt}}",
+      "negative_prompt": "{{negative_prompt}}",
+      "image": [
+        "1",
+        0
+      ]
+    }
+  },
+  "3": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 101,
+      "steps": 28,
+      "cfg": 5.0,
+      "sampler_name": "uni_pc",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "latent_image": [
+        "2",
+        0
+      ]
+    }
+  },
+  "4": {
+    "class_type": "VHS_VideoCombine",
+    "inputs": {
+      "frame_rate": 30,
+      "format": "video/h264-mp4",
+      "filename_prefix": "tanzanite_take",
+      "images": [
+        "3",
+        0
+      ]
+    }
+  }
+}

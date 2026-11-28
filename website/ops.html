@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tanzanite Studio — Founders Ops & CRM Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&family=Geist+Mono:wght@400;500&display=swap" />
+  <style>
+    :root {
+      --bg: #F7F6F2; --surface: #FFFFFF; --fg: #0E0D14; --fg-2: #3F3D4D; --mute: #747184;
+      --line: rgba(14,13,20,0.11); --line-2: rgba(14,13,20,0.22); --violet: #5B3DF5; --ok: #0D9488;
+      --sans: "Geist", -apple-system, sans-serif; --mono: "Geist Mono", monospace;
+    }
+    html[data-theme="dark"] {
+      --bg: #0A0A0F; --surface: #14141F; --fg: #EDEBF5; --fg-2: #C5C2D4; --mute: #858296;
+      --line: rgba(237,235,245,0.10); --line-2: rgba(237,235,245,0.20); --violet: #7C3AED;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 100%; max-width: 100%; overflow-x: clip; font-family: var(--sans); background: var(--bg); color: var(--fg); line-height: 1.5; }
+    .mono { font-family: var(--mono); font-size: 11px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--mute); }
+    header {
+      height: 70px; padding: 0 clamp(20px,4vw,56px); border-bottom: 1px solid var(--line);
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      background: var(--bg); position: sticky; top: 0; z-index: 40;
+    }
+    .mark { display: inline-flex; align-items: center; gap: 10px; font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.09em; text-transform: uppercase; color: var(--fg); text-decoration: none; }
+    .mark__o { width: 24px; height: 24px; border-radius: 50%; border: 1.5px solid var(--fg); position: relative; }
+    .mark__o::after { content: ""; position: absolute; left: 50%; top: 50%; width: 7px; height: 7px; margin: -3.5px; border-radius: 50%; background: var(--violet); }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; min-height: 36px; border-radius: 999px;
+      border: 1px solid var(--line-2); background: var(--surface); color: var(--fg); font-family: var(--mono);
+      font-size: 10.5px; letter-spacing: 0.07em; text-transform: uppercase; text-decoration: none; cursor: pointer;
+    }
+    .btn-primary { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+    .btn:hover { border-color: var(--violet); }
+    main { max-width: 1220px; margin: 0 auto; padding: 28px clamp(16px,3.2vw,40px) 64px; }
+    .diag { padding: 16px 20px; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--violet); margin-bottom: 28px; font-size: 14.5px; }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 16px; margin-bottom: 32px; }
+    .kpi { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
+    .kpi .v { font-size: 28px; font-weight: 500; letter-spacing: -0.03em; margin: 6px 0 4px; }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+    .tab { padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line-2); background: transparent; font-family: var(--mono); font-size: 11px; text-transform: uppercase; color: var(--mute); cursor: pointer; }
+    .tab.active { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+    .panel { display: none; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 24px; }
+    .panel.active { display: block; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td { padding: 11px 10px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: middle; }
+    th { font-family: var(--mono); font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--mute); position: sticky; top: 0; background: var(--surface); }
+    select, input { padding: 8px 12px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--bg); color: var(--fg); font: inherit; font-size: 13.5px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px; }
+    pre { background: var(--bg); border: 1px solid var(--line); padding: 16px; border-radius: 14px; white-space: pre-wrap; font-family: var(--mono); font-size: 12px; line-height: 1.65; margin-top: 12px; color: var(--fg); }
+    .pri-A { color: var(--violet); font-family: var(--mono); font-weight: 500; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="mark" href="/">
+      <span class="mark__o"></span>
+      <span>Tanzanite Studio · Ops Hub</span>
+    </a>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <button class="btn" type="button" onclick="const h=document.documentElement;h.setAttribute('data-theme',h.getAttribute('data-theme')==='dark'?'light':'dark')">Theme</button>
+      <a class="btn" href="https://molab.marimo.io/" target="_blank" rel="noopener">MoLab Blackwell 96GB ↗</a>
+      <a class="btn" href="/assets/docs/Tanzanite_Studio_Price_Sheet_PKR.pdf" target="_blank">PKR PDF ↗</a>
+      <a class="btn btn-primary" href="/">← Storefront</a>
+    </div>
+  </header>
+
+  <main>
+    <div id="decisionAlert" class="diag">Loading 9:00 PM standup diagnostics...</div>
+    <div class="kpis" id="kpiGrid"></div>
+
+    <div class="tabs">
+      <button class="tab active" onclick="switchTab('crm', this)">01 · Prospects CRM (35)</button>
+      <button class="tab" onclick="switchTab('tools', this)">02 · Proposal (T7) &amp; Invoice (T12)</button>
+      <button class="tab" onclick="switchTab('molab', this)">03 · MoLab Blackwell SOTA</button>
+      <button class="tab" onclick="switchTab('qa', this)">04 · Portfolio QA (9/9)</button>
+    </div>
+
+    <section id="tab-crm" class="panel active">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px;">
+        <input id="searchLeads" placeholder="Filter business, city, or hook..." oninput="renderLeads()" style="min-width:260px;" />
+        <select id="filterPri" onchange="renderLeads()">
+          <option value="">All Priorities</option>
+          <option value="A">Priority A</option>
+          <option value="B">Priority B</option>
+          <option value="C">Priority C</option>
+        </select>
+        <select id="filterOwner" onchange="renderLeads()">
+          <option value="">All Founders</option>
+          <option value="Shahoud">Shahoud</option>
+          <option value="Saif">Saif</option>
+          <option value="Noor">Noor</option>
+        </select>
+      </div>
+      <div style="overflow-x:auto;max-height:540px;">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th><th>Pri</th><th>Business</th><th>Segment</th><th>City</th><th>Score</th>
+              <th>Owner</th><th>Specific Pitch Hook</th><th>Preview Sent</th><th>Stage</th><th>Value</th>
+            </tr>
+          </thead>
+          <tbody id="leadsBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="tab-tools" class="panel">
+      <div class="grid-2">
+        <div>
+          <span class="mono">Template T7</span>
+          <h3 style="margin:4px 0 12px;font-weight:500;">1-Page Proposal Generator</h3>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <input id="propBiz" value="Baked Islamabad" />
+            <input id="propGoal" value="Drive F-7 & online winter cake and brownie box orders" />
+            <select id="propOffer">
+              <option value="4000|48|Trial Reel (1 AI Film, 10-20s)">Trial Reel — PKR 4,000 (48h)</option>
+              <option value="12000|72|Founding Pilot (3 AI Films + 3 Static Ads)" selected>Founding Pilot — PKR 12,000 (72h)</option>
+              <option value="15000|72|Ad Creative Set (2 Video Ads + 6 Static Ads)">Ad Creative Set — PKR 15,000 (72h)</option>
+              <option value="35000|168|Starter Monthly (8 AI Reels/month)">Starter Monthly — PKR 35,000/mo</option>
+            </select>
+            <button class="btn btn-primary" onclick="buildProposal()" style="width:fit-content;">Generate Proposal →</button>
+          </div>
+          <pre id="propOutput">Select package and generate proposal.</pre>
+        </div>
+
+        <div>
+          <span class="mono">Template T12</span>
+          <h3 style="margin:4px 0 12px;font-weight:500;">Official Invoice (50/50 Payment Gate)</h3>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <input id="invBiz" value="Baked Islamabad" />
+            <input id="invOffer" value="Founding Pilot — 3 AI Films + 3 Static Ads" />
+            <input id="invAmount" type="number" value="12000" />
+            <button class="btn btn-primary" onclick="buildInvoice()" style="width:fit-content;">Issue Invoice →</button>
+          </div>
+          <pre id="invOutput">No work starts before upfront payment (Step 8).</pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-molab" class="panel">
+      <span class="mono">Tier-1 Compute · molab.marimo.io</span>
+      <h3 style="margin:6px 0 10px;font-weight:500;">NVIDIA RTX Pro 6000 Blackwell (96 GB VRAM · 125 TFLOPS)</h3>
+      <pre>Reactive Marimo Studio: pipeline/molab/tanzanite_blackwell_studio.py
+1. BiRefNet (MIT) 2048px real-product matting
+2. FLUX.1-schnell (Apache-2.0) scene synthesis
+3. Wan 2.1 / 2.2 I2V-14B (Apache-2.0) full 14B native bfloat16
+4. Kokoro-82M (Apache-2.0) + Chatterbox (MIT) + TangoFlux (Apache-2.0) foley</pre>
+    </section>
+
+    <section id="tab-qa" class="panel">
+      <div id="qaList">Loading QA telemetry...</div>
+    </section>
+  </main>
+
+  <script>
+    let STATE = { leads: [], kpis: {}, portfolio: {} };
+    const STAGES = ["New","Contacted","Replied","Positive","Meeting","Proposal","Won","Paid","Lost","Later"];
+
+    function switchTab(id, btn) {
+      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+      document.getElementById('tab-' + id).classList.add('active');
+      btn.classList.add('active');
+    }
+
+    async function loadDashboard() {
+      try {
+        const r = await fetch('/api/ops/dashboard');
+        if (!r.ok) throw new Error('Static');
+        STATE = await r.json();
+      } catch (_e) { return; }
+      document.getElementById('decisionAlert').innerHTML = '<span class="mono" style="color:var(--violet);">9:00 PM Standup Rule · </span> ' + (STATE.decision_alerts || []).join(' · ');
+      const k = STATE.kpis;
+      const cards = [
+        ['Prospects', k.total_prospects, 'Target 200'],
+        ['Contacted', k.contacted, '50 / Day'],
+        ['Previews Sent', k.previews_ready_or_sent, 'Target 20'],
+        ['Replies', `${k.replies} (${k.reply_rate_pct}%)`, 'Goal 10%+'],
+        ['Meetings', k.meetings, 'Goal 6'],
+        ['Proposals', k.proposals, 'Goal 5'],
+        ['Paid Deals', k.paid_deals, 'Month-End'],
+        ['Pipeline', `PKR ${(k.pipeline_value_pkr||0).toLocaleString()}`, 'Qualified'],
+      ];
+      document.getElementById('kpiGrid').innerHTML = cards.map(c => `
+        <div class="kpi"><div class="mono">${c[0]}</div><div class="v">${c[1]}</div><div class="mono">${c[2]}</div></div>
+      `).join('');
+      renderLeads();
+      renderQA();
+    }
+
+    function renderLeads() {
+      const q = (document.getElementById('searchLeads').value || '').toLowerCase();
+      const pri = document.getElementById('filterPri').value;
+      const own = document.getElementById('filterOwner').value;
+      const filtered = (STATE.leads || []).filter(l => {
+        if (pri && l.priority !== pri) return false;
+        if (own && l.owner !== own) return false;
+        if (q && !(l.business.toLowerCase().includes(q) || l.city.toLowerCase().includes(q) || (l.note||'').toLowerCase().includes(q))) return false;
+        return true;
+      });
+      document.getElementById('leadsBody').innerHTML = filtered.map(l => `
+        <tr>
+          <td class="mono">#${l.id}</td>
+          <td class="pri-${l.priority}">${l.priority}</td>
+          <td><strong>${l.business}</strong><br><span class="mono">${l.contact}</span></td>
+          <td>${l.segment_group}</td>
+          <td>${l.city}</td>
+          <td class="mono">${l.score}/5</td>
+          <td>${l.owner}</td>
+          <td style="max-width:300px;color:var(--fg-2);">${l.note}</td>
+          <td>
+            <select onchange="patchLead(${l.id}, {preview_sent: this.value})">
+              <option value="Y" ${l.preview_sent==='Y'?'selected':''}>Yes</option>
+              <option value="N" ${l.preview_sent==='N'?'selected':''}>No</option>
+            </select>
+          </td>
+          <td>
+            <select onchange="patchLead(${l.id}, {stage: this.value})">
+              ${STAGES.map(s => `<option value="${s}" ${l.stage===s?'selected':''}>${s}</option>`).join('')}
+            </select>
+          </td>
+          <td class="mono">PKR ${(l.value_pkr||0).toLocaleString()}</td>
+        </tr>
+      `).join('');
+    }
+
+    async function patchLead(id, body) {
+      await fetch('/api/ops/leads/' + id, { method: 'PATCH', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body) });
+      loadDashboard();
+    }
+
+    async function buildProposal() {
+      const [price, hrs, name] = document.getElementById('propOffer').value.split('|');
+      const r = await fetch('/api/ops/proposal', {
+        method: 'POST', headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({ business: document.getElementById('propBiz').value, goal: document.getElementById('propGoal').value, offer_name: name, price_pkr: parseInt(price, 10), turnaround_h: parseInt(hrs, 10), language: 'English / Bilingual' })
+      });
+      const d = await r.json();
+      document.getElementById('propOutput').textContent = d.proposal_text;
+    }
+
+    async function buildInvoice() {
+      const r = await fetch('/api/ops/invoice', {
+        method: 'POST', headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({ business: document.getElementById('invBiz').value, offer_name: document.getElementById('invOffer').value, amount_pkr: parseInt(document.getElementById('invAmount').value, 10) })
+      });
+      const d = await r.json();
+      document.getElementById('invOutput').textContent = d.invoice_text;
+      loadDashboard();
+    }
+
+    function renderQA() {
+      const pf = (STATE.portfolio && STATE.portfolio.portfolio_pieces) || [];
+      if (!pf.length) return;
+      document.getElementById('qaList').innerHTML = `
+        <table>
+          <thead><tr><th>#</th><th>Brand</th><th>Film</th><th>Format</th><th>VBench</th><th>QA</th><th>Stream</th></tr></thead>
+          <tbody>
+            ${pf.map(p => `
+              <tr>
+                <td class="mono">0${p.id}</td>
+                <td><strong>${p.brand}</strong></td>
+                <td>${p.title}</td>
+                <td>${p.format}</td>
+                <td class="mono">${p.vbench}</td>
+                <td class="mono" style="color:var(--ok);">${p.qa?'PASS 9/9':'FLAG'}</td>
+                <td><a class="mono" href="/assets/videos/${p.video}" target="_blank">Open MP4 ↗</a></td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table>
+      `;
+    }
+
+    loadDashboard();
+  </script>
+</body>
+</html>

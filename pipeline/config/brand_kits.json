@@ -1,0 +1,150 @@
+{
+  "studio": {
+    "name": "Tanzanite Studio",
+    "handle": "@tanzanitestudio.pk",
+    "email": "tanzanitestudio.pk@gmail.com",
+    "whatsapp": "+923000000000",
+    "whatsapp_display": "+92 300 0000000 (Configure Founder Number)",
+    "tagline": "Real product. AI scenes. Tested hooks.",
+    "bio": "AI video and ad creatives for food and lifestyle brands.",
+    "origin": "Founded by Data Science students at FAST-NUCES, Islamabad",
+    "colors": {
+      "primary": "#4F39F6",
+      "primary_deep": "#3422B5",
+      "accent_violet": "#7C5CFF",
+      "canvas": "#FAF9F6",
+      "surface": "#FFFFFF",
+      "ink": "#14131A",
+      "muted": "#5A5868",
+      "gold_highlight": "#EAB308",
+      "emerald_ok": "#10B981"
+    },
+    "founders": [
+      {
+        "name": "Shahoud Shahid",
+        "role": "Co-Founder & CEO",
+        "focus": "Sales, Partnerships & Client Strategy",
+        "headline": "Co-founder & CEO, Tanzanite Studio | AI video for food brands | Data Science, FAST-NUCES"
+      },
+      {
+        "name": "Saif Shahzad",
+        "role": "Co-Founder & Production Lead",
+        "focus": "Creative Direction, Brand Kits & Quality Control",
+        "headline": "Co-founder & Production Lead, Tanzanite Studio | AI video and editing"
+      },
+      {
+        "name": "Noor Ul Haq",
+        "role": "Co-Founder & CTO",
+        "focus": "AI Production Pipeline, Multi-Agent Systems & Automation",
+        "headline": "Co-founder & CTO, Tanzanite Studio | AI pipelines and automation"
+      }
+    ]
+  },
+  "brand_kits": {
+    "crumbsmith_bakery": {
+      "brand_id": "crumbsmith_bakery",
+      "brand_name": "Crumbsmith Bakery",
+      "is_sample_brand": true,
+      "category": "Artisanal Home Bakery — Fudge Brownies",
+      "city": "Islamabad",
+      "style_preset": "warm_bakery",
+      "palette": {
+        "primary": "#3E1F14",
+        "secondary": "#D99B52",
+        "background": "#1B100C",
+        "text_light": "#FFF8F0",
+        "accent": "#E8A85A"
+      },
+      "voice": {
+        "language": "ur-PK",
+        "script_mode": "roman_urdu",
+        "edge_voice_ur": "ur-PK-UzmaNeural",
+        "edge_voice_en": "en-US-AriaNeural",
+        "rate": "+2%"
+      },
+      "caption_style": {
+        "position": "upper_lower_safe",
+        "safe_bottom_pct": 0.22,
+        "pill_bg": "rgba(30, 16, 11, 0.86)",
+        "highlight_color": "#F4B860"
+      },
+      "offer": {
+        "product": "Belgian Walnut Fudge Brownies",
+        "price_text": "Box of 4 — Rs. 1,200",
+        "cta": "Order via WhatsApp · Fresh Bake Daily",
+        "contact": "@crumbsmith.sample · Sample Concept"
+      },
+      "approved_claims": ["Fresh bake on every order", "100% Halal ingredients", "Made in Islamabad"]
+    },
+    "jarful_achar": {
+      "brand_id": "jarful_achar",
+      "brand_name": "Jarful Achar Co.",
+      "is_sample_brand": true,
+      "category": "Packaged Desi Condiments — Handmade Mango Achar",
+      "city": "Lahore / Nationwide",
+      "style_preset": "desi_rustic",
+      "palette": {
+        "primary": "#9E2A1C",
+        "secondary": "#E5A922",
+        "background": "#1F140A",
+        "text_light": "#FFFDF7",
+        "accent": "#F5B82E"
+      },
+      "voice": {
+        "language": "ur-PK",
+        "script_mode": "urdu",
+        "edge_voice_ur": "ur-PK-AsadNeural",
+        "edge_voice_en": "en-US-GuyNeural",
+        "rate": "+0%"
+      },
+      "caption_style": {
+        "position": "upper_lower_safe",
+        "safe_bottom_pct": 0.22,
+        "pill_bg": "rgba(42, 22, 10, 0.88)",
+        "highlight_color": "#F5B82E"
+      },
+      "offer": {
+        "product": "Sarson Tel Desi Aam Ka Achar",
+        "price_text": "500g Glass Jar — Rs. 950",
+        "cta": "Nationwide Delivery · Pure Mustard Oil",
+        "contact": "@jarfulachar.sample · Sample Concept"
+      },
+      "approved_claims": ["Pure mustard oil (sarson ka tel)", "Home-ground whole spices", "Small-batch sun-cured"]
+    },
+    "ember_elaichi_chai": {
+      "brand_id": "ember_elaichi_chai",
+      "brand_name": "Ember & Elaichi Chai",
+      "is_sample_brand": true,
+      "category": "Specialty Chai Café — Winter Menu",
+      "city": "F-7 Markaz, Islamabad",
+      "style_preset": "winter_cinematic",
+      "palette": {
+        "primary": "#1A3329",
+        "secondary": "#D49548",
+        "background": "#0F1B17",
+        "text_light": "#F7F4EB",
+        "accent": "#E6AA5C"
+      },
+      "voice": {
+        "language": "ur-PK",
+        "script_mode": "roman_urdu",
+        "edge_voice_ur": "ur-PK-UzmaNeural",
+        "edge_voice_en": "en-GB-SoniaNeural",
+        "rate": "+4%"
+      },
+      "caption_style": {
+        "position": "upper_lower_safe",
+        "safe_bottom_pct": 0.22,
+        "pill_bg": "rgba(15, 27, 23, 0.88)",
+        "highlight_color": "#E6AA5C"
+      },
+      "offer": {
+        "product": "Roasted Elaichi Doodh Patti",
+        "price_text": "Winter Cup — Rs. 199",
+        "cta": "Visit F-7 Balcony · Open till 1 AM",
+        "contact": "@emberelaichi.sample · Sample Concept"
+      },
+      "approved_claims": ["Fresh crushed green cardamom", "Slow-simmered doodh patti", "Rs. 199 winter special"]
+    }
+  }
+}

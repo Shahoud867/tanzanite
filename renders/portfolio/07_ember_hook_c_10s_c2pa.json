@@ -1,0 +1,41 @@
+{
+  "schema": "https://c2pa.org/specifications/specifications/2.1/",
+  "claim_generator": "Tanzanite Studio AI Production Pipeline v1.0",
+  "generated_at": "2026-11-27T19:37:13.162104+00:00",
+  "asset": {
+    "filename": "07_ember_hook_c_10s.mp4",
+    "sha256": "a08644cae78a56b4c3e059d9319b00ca11b16a544170264e3afd18df08344680",
+    "brand": "Ember & Elaichi Chai"
+  },
+  "assertions": [
+    {
+      "label": "c2pa.actions",
+      "data": {
+        "actions": [
+          {
+            "action": "c2pa.placed",
+            "description": "Real client/sample product photography & crisp non-AI vector label layer preserved intact.",
+            "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture"
+          },
+          {
+            "action": "c2pa.created",
+            "description": "Background atmosphere, lighting motion, and AI voiceover synthesized under human creative direction.",
+            "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/compositeWithTrainedAlgorithmicMedia"
+          }
+        ]
+      }
+    },
+    {
+      "label": "tanzanite.role_disclosure",
+      "data": {
+        "disclosure_text": "Real product. Scene & voiceover created with AI under human creative QA.",
+        "meta_ai_label_recommended": true,
+        "youtube_synthetic_disclosure_needed": false,
+        "real_human_likeness_used": false,
+        "fake_reviews_used": false,
+        "voice_engine": "kokoro-82m:bm_fable",
+        "vbench_composite_score": 0.4746
+      }
+    }
+  ]
+}

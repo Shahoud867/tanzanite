@@ -1,0 +1,55 @@
+{
+  "version": "1.0.0",
+  "owner": "Saif Shahzad (Production Lead)",
+  "updated": "2026-11-27",
+  "global_rules": {
+    "product_truth": "NEVER let AI draw product packaging text, logos, or labels. Generate clean environment/scene plates and composite the real cut-out product + vector label layer.",
+    "shot_duration_seconds": [2.0, 4.0],
+    "takes_per_shot": 4,
+    "global_negative_prompt": "human hands, fingers, human face, people eating, celebrity, text, watermark, warped letters, gibberish typography, plastic texture, oversaturated neon, uncanny valley, deformed cutlery, flickering light, fast camera whip pan, morphing container"
+  },
+  "styles": {
+    "warm_bakery": {
+      "name": "Warm Bakery (Islamabad Winter)",
+      "lighting": "Soft golden-hour tungsten side light, warm rim light catching chocolate glaze and crumb texture, gentle volumetric steam",
+      "camera": "85mm macro prime lens, f/2.8 shallow depth of field, slow 3% dolly push-in, locked horizon",
+      "surfaces": "Dark slate stone, natural unbleached kraft paper, aged walnut wood, scattered cocoa nibs",
+      "color_grade": {
+        "warmth": 1.08,
+        "contrast": 1.06,
+        "saturation": 1.05,
+        "vignette": 0.18
+      },
+      "flux_keyframe_template": "Commercial macro food photography of {subject}, {surfaces}, {lighting}, {camera}, editorial luxury bakery aesthetic, crisp natural food texture, clean negative space in upper and lower 20 percent, no text, no hands",
+      "wan_motion_template": "Subtle slow dolly push-in towards {subject}, delicate wisps of warm steam rising naturally, soft golden light shimmer on glaze, locked product geometry, minimal camera motion"
+    },
+    "desi_rustic": {
+      "name": "Desi Rustic (Sunlit Heritage)",
+      "lighting": "Warm morning Pakistani courtyard sunlight filtering through courtyard weave, rich specular highlights on mustard oil",
+      "camera": "50mm prime lens, f/2.4, gentle top-down or 45-degree hero angle, slow parallax pan",
+      "surfaces": "Traditional woven charpai jute, handmade terracotta bowl, brass spoon, whole mustard seeds, red chillies, raw mango slices",
+      "color_grade": {
+        "warmth": 1.12,
+        "contrast": 1.08,
+        "saturation": 1.10,
+        "vignette": 0.15
+      },
+      "flux_keyframe_template": "Authentic Pakistani culinary photography of {subject}, {surfaces}, {lighting}, {camera}, rich natural colours, artisanal home-cured heritage feel, clean framing, no text, no hands",
+      "wan_motion_template": "Slow-motion golden mustard oil glisten and subtle spice settle around {subject}, gentle warm morning sunlight movement, steady locked subject, ultra-smooth 30fps motion"
+    },
+    "winter_cinematic": {
+      "name": "Winter Cinematic (Margalla Dusk)",
+      "lighting": "Moody blue-hour misty mountain dusk contrasted with warm amber string lights and glowing brass reflections",
+      "camera": "100mm macro cinema lens, f/2.0 creamy bokeh, slow atmospheric float",
+      "surfaces": "Handcrafted stoneware ceramic cup, hammered brass tray, crushed green cardamom pods, cinnamon bark, wet slate balcony",
+      "color_grade": {
+        "warmth": 1.03,
+        "contrast": 1.10,
+        "saturation": 1.04,
+        "vignette": 0.22
+      },
+      "flux_keyframe_template": "Cinematic winter evening beverage photography of {subject}, {surfaces}, {lighting}, {camera}, misty Margalla hills twilight bokeh background, rising aromatic steam, no text, no people",
+      "wan_motion_template": "Graceful slow-motion aromatic steam curling upward from {subject}, warm amber bokeh lights softly twinkling in background, rock-steady cup silhouette"
+    }
+  }
+}

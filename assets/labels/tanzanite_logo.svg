@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" fill="none">
+  <defs>
+    <linearGradient id="tzGrad" x1="0" y1="0" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6D55FF"/>
+      <stop offset="55%" stop-color="#4F39F6"/>
+      <stop offset="100%" stop-color="#291896"/>
+    </linearGradient>
+  </defs>
+  <polygon points="28,4 50,18 44,48 28,60 12,48 6,18" fill="url(#tzGrad)"/>
+  <polygon points="28,4 50,18 28,28 6,18" fill="#8E7BFF" fill-opacity="0.45"/>
+  <polygon points="28,28 50,18 44,48 28,60" fill="#1E106E" fill-opacity="0.38"/>
+  <polygon points="28,13 40,21 36,42 28,49 20,42 16,21" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.4" fill="none"/>
+  <text x="64" y="31" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-weight="800" font-size="21" fill="#14131A" letter-spacing="-0.5">TANZANITE</text>
+  <text x="65" y="49" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-weight="600" font-size="11.5" fill="#4F39F6" letter-spacing="3.2">AI VIDEO STUDIO</text>
+</svg>

@@ -1,0 +1,60 @@
+{
+  "description": "Urdu & Roman Urdu TTS Pronunciation Lexicon + Whisper Verification Equivalence Map",
+  "owner": "Noor Ul Haq (CTO) & Saif Shahzad (Production Lead)",
+  "entries": [
+    {
+      "roman": "Islamabad ki sardi",
+      "urdu": "اسلام آباد کی سردی",
+      "phonetic_hint": "Is-laam-aabaad kee sardee",
+      "accepted_whisper_tokens": ["islamabad", "اسلام آباد", "سردی", "sardi"]
+    },
+    {
+      "roman": "fudgy brownie",
+      "urdu": "فجی براؤنی",
+      "phonetic_hint": "fud-jee brow-nee",
+      "accepted_whisper_tokens": ["brownie", "براؤنی", "fudgy", "فجی"]
+    },
+    {
+      "roman": "Fresh bake, har order pe",
+      "urdu": "فریش بیک، ہر آرڈر پہ",
+      "phonetic_hint": "fresh bake, har order pay",
+      "accepted_whisper_tokens": ["fresh", "ہر آرڈر", "order", "فریش"]
+    },
+    {
+      "roman": "Sirf barah sau mein",
+      "urdu": "صرف بارہ سو میں",
+      "phonetic_hint": "sirf baarah so mein",
+      "accepted_whisper_tokens": ["بارہ سو", "1200", "صرف"]
+    },
+    {
+      "roman": "Aaj hi order karein",
+      "urdu": "آج ہی آرڈر کریں",
+      "phonetic_hint": "aaj hee order ka-rein",
+      "accepted_whisper_tokens": ["آرڈر کریں", "آج ہی", "order"]
+    },
+    {
+      "roman": "sarson ka tel, ghar ke masalay",
+      "urdu": "سرسوں کا تیل، گھر کے مصالحے",
+      "phonetic_hint": "sar-son kaa tail, ghar kay ma-saa-lay",
+      "accepted_whisper_tokens": ["سرسوں", "تیل", "مصالحے", "گھر"]
+    },
+    {
+      "roman": "Har niwala, ghar jaisa",
+      "urdu": "ہر نوالہ، گھر جیسا",
+      "phonetic_hint": "har ni-waa-laa, ghar jai-saa",
+      "accepted_whisper_tokens": ["نوالہ", "گھر جیسا"]
+    },
+    {
+      "roman": "Doodh patti ya karak?",
+      "urdu": "دودھ پتی یا کڑک؟",
+      "phonetic_hint": "doodh pat-tee yaa ka-rak",
+      "accepted_whisper_tokens": ["دودھ پتی", "کڑک", "karak"]
+    },
+    {
+      "roman": "elaichi",
+      "urdu": "الائچی",
+      "phonetic_hint": "i-laa-i-chee",
+      "accepted_whisper_tokens": ["الائچی", "elaichi"]
+    }
+  ]
+}

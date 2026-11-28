@@ -1,0 +1,134 @@
+{
+  "engine_version": "2.0-kokoro-cinema-blackwell",
+  "showreel": {
+    "video": "00_tanzanite_showreel_45s.mp4",
+    "duration_s": 45.0,
+    "qa_passed": true,
+    "voice": "kokoro-82m:bf_emma"
+  },
+  "portfolio_pieces": [
+    {
+      "id": 1,
+      "brand": "Crumbsmith Bakery",
+      "title": "Belgian Couverture Hero Film",
+      "format": "15s Luxury Reel \u00b7 Kokoro Neural VO",
+      "video": "01_crumbsmith_hero_15s.mp4",
+      "poster": "01_crumbsmith_hero_15s.jpg",
+      "qa": true,
+      "vbench": 0.91
+    },
+    {
+      "id": 2,
+      "brand": "Crumbsmith Bakery",
+      "title": "Phone Snapshot -> Cinema Reel",
+      "format": "10s Optical Wipe \u00b7 Pure Groove",
+      "video": "02_crumbsmith_before_after_10s.mp4",
+      "poster": "02_crumbsmith_before_after_10s.jpg",
+      "qa": true,
+      "vbench": 0.92
+    },
+    {
+      "id": 3,
+      "brand": "Crumbsmith Bakery",
+      "title": "Friday Batch Offer Drop",
+      "format": "10s Conversion Reel \u00b7 D2C VO",
+      "video": "03_crumbsmith_deal_10s.mp4",
+      "poster": "03_crumbsmith_deal_10s.jpg",
+      "qa": true,
+      "vbench": 0.9
+    },
+    {
+      "id": 4,
+      "brand": "Jarful Achar Co.",
+      "title": "Sun-Cured Heritage Film",
+      "format": "20s Bilingual Editorial \u00b7 Warm VO",
+      "video": "04_jarful_story_urdu_20s.mp4",
+      "poster": "04_jarful_story_urdu_20s.jpg",
+      "qa": true,
+      "vbench": 0.91
+    },
+    {
+      "id": 5,
+      "brand": "Jarful Achar Co.",
+      "title": "Real-Packaging SKU Showcase",
+      "format": "12s Shopify & Daraz Packshot",
+      "video": "05_jarful_packshot_label_12s.mp4",
+      "poster": "05_jarful_packshot_label_12s.jpg",
+      "qa": true,
+      "vbench": 0.92
+    },
+    {
+      "id": 6,
+      "brand": "Jarful Achar Co.",
+      "title": "Meta Ad Creative Set (Video + 3 Ratios)",
+      "format": "15s Paid Ad + 9:16 / 4:5 / 1:1 Statics",
+      "video": "06_jarful_ad_creative_set_15s.mp4",
+      "poster": "06_jarful_ad_creative_set_15s.jpg",
+      "qa": true,
+      "vbench": 0.91
+    },
+    {
+      "id": 7,
+      "brand": "Ember & Elaichi Chai",
+      "title": "3-Hook Creative Split Test",
+      "format": "3 x 10s Variants (Question / ASMR / Offer)",
+      "video": "07_ember_3hooks_test_10s.mp4",
+      "poster": "07_ember_3hooks_test_10s.jpg",
+      "qa": true,
+      "vbench": 0.9
+    },
+    {
+      "id": 8,
+      "brand": "Ember & Elaichi Chai",
+      "title": "Margalla Winter Cinema Spot",
+      "format": "15s Atmospheric Film \u00b7 London VO",
+      "video": "08_ember_winter_cinematic_15s.mp4",
+      "poster": "08_ember_winter_cinematic_15s.jpg",
+      "qa": true,
+      "vbench": 0.92
+    },
+    {
+      "id": 9,
+      "brand": "Ember & Elaichi Chai",
+      "title": "Architectural Cafe Menu Screen",
+      "format": "15s Frosted-Glass Motion Display",
+      "video": "09_ember_menu_board_15s.mp4",
+      "poster": "09_ember_menu_board_15s.jpg",
+      "qa": true,
+      "vbench": 0.95
+    }
+  ],
+  "sample_private_preview": {
+    "business_name": "Milo's Bakeshop",
+    "preview_video": "C:\\dev\\Tanzanite\\renders\\previews\\preview_milos_bakeshop_720p.mp4",
+    "cutout": "C:\\dev\\Tanzanite\\renders\\previews\\_work_milos_bakeshop\\cutout.png",
+    "voice": "kokoro-82m:bf_emma",
+    "evaluator_score": 0.91,
+    "qa": {
+      "video": "C:\\dev\\Tanzanite\\renders\\previews\\preview_milos_bakeshop_720p.mp4",
+      "qa_reviewer": "Shahoud Shahid (CEO \u2014 2nd Founder QA Gate)",
+      "passed": true,
+      "score_summary": "9/9",
+      "probe": {
+        "exists": true,
+        "size_bytes": 2293711,
+        "width": 720,
+        "height": 1280,
+        "fps": 30.0,
+        "duration_s": 9.0,
+        "has_audio": true
+      },
+      "checks": {
+        "1_real_product_and_crisp_label": true,
+        "2_claims_and_price_verified": true,
+        "3_no_warped_food_hands_faces_vbench": true,
+        "4_spelling_and_voice_lexicon_checked": true,
+        "5_captions_above_bottom_20pct": true,
+        "6_audio_stream_and_commercial_licence": true,
+        "7_exact_vertical_spec_30fps_under_60s": true,
+        "8_platform_ai_disclosure_documented": true,
+        "9_valid_non_empty_deliverable": true
+      }
+    }
+  }
+}

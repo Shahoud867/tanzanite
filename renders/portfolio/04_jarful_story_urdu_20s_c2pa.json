@@ -1,0 +1,41 @@
+{
+  "schema": "https://c2pa.org/specifications/specifications/2.1/",
+  "claim_generator": "Tanzanite Studio AI Production Pipeline v1.0",
+  "generated_at": "2026-11-28T10:21:30.247935+00:00",
+  "asset": {
+    "filename": "04_jarful_story_urdu_20s.mp4",
+    "sha256": "a027614c72e46117f7e731bc7672445171293165f08d24fdd03f2589ba7b7138",
+    "brand": "Jarful Achar Co."
+  },
+  "assertions": [
+    {
+      "label": "c2pa.actions",
+      "data": {
+        "actions": [
+          {
+            "action": "c2pa.placed",
+            "description": "Real client/sample product photography & crisp non-AI vector label layer preserved intact.",
+            "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture"
+          },
+          {
+            "action": "c2pa.created",
+            "description": "Background atmosphere, lighting motion, and AI voiceover synthesized under human creative direction.",
+            "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/compositeWithTrainedAlgorithmicMedia"
+          }
+        ]
+      }
+    },
+    {
+      "label": "tanzanite.role_disclosure",
+      "data": {
+        "disclosure_text": "Real product. Scene & voiceover created with AI under human creative QA.",
+        "meta_ai_label_recommended": true,
+        "youtube_synthetic_disclosure_needed": false,
+        "real_human_likeness_used": false,
+        "fake_reviews_used": false,
+        "voice_engine": "kokoro-82m:bf_isabella",
+        "vbench_composite_score": 0.7751
+      }
+    }
+  ]
+}

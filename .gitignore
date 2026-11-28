@@ -1,0 +1,9 @@
+# Ignore transient upload & job scratch directories while keeping portfolio & templates versioned
+__pycache__/
+*.py[cod]
+.venv/
+uploads/
+jobs/
+ops/tanzanite_ops.db
+renders/portfolio/_*
+renders/previews/_*
