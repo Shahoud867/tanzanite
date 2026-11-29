@@ -1,0 +1,426 @@
+<title>Tanzanite Rate Card</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+  /* Tanzanite Studio rate card — deep gem tones, editorial pricing layout */
+  :root {
+    --bg: #FAFAF8;
+    --fg: #1A1A1A;
+    --muted: #6B6B6B;
+    --accent: #5B3A8C;
+    --accent-light: #EDE7F6;
+    --card-bg: #FFFFFF;
+    --card-border: #E8E5E0;
+    --badge-bg: #5B3A8C;
+    --badge-fg: #FFFFFF;
+    --green: #2E7D32;
+    --divider: #E0DCD6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #111111;
+      --fg: #E8E5E0;
+      --muted: #9A9A9A;
+      --accent: #B39DDB;
+      --accent-light: #2A1F3D;
+      --card-bg: #1A1A1A;
+      --card-border: #2E2E2E;
+      --badge-bg: #B39DDB;
+      --badge-fg: #111111;
+      --green: #66BB6A;
+      --divider: #2E2E2E;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #111111;
+    --fg: #E8E5E0;
+    --muted: #9A9A9A;
+    --accent: #B39DDB;
+    --accent-light: #2A1F3D;
+    --card-bg: #1A1A1A;
+    --card-border: #2E2E2E;
+    --badge-bg: #B39DDB;
+    --badge-fg: #111111;
+    --green: #66BB6A;
+    --divider: #2E2E2E;
+    color-scheme: dark;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: 'Inter', system-ui, sans-serif;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 0;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .header {
+    text-align: center;
+    padding: 3rem 0 2rem;
+    border-bottom: 2px solid var(--accent);
+    margin-bottom: 2.5rem;
+  }
+  .logo-text {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 2.2rem;
+    letter-spacing: -0.02em;
+    color: var(--accent);
+    margin: 0;
+  }
+  .tagline {
+    font-size: 0.95rem;
+    color: var(--muted);
+    margin: 0.5rem 0 0;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: 1.3rem;
+    margin: 2.5rem 0 1.2rem;
+    color: var(--fg);
+    text-wrap: balance;
+  }
+
+  .currency-toggle {
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    margin-bottom: 2rem;
+  }
+  .currency-btn {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    padding: 0.6rem 1.5rem;
+    border: 2px solid var(--accent);
+    background: transparent;
+    color: var(--accent);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .currency-btn:first-child { border-radius: 6px 0 0 6px; }
+  .currency-btn:last-child { border-radius: 0 6px 6px 0; border-left: none; }
+  .currency-btn.active {
+    background: var(--accent);
+    color: var(--badge-fg);
+  }
+
+  .cards {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 10px;
+    padding: 1.5rem;
+    display: grid;
+    gap: 0.75rem;
+  }
+  .card.featured {
+    border-color: var(--accent);
+    border-width: 2px;
+    position: relative;
+  }
+  .card.featured::before {
+    content: attr(data-badge);
+    position: absolute;
+    top: -0.7rem;
+    left: 1.2rem;
+    background: var(--badge-bg);
+    color: var(--badge-fg);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.2rem 0.7rem;
+    border-radius: 4px;
+  }
+
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .card-name {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: 1.1rem;
+  }
+  .card-price {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 1.4rem;
+    color: var(--accent);
+  }
+  .card-price small {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--muted);
+  }
+  .card-delivery {
+    font-size: 0.8rem;
+    color: var(--muted);
+    font-weight: 500;
+  }
+
+  .card-features {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 0.4rem;
+  }
+  .card-features li {
+    font-size: 0.88rem;
+    line-height: 1.5;
+    padding-left: 1.3rem;
+    position: relative;
+    color: var(--fg);
+  }
+  .card-features li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--green);
+    font-weight: 700;
+  }
+
+  .guarantee {
+    text-align: center;
+    padding: 1.5rem;
+    margin: 2rem 0;
+    background: var(--accent-light);
+    border-radius: 10px;
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+  .guarantee strong {
+    color: var(--accent);
+  }
+
+  .addons {
+    margin: 1.5rem 0;
+  }
+  .addon-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--divider);
+    font-size: 0.88rem;
+    gap: 1rem;
+  }
+  .addon-row:last-child { border-bottom: none; }
+  .addon-price {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    white-space: nowrap;
+    color: var(--accent);
+  }
+
+  .contact {
+    text-align: center;
+    padding: 2rem 0 3rem;
+    margin-top: 2rem;
+    border-top: 1px solid var(--divider);
+  }
+  .contact p {
+    font-size: 0.9rem;
+    color: var(--muted);
+    margin: 0.3rem 0;
+    line-height: 1.6;
+  }
+  .contact .cta {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.75rem 2rem;
+    background: var(--accent);
+    color: var(--badge-fg);
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border-radius: 8px;
+    text-decoration: none;
+    letter-spacing: 0.03em;
+  }
+
+  .section-hidden { display: none; }
+
+  @media (max-width: 500px) {
+    .card-header { flex-direction: column; gap: 0.2rem; }
+    .card-price { font-size: 1.2rem; }
+  }
+</style>
+
+<div class="header">
+  <h1 class="logo-text">Tanzanite Studio</h1>
+  <p class="tagline">AI Video Studio · Rate Card 2026</p>
+</div>
+
+<div class="currency-toggle">
+  <button class="currency-btn active" onclick="showCurrency('pkr')">PKR</button>
+  <button class="currency-btn" onclick="showCurrency('usd')">USD</button>
+</div>
+
+<!-- PKR Section -->
+<div id="pkr-section">
+  <h2>Packages</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="card-header">
+        <span class="card-name">Trial Reel</span>
+        <span class="card-price">PKR 4,000</span>
+      </div>
+      <span class="card-delivery">48h delivery · 100% upfront</span>
+      <ul class="card-features">
+        <li>One vertical AI film (10–20s, 1080×1920)</li>
+        <li>Real product cutout & packaging lock</li>
+        <li>Kokoro neural narration or ASMR groove</li>
+        <li>One revision round</li>
+        <li>Next-one-free guarantee</li>
+      </ul>
+    </div>
+
+    <div class="card featured" data-badge="BEST VALUE · FIRST 5 CLIENTS">
+      <div class="card-header">
+        <span class="card-name">Founding Pilot</span>
+        <span class="card-price">PKR 12,000</span>
+      </div>
+      <span class="card-delivery">72h delivery · 50/50 payment split</span>
+      <ul class="card-features">
+        <li>3 vertical AI films + 3 matching static ads</li>
+        <li>Ad Creative Set upgrade available (2 videos + 6 ads) — PKR 15K</li>
+        <li>Credits fully toward Month 1 Retainer</li>
+        <li>One revision per film + C2PA provenance</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <span class="card-name">Starter & Growth Retainer</span>
+        <span class="card-price">PKR 35,000 <small>/mo</small></span>
+      </div>
+      <span class="card-delivery">8 Reels/month · 2 weekly batches</span>
+      <ul class="card-features">
+        <li>Dedicated client Brand Kit</li>
+        <li>Monthly one-page results & hook-winner report</li>
+        <li>Growth tier (12×3 hooks) — PKR 60K/mo</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Add-ons</h2>
+  <div class="addons">
+    <div class="addon-row">
+      <span>Ramadan 2027 Pack (8 films, Jan delivery)</span>
+      <span class="addon-price">PKR 45,000 <small>(10K deposit)</small></span>
+    </div>
+    <div class="addon-row">
+      <span>Agency White-Label (per video)</span>
+      <span class="addon-price">PKR 3,500</span>
+    </div>
+    <div class="addon-row">
+      <span>Café Hub Package</span>
+      <span class="addon-price">PKR 3,000</span>
+    </div>
+  </div>
+
+  <div class="guarantee">
+    <strong>Next-One-Free Guarantee</strong><br>
+    If your Trial Reel doesn't beat your last post's performance — the next one is free.
+  </div>
+</div>
+
+<!-- USD Section -->
+<div id="usd-section" class="section-hidden">
+  <h2>Packages</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="card-header">
+        <span class="card-name">Trial Social Ad</span>
+        <span class="card-price">$99</span>
+      </div>
+      <span class="card-delivery">48–72h delivery · 2 revisions</span>
+      <ul class="card-features">
+        <li>One 15s vertical product film in 3 ratios (9:16, 4:5, 1:1)</li>
+        <li>100% real SKU packaging locked via BiRefNet</li>
+        <li>British/US narration or ASMR score</li>
+      </ul>
+    </div>
+
+    <div class="card featured" data-badge="MOST POPULAR">
+      <div class="card-header">
+        <span class="card-name">D2C Launch Pack</span>
+        <span class="card-price">$349</span>
+      </div>
+      <span class="card-delivery">4-day turnaround</span>
+      <ul class="card-features">
+        <li>4 vertical AI video ads with 4 distinct hooks</li>
+        <li>Matching frosted static creatives for Meta & Shopify</li>
+        <li>Wan 2.2 14B Blackwell motion with VBench QA</li>
+        <li>C2PA Content Credentials & EU Art. 50 disclosure</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <span class="card-name">Creative Retainer</span>
+        <span class="card-price">$899 <small>/mo</small></span>
+      </div>
+      <span class="card-delivery">12 AI video ads/month</span>
+      <ul class="card-features">
+        <li>Systematic hook testing across all deliverables</li>
+        <li>Saved Brand Kit (LUT, typography, sonic identity)</li>
+        <li>Monthly hold-rate & winner breakdown</li>
+        <li>Direct founder Slack/WhatsApp channel</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Add-ons</h2>
+  <div class="addons">
+    <div class="addon-row">
+      <span>30s Brand Commercial</span>
+      <span class="addon-price">from $600</span>
+    </div>
+    <div class="addon-row">
+      <span>Fiverr Starter Gigs</span>
+      <span class="addon-price">$40 / $90 / $180</span>
+    </div>
+  </div>
+</div>
+
+<!-- Payment & Contact -->
+<div class="contact">
+  <h2 style="border:none; margin-bottom:0.5rem;">Payment Methods</h2>
+  <p>Raast · Easypaisa · JazzCash · Fiverr · Contra</p>
+  <p style="margin-top:1rem; font-size:0.82rem;">
+    Trial: 100% upfront · Pilot & Ad Sets: 50% upfront / 50% before HD release · Retainers: 2 revisions per film
+  </p>
+  <a class="cta" href="https://wa.me/923000000000" target="_blank" rel="noopener">Get a Free 10s Concept →</a>
+  <p style="margin-top:1rem;">shahoud867.github.io/tanzanite</p>
+</div>
+
+<script>
+  function showCurrency(c) {
+    document.getElementById('pkr-section').classList.toggle('section-hidden', c !== 'pkr');
+    document.getElementById('usd-section').classList.toggle('section-hidden', c !== 'usd');
+    document.querySelectorAll('.currency-btn').forEach(function(btn) {
+      btn.classList.toggle('active', btn.textContent.trim().toLowerCase() === c);
+    });
+  }
+</script>

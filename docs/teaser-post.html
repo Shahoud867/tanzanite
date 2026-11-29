@@ -1,0 +1,158 @@
+<title>Tanzanite Teaser</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+  body {
+    width: 1080px;
+    height: 1080px;
+    background: #0A0A0F;
+    font-family: 'Space Grotesk', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .grain {
+    position: absolute;
+    inset: 0;
+    background: repeating-conic-gradient(rgba(255,255,255,0.015) 0% 25%, transparent 0% 50%) 0 0 / 3px 3px;
+    pointer-events: none;
+  }
+
+  .glow {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(91,58,140,0.25) 0%, transparent 70%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .logo {
+    font-size: 52px;
+    font-weight: 700;
+    color: #B39DDB;
+    letter-spacing: -0.02em;
+  }
+
+  .divider {
+    width: 60px;
+    height: 2px;
+    background: #B39DDB;
+  }
+
+  .headline {
+    font-size: 56px;
+    font-weight: 700;
+    color: #F0ECF5;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    max-width: 800px;
+    text-wrap: balance;
+  }
+
+  .subline {
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    color: #9A9A9A;
+    line-height: 1.6;
+    max-width: 650px;
+  }
+
+  .features {
+    display: flex;
+    gap: 40px;
+    margin-top: 10px;
+  }
+
+  .feature {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .feature-num {
+    font-size: 36px;
+    font-weight: 700;
+    color: #B39DDB;
+  }
+
+  .feature-label {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    color: #9A9A9A;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+
+  .cta {
+    margin-top: 20px;
+    padding: 18px 48px;
+    border: 2px solid #B39DDB;
+    border-radius: 8px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #B39DDB;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .bottom {
+    position: absolute;
+    bottom: 50px;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    color: #555;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+</style>
+
+<div class="grain"></div>
+<div class="glow"></div>
+
+<div class="content">
+  <div class="logo">Tanzanite Studio</div>
+  <div class="divider"></div>
+  <div class="headline">Your Product Photos Deserve Better</div>
+  <div class="subline">We turn ONE product photo into a studio-quality AI Reel — delivered in 48 hours. Real packaging. Real product.</div>
+
+  <div class="features">
+    <div class="feature">
+      <span class="feature-num">48h</span>
+      <span class="feature-label">Delivery</span>
+    </div>
+    <div class="feature">
+      <span class="feature-num">PKR 4K</span>
+      <span class="feature-label">Starting</span>
+    </div>
+    <div class="feature">
+      <span class="feature-num">FREE</span>
+      <span class="feature-label">First Concept</span>
+    </div>
+  </div>
+
+  <div class="cta">DM Us a Photo →</div>
+</div>
+
+<div class="bottom">AI Video Studio · Islamabad</div>
