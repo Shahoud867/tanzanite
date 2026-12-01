@@ -1,0 +1,327 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{float}
+
+\setlength{\headheight}{13.6pt}
+\addtolength{\topmargin}{-1.6pt}
+
+\definecolor{tanzanite}{RGB}{91,58,140}
+
+\hypersetup{colorlinks=true, linkcolor=tanzanite, urlcolor=tanzanite}
+
+\titleformat{\section}{\Large\bfseries\color{tanzanite}}{}{0em}{}
+\titleformat{\subsection}{\large\bfseries}{}{0em}{}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{gray}{Tanzanite Studio --- Traction \& Revenue Report}}
+\fancyhead[R]{\small\textcolor{gray}{CS4012}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\graphicspath{{evidence/}}
+
+\begin{document}
+
+\begin{titlepage}
+\centering
+\vspace*{3cm}
+{\Huge\bfseries\textcolor{tanzanite}{Tanzanite Studio}\par}
+\vspace{0.5cm}
+{\Large AI Video Production for Food Brands\par}
+\vspace{2.5cm}
+{\LARGE\bfseries Business Traction \&\\Revenue Report\par}
+\vspace{1.5cm}
+{\large CS4012 --- Multi-Agent Systems \& Game Theory\par}
+\vspace{2cm}
+{\large Shahoud Shahid (i232515) $\cdot$ Muhammad Noor (i232520) $\cdot$ Saif Shahzad (i232637)\par}
+\vspace{0.5cm}
+{\large FAST--NUCES Islamabad $\cdot$ December 2026\par}
+\vfill
+\end{titlepage}
+
+% ---- 1. OVERVIEW ----
+\section{Overview}
+
+Tanzanite Studio launched its Instagram page (\texttt{@tanzanitestudio.pk}) and began commercial outreach on \textbf{29 November 2026}. Within 48 hours of launch, we published 10 portfolio posts (9 Reels + 1 static teaser), sent 29 personalized DM pitches across two rounds of outreach, received our first client reply, delivered a free concept reel, and pitched our paid packages. This report documents all customer acquisition activities, interactions, and results.
+
+% ---- 2. MARKETING SUMMARY ----
+\section{Marketing \& Outreach Summary}
+
+\begin{table}[H]
+\centering
+\begin{tabular}{lr}
+\toprule
+\textbf{Metric} & \textbf{Value} \\
+\midrule
+Instagram page launched & 29 Nov 2026 \\
+Portfolio posts published & 9 Reels + 1 static teaser \\
+DM pitches sent (Round 1) & 15 \\
+DM pitches sent (Round 2) & 14 \\
+Total outreach messages & 29 \\
+Cities targeted & Islamabad, Rawalpindi, Lahore, Faisalabad \\
+Free concept offered & Yes (10s AI reel from 1 photo) \\
+Website deployed & shahoud867.github.io/tanzanite \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ---- 3. ACQUISITION FUNNEL ----
+\section{Customer Acquisition Funnel}
+
+\begin{table}[H]
+\centering
+\begin{tabular}{lr}
+\toprule
+\textbf{Stage} & \textbf{Count} \\
+\midrule
+Cold DMs sent & 29 \\
+Seen / Read by recipient & 2+ (confirmed via ``Seen'' receipts) \\
+Replies received & 1 (confirmed: @milosbakeshop) \\
+Product photos received & 1 (6 brownie photos from @milosbakeshop) \\
+Free concepts delivered & 1 (10s reel for Milo's Roasted Peanut Caramel brownies) \\
+Paid package pitched & 1 (PKR 12,000 Founding Pilot / PKR 4,000 Trial) \\
+Paid conversions & \textit{Pending --- awaiting client response} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ---- 4. CUSTOMER INTERACTIONS ----
+\section{Customer Interactions}
+
+\subsection{Lead 1: @milosbakeshop (Milo's Bake Shop)}
+\begin{itemize}[nosep]
+    \item \textbf{First contact:} 30 Nov 2026 (Instagram DM)
+    \item \textbf{Pitch:} Personalized message referencing Milo's cakes via Cakenic, attached Crumbsmith demo reel
+    \item \textbf{Reply:} ``Hey! I can send pictures of brownies instead.'' (same day)
+    \item \textbf{Photos received:} 6 brownie product photos (Roasted Peanut Caramel, Coconut triple-layer)
+    \item \textbf{Client asked:} ``Do these work or should I send from some other angle?''
+    \item \textbf{Free concept delivered:} 10-second AI reel crafted from their photos --- studio lighting, editorial titles, luxury voiceover
+    \item \textbf{Paid pitch:} Offered PKR 12,000 Founding Pilot (3 reels + 3 statics) or PKR 4,000 single Trial Reel
+    \item \textbf{Status:} Awaiting conversion response
+    \item \textbf{Evidence:} Figures~\ref{fig:milos-pitch}--\ref{fig:milos-delivered}
+\end{itemize}
+
+\subsection{Lead 2: @noors.\_kitchen (Noor's Kitchen)}
+\begin{itemize}[nosep]
+    \item \textbf{First contact:} 30 Nov 2026 (Instagram DM)
+    \item \textbf{Pitch:} Personalized message about frozen snack business, attached demo reel
+    \item \textbf{Status:} Seen (``Seen yesterday'' confirmed) --- no reply yet
+    \item \textbf{Evidence:} Figure~\ref{fig:noors-pitch}
+\end{itemize}
+
+\subsection{Other Outreach}
+27 additional personalized DM pitches were sent to food sellers across Islamabad, Rawalpindi, Lahore, and Faisalabad. Each pitch was customized to the seller's product category and included the Crumbsmith portfolio reel. Response tracking is ongoing.
+
+% ---- 5. REVENUE ----
+\section{Revenue Summary}
+
+At the time of this report, no completed paid transaction has occurred. One active lead (@milosbakeshop) has received a free concept and been pitched the Founding Pilot package (PKR 12,000). The conversion is pending.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{llrl}
+\toprule
+\textbf{Customer} & \textbf{Service} & \textbf{Amount} & \textbf{Status} \\
+\midrule
+@milosbakeshop & Free 10s concept delivered & PKR 0 & Delivered \\
+@milosbakeshop & Founding Pilot pitched & PKR 12,000 & Pending \\
+@milosbakeshop & Trial Reel (alternative) & PKR 4,000 & Pending \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+While revenue has not yet been collected, the full sales pipeline is operational: outreach $\rightarrow$ reply $\rightarrow$ photos received $\rightarrow$ free concept delivered $\rightarrow$ paid package pitched. The business is functional and revenue-ready.
+
+% ---- 6. FEEDBACK ----
+\section{Customer Feedback}
+
+\begin{quote}
+\textit{``I can send pictures of brownies instead.''}\\
+--- @milosbakeshop (unprompted offer to share product photos after seeing our demo)
+\end{quote}
+
+\begin{quote}
+\textit{``Do these work or should I send from some other angle?''}\\
+--- @milosbakeshop (engaged follow-up after sending 6 product photos)
+\end{quote}
+
+These responses demonstrate genuine customer interest and trust in the service --- the client proactively offered product photos and asked for guidance, indicating willingness to collaborate.
+
+% ---- 7. CAC ----
+\section{Customer Acquisition Cost Analysis}
+
+\begin{table}[H]
+\centering
+\begin{tabular}{lr}
+\toprule
+\textbf{Item} & \textbf{Cost} \\
+\midrule
+Compute (GPU time for portfolio + free concept) & PKR $\sim$2,500 \\
+Marketing materials (AI-generated) & PKR 0 \\
+Paid ads & PKR 0 \\
+Website hosting (GitHub Pages) & PKR 0 \\
+\midrule
+\textbf{Total marketing expenditure} & \textbf{PKR $\sim$2,500} \\
+Qualified leads generated & 1 \\
+\textbf{Cost per qualified lead} & \textbf{PKR $\sim$2,500} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+As outreach scales and more replies come in, the cost per lead will decrease since the portfolio and pipeline are reusable assets.
+
+% ---- 8. INSTAGRAM ANALYTICS ----
+\section{Instagram Analytics}
+
+Data from Instagram Professional Dashboard (30-day summary as of 1 Dec 2026):
+
+\begin{table}[H]
+\centering
+\begin{tabular}{lr}
+\toprule
+\textbf{Metric} & \textbf{Value} \\
+\midrule
+Posts published & 10 \\
+Followers & 6 \\
+Total views (all content) & 493 \\
+Unique viewers & 283 \\
+Reel views & 480 \\
+Post views (static) & 13 \\
+Reel interactions (likes) & 29--30 \\
+Profile visits & 18 \\
+Bio link taps (to website) & 3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Top Performing Reels (by views)}
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabularx}{\textwidth}{Xrrr}
+\toprule
+\textbf{Reel} & \textbf{Views} & \textbf{Viewers} & \textbf{Likes} \\
+\midrule
+``Send us ONE photo. Get a FREE 10s concept'' & 142 & 110 & 5 \\
+``Same brownie. Left is a phone photo\ldots'' (Before/After) & 122 & 104 & 4 \\
+``Box of 4. PKR 1,200'' (Deal Motion) & 55 & 48 & 3 \\
+``Fudgy Brutal'' (Crumbsmith Blackwell) & 55 & --- & 3 \\
+``Same product. Same body. 3 hooks'' (Hook Test) & 33 & 29 & 3 \\
+``Phone photo $\rightarrow$ AI Reel in 48h'' (Hero) & 31 & 16 & 3 \\
+``Islamabad winter + karak chai'' (Ember) & 29 & 24 & 3 \\
+``Garmiyon ki dhoop. Saal bhar ka zaiqa'' (Jarful) & 27 & 17 & 3 \\
+``9 videos. 3 brands. 1 AI pipeline'' (Showreel) & 23 & 16 & 2 \\
+``One photo. Three ratios'' (Ad Set) & 21 & 16 & 3 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The CTA-focused reel (``Send us ONE photo'') and the Before/After comparison performed best, confirming that clear value propositions and visual proof drive engagement.
+
+\newpage
+
+% ---- 9. APPENDIX ----
+\section{Appendix: Evidence Screenshots}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.45\textwidth]{01_instagram_profile.jpeg}
+    \caption{Tanzanite Studio Instagram profile --- 10 posts, 6 followers, bio with website link}
+    \label{fig:profile}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.45\textwidth]{07_instagram_grid_full.jpeg}
+    \caption{Full Instagram grid --- 10 posts with individual view counts (13--142 views per post)}
+    \label{fig:grid}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.45\textwidth]{02_dm_noors_kitchen_pitch.jpeg}
+    \caption{DM pitch to @noors.\_kitchen --- personalized message with demo reel attached (Seen)}
+    \label{fig:noors-pitch}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.45\textwidth]{03_dm_milos_pitch_and_reply.jpeg}
+    \caption{DM to @milosbakeshop --- pitch sent, client replied: ``Hey! I can send pictures of brownies instead.''}
+    \label{fig:milos-pitch}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.45\textwidth]{04_dm_milos_photos_received.jpeg}
+    \caption{@milosbakeshop sent 6 brownie product photos and asked ``Do these work or should I send from some other angle?''}
+    \label{fig:milos-photos}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.45\textwidth]{05_dm_milos_concept_delivered.jpeg}
+    \caption{Free 10s concept reel delivered to @milosbakeshop + PKR 12,000 Founding Pilot pitched}
+    \label{fig:milos-delivered}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{06_website_live.png}
+    \caption{Tanzanite Studio website live at shahoud867.github.io/tanzanite --- desktop view}
+    \label{fig:website}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.45\textwidth]{08_insights_dashboard_home.jpeg}
+    \caption{Instagram Dashboard --- 493 views, 6 followers (30-day summary)}
+    \label{fig:dashboard}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.45\textwidth]{09_insights_performance_views.jpeg}
+    \caption{Performance: 493 views, 283 unique viewers, 480 from Reels, 13 from Posts}
+    \label{fig:performance}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.45\textwidth]{10_insights_interactions_profile.jpeg}
+    \caption{Interactions: 30 Reel interactions, 18 profile visits, 3 bio link taps}
+    \label{fig:interactions}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.45\textwidth]{13_content_sorted_by_views.jpeg}
+    \caption{Content sorted by views --- top reel: ``Send us ONE photo'' at 142 views}
+    \label{fig:top-views}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.45\textwidth]{14_content_sorted_by_viewers.jpeg}
+    \caption{Content sorted by unique viewers --- top reel reached 110 unique viewers}
+    \label{fig:top-viewers}
+\end{figure}
+
+\vfill
+\begin{center}
+\textcolor{tanzanite}{\rule{0.5\textwidth}{0.4pt}}\\[0.5em]
+\textbf{Tanzanite Studio} --- FAST--NUCES Islamabad, December 2026\\
+Shahoud Shahid (i232515) $\cdot$ Muhammad Noor (i232520) $\cdot$ Saif Shahzad (i232637)
+\end{center}
+
+\end{document}

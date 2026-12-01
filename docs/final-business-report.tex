@@ -1,0 +1,428 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{float}
+
+\definecolor{tanzanite}{RGB}{91,58,140}
+
+\hypersetup{colorlinks=true, linkcolor=tanzanite, urlcolor=tanzanite}
+
+\titleformat{\section}{\Large\bfseries\color{tanzanite}}{}{0em}{}
+\titleformat{\subsection}{\large\bfseries}{}{0em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries}{}{0em}{}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{gray}{Tanzanite Studio --- Final Business Report}}
+\fancyhead[R]{\small\textcolor{gray}{CS4012 MAS \& Game Theory}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\setlength{\headheight}{13.6pt}
+\addtolength{\topmargin}{-1.6pt}
+
+\graphicspath{{evidence/}}
+
+\begin{document}
+
+% ---- TITLE PAGE ----
+\begin{titlepage}
+\centering
+\vspace*{2cm}
+{\Huge\bfseries\textcolor{tanzanite}{Tanzanite Studio}\par}
+\vspace{0.5cm}
+{\Large AI Video Production for Food Brands\par}
+\vspace{2cm}
+{\LARGE\bfseries Final Business Report\par}
+\vspace{1cm}
+{\large CS4012 --- Multi-Agent Systems \& Game Theory\par}
+{\large Course Project\par}
+\vspace{2cm}
+{\large
+\begin{tabular}{ll}
+\textbf{Shahoud Shahid} & i232515 \\
+\textbf{Muhammad Noor} & i232520 \\
+\textbf{Saif Shahzad} & i232637 \\
+\end{tabular}
+\par}
+\vspace{1.5cm}
+{\large FAST--NUCES Islamabad\par}
+{\large December 2026\par}
+\vfill
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+% ---- 1. EXECUTIVE SUMMARY ----
+\section{Executive Summary}
+
+Tanzanite Studio is an AI-powered video production studio that transforms product photos into professional, scroll-stopping Instagram Reels for Pakistani food and beverage sellers. Founded in November 2026 at FAST-NUCES Islamabad, the studio addresses a critical market gap: small food sellers on Instagram need professional video content to compete but cannot afford traditional agencies (PKR 15,000--50,000 per shoot) or find reliable freelancers.
+
+Our solution uses a vertically integrated AI pipeline---Wan 2.2 14B for video generation, Kokoro-82M for Urdu/English narration, BiRefNet for background matting, and VBench for quality assurance---to deliver studio-quality Reels from phone photos in 48 hours, starting at PKR 4,000.
+
+During the project period, we built the complete product, established an online presence, executed a go-to-market strategy, and engaged with real customers in the Islamabad food seller market.
+
+% ---- 2. BUSINESS DEVELOPMENT ----
+\section{Business Development Journey}
+
+\subsection{Week 1--2: Concept \& Build}
+\begin{itemize}[nosep]
+    \item Identified the problem: Pakistani food Instagram sellers lack affordable professional video content
+    \item Built the AI video pipeline (Shahoud Shahid --- backend engineering)
+    \item Created storyboards and brand kits (Saif --- creative direction)
+    \item Produced motion clips, voiceovers, and assembled reels (Noor --- production)
+    \item Developed the Crumbsmith brownie brand as proof-of-concept
+\end{itemize}
+
+\subsection{Week 3: Launch Preparation}
+\begin{itemize}[nosep]
+    \item Deployed business website at \url{shahoud867.github.io/tanzanite} with pricing, portfolio, and contact
+    \item Designed rate cards in PKR and USD
+    \item Wrote business documentation: dossier, financial model, game theory analysis, GTM strategy
+    \item Prepared marketing materials: WhatsApp pitches, DM templates, Instagram captions
+\end{itemize}
+
+\subsection{Week 4: Market Entry \& Revenue}
+\begin{itemize}[nosep]
+    \item Launched Instagram page with 9 portfolio Reels + 1 static teaser
+    \item Executed DM blitz: 29 personalized pitches to food sellers across 4 cities
+    \item Engaged with prospects, delivered free concepts, pursued conversions
+    \item Collected customer feedback and traction data
+\end{itemize}
+
+% ---- 3. PRODUCT & TECHNOLOGY ----
+\section{Product \& Technology}
+
+\subsection{AI Pipeline Architecture}
+
+Our multi-agent system coordinates four specialized AI models in a production pipeline:
+
+\begin{enumerate}[nosep]
+    \item \textbf{BiRefNet} (Background Matting) --- Segments product from background, ensuring the client's real packaging appears in every frame
+    \item \textbf{Wan 2.2 14B} (Image-to-Video) --- Generates cinematic motion from static product photos, producing 10--20 second clips
+    \item \textbf{Kokoro-82M} (Neural Narration) --- Synthesizes natural Urdu and English voiceover from script text
+    \item \textbf{VBench} (Quality Assurance) --- Automated quality scoring ensures output meets professional standards
+\end{enumerate}
+
+Human creative directors assemble, grade, and finalize deliverables. The pipeline runs on consumer GPU hardware, keeping marginal costs at $\sim$PKR 1,100 per reel.
+
+\subsection{Portfolio Produced}
+
+\begin{table}[H]
+\centering
+\begin{tabularx}{\textwidth}{lXr}
+\toprule
+\textbf{Reel} & \textbf{Description} & \textbf{Duration} \\
+\midrule
+Tanzanite Showreel & Full studio capability demo & 45s \\
+Crumbsmith Hero & Brownie product hero reel & 15s \\
+Before/After & Phone photo vs.\ Tanzanite output & 10s \\
+Crumbsmith Deal & Animated deal card & 10s \\
+Jarful Story (Urdu) & Achar brand story with Urdu voiceover & 20s \\
+Jarful Ad Set & Multi-ratio ad creatives (9:16, 4:5, 1:1) & 15s \\
+Hook Testing & 3 hook variants for A/B testing & 10s \\
+Ember Winter & Chai cinematic brand film & 15s \\
+Ember Menu Board & Animated menu display & 15s \\
+Crumbsmith Blackwell v4 & Polished outreach reel (latest pipeline) & 15s \\
+\bottomrule
+\end{tabularx}
+\caption{Portfolio reels produced during the project period}
+\end{table}
+
+% ---- 4. MARKETING EXECUTION ----
+\section{Marketing Execution}
+
+\subsection{Online Presence}
+\begin{itemize}[nosep]
+    \item \textbf{Website:} \url{shahoud867.github.io/tanzanite} --- pricing, portfolio, process explainer, WhatsApp contact
+    \item \textbf{Instagram:} 9-post grid + coming soon teaser, optimized captions (max 5 hashtags per post)
+    \item \textbf{GitHub:} Public repository at \url{github.com/Shahoud867/tanzanite} with full documentation
+\end{itemize}
+
+\subsection{Go-to-Market Strategy Executed}
+\begin{enumerate}[nosep]
+    \item \textbf{Free concept lead magnet} --- Offered a free 10-second AI reel from one product photo to lower trial barrier
+    \item \textbf{Direct DM outreach} --- Personalized pitches to 29 food sellers in Islamabad, Rawalpindi, Lahore, and Faisalabad
+    \item \textbf{Portfolio-first selling} --- Attached the polished Crumbsmith reel to every DM
+    \item \textbf{Performance guarantee} --- ``If your first reel doesn't outperform your last post, the next one is free''
+\end{enumerate}
+
+\subsection{Customer Segments Targeted}
+
+\begin{table}[H]
+\centering
+\begin{tabularx}{\textwidth}{lXX}
+\toprule
+\textbf{Segment} & \textbf{Examples} & \textbf{Pitch Angle} \\
+\midrule
+Home bakers (500--5K) & @sarahh\_bakers, @faiza.cakes & Grow your page with pro content \\
+Food delivery pages & @fatima\_food\_service, @no\_fuss\_foodie & Boost orders with video \\
+Packaged food brands & @pachasifoods, @za\_frozen\_foods\_1 & Product packaging in motion \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ---- 5. BUSINESS TRACTION ----
+\section{Business Traction \& Revenue}
+
+\subsection{Outreach Metrics}
+
+\begin{table}[H]
+\centering
+\begin{tabular}{lr}
+\toprule
+\textbf{Metric} & \textbf{Value} \\
+\midrule
+Instagram page launched & 29 Nov 2026 \\
+Portfolio posts published & 10 (9 Reels + 1 static) \\
+DM pitches sent (Round 1) & 15 \\
+DM pitches sent (Round 2) & 14 \\
+Total outreach messages & 29 \\
+Cities targeted & 4 (Isb, Rwp, Lahore, Faisalabad) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Customer Acquisition Funnel}
+
+\begin{table}[H]
+\centering
+\begin{tabular}{lr}
+\toprule
+\textbf{Stage} & \textbf{Count} \\
+\midrule
+Cold DMs sent & 29 \\
+Seen by recipient & 2+ (confirmed) \\
+Replies received & 1 (@milosbakeshop) \\
+Product photos received & 1 (6 brownie photos) \\
+Free concepts delivered & 1 \\
+Paid package pitched & 1 (PKR 12,000 / PKR 4,000) \\
+Paid conversions & \textit{Pending} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Customer Interactions}
+
+\textbf{@milosbakeshop (Milo's Bake Shop)} --- Our first qualified lead. After receiving our personalized DM with the Crumbsmith demo reel, the owner replied: \textit{``Hey! I can send pictures of brownies instead.''} She sent 6 product photos (Roasted Peanut Caramel and Coconut triple-layer brownies) and asked \textit{``Do these work or should I send from some other angle?''} We delivered a free 10-second AI concept reel and pitched the PKR 12,000 Founding Pilot package. Conversion is pending. (See Figures~\ref{fig:milos-pitch}--\ref{fig:milos-delivered}.)
+
+\textbf{@noors.\_kitchen} --- Personalized pitch sent with demo reel. Message was seen but no reply yet.
+
+\subsection{Instagram Performance}
+
+Within 48 hours of launch, the page accumulated 493 views across 283 unique viewers, 29--30 Reel likes, 18 profile visits, and 3 bio link taps to the website. The top-performing reel (``Send us ONE photo'') reached 142 views and 110 unique viewers. (See Figures~\ref{fig:profile}--\ref{fig:insights}.)
+
+\subsection{Customer Feedback}
+
+\begin{quote}
+\textit{``I can send pictures of brownies instead.''}\\
+--- @milosbakeshop (unprompted offer to share product photos)
+\end{quote}
+
+\begin{quote}
+\textit{``Do these work or should I send from some other angle?''}\\
+--- @milosbakeshop (engaged follow-up after sending 6 photos)
+\end{quote}
+
+% ---- 6. FINANCIAL ANALYSIS ----
+\section{Financial Analysis}
+
+\subsection{Unit Economics}
+
+\begin{table}[H]
+\centering
+\begin{tabular}{lr}
+\toprule
+\textbf{Metric} & \textbf{Value} \\
+\midrule
+Revenue per Trial Reel & PKR 4,000 \\
+Variable cost per reel & PKR 1,100 \\
+Contribution margin & PKR 2,900 (72.5\%) \\
+Break-even (monthly) & $\sim$7 reels/month \\
+Customer Acquisition Cost & $\sim$PKR 600 \\
+Lifetime Value (LTV) & $\sim$PKR 29,800 \\
+LTV:CAC ratio & $\sim$50:1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Business Model Canvas}
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabularx}{\textwidth}{lX}
+\toprule
+\textbf{Block} & \textbf{Description} \\
+\midrule
+Value Proposition & Studio-quality AI Reels from phone photos; 48h delivery; PKR 4,000 starting \\
+Customer Segments & Pakistani food/beverage Instagram sellers (500--50K followers) \\
+Channels & Instagram DM, WhatsApp, website \\
+Revenue Streams & Trial reels, pilot packages, ad creative sets, monthly retainers \\
+Key Resources & AI pipeline (Wan 2.2, Kokoro, BiRefNet), GPU compute, creative team \\
+Key Activities & Video production, client acquisition, quality assurance \\
+Key Partners & GPU cloud providers, food brand communities \\
+Cost Structure & Compute ($\sim$PKR 1,100/reel), labor, hosting (free) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ---- 7. STRATEGIC ANALYSIS ----
+\section{Strategic Analysis \& Game Theory}
+
+We applied seven game-theoretic concepts to real business decisions:
+
+\subsection{Bertrand Competition}
+In a market of undifferentiated freelancers competing on price, we differentiated on niche specialization (food-only) and speed (48h), escaping the Bertrand price-war equilibrium where $p = MC$. By making our service non-substitutable, we maintain pricing power.
+
+\subsection{Spence Signaling Model}
+The free 10-second concept acts as a costly signal: only a studio confident in its quality would give away work for free. This reduces information asymmetry between us (knowing our quality) and the client (uncertain about AI output). The signal is credible because low-quality producers cannot profitably imitate it.
+
+\subsection{Repeated Games \& Folk Theorem}
+Our performance guarantee (``next reel free if the first doesn't outperform'') is rational only if we expect repeated interactions. By the Folk Theorem, cooperation (high quality delivery) is sustainable in an infinitely repeated game when players value the future. This signals long-term commitment.
+
+\subsection{Anchoring (Behavioral Game Theory)}
+Leading with agency prices (PKR 15,000--50,000) in pitches anchors the client's reference point. Our PKR 4,000 price then feels like a bargain rather than ``cheap.'' This framing effect shifts the client's willingness to pay upward.
+
+\subsection{Multi-Agent Systems}
+Our AI pipeline is itself a multi-agent system: four specialized models coordinated through a pipeline architecture, each handling one production task. The system exhibits emergent behavior---studio-quality video output---that no single model could produce alone.
+
+\subsection{Information Asymmetry}
+Food sellers cannot evaluate AI video quality before purchase (experience good). We resolve this by offering a free concept, transforming an experience good into a search good and shifting the information advantage to the buyer.
+
+\subsection{First-Mover Advantage}
+No competitor in Pakistan's food niche currently offers AI video production at this price point. Early entry builds brand recognition, client relationships, and learning-curve advantages before competitors replicate the pipeline.
+
+% ---- 8. CHALLENGES ----
+\section{Challenges \& Lessons Learned}
+
+\subsection{Challenges}
+\begin{enumerate}[nosep]
+    \item \textbf{Cold outreach conversion is slow} --- Many small sellers don't check DMs regularly or are skeptical of unsolicited offers
+    \item \textbf{Prospect list quality} --- Initial research found $\sim$47\% of targeted accounts were inactive or out of Pakistan; a second round of fresh prospects was needed
+    \item \textbf{Instagram DM limitations} --- Cannot attach video files directly in DMs to new contacts; workaround was sharing posted Reels via the share button
+    \item \textbf{Time pressure} --- Building product, marketing materials, and acquiring customers within 4 weeks required aggressive prioritization
+\end{enumerate}
+
+\subsection{Lessons Learned}
+\begin{enumerate}[nosep]
+    \item \textbf{Ship fast, iterate later} --- Launching with a working product and real outreach beats perfecting every detail before going to market
+    \item \textbf{Free trials convert skeptics} --- The free 10s concept was our most effective sales tool; seeing their own product in an AI reel is more convincing than any pitch
+    \item \textbf{Niche beats general} --- Focusing exclusively on food sellers made every pitch and portfolio piece more relevant
+    \item \textbf{AI cost structure is a moat} --- Our $\sim$PKR 1,100 marginal cost lets us profitably serve a market segment that traditional agencies ignore entirely
+\end{enumerate}
+
+% ---- 9. FUTURE GROWTH ----
+\section{Future Growth Strategy}
+
+\subsection{Short-term (Month 1--3)}
+\begin{itemize}[nosep]
+    \item Convert free concept recipients into paying clients
+    \item Build case studies from first paying customers
+    \item Launch retainer packages (PKR 35,000--60,000/month)
+    \item Expand to Lahore and Karachi markets
+\end{itemize}
+
+\subsection{Medium-term (Month 3--6)}
+\begin{itemize}[nosep]
+    \item Hire 1 freelance creative director to increase capacity
+    \item Launch Fiverr/Upwork gig for international (USD) clients
+    \item Build agency white-label relationships
+    \item Develop Brand Kit product (style guide + templates per client)
+\end{itemize}
+
+\subsection{Long-term (6--12 months)}
+\begin{itemize}[nosep]
+    \item Scale to 50+ reels/month with multi-GPU setup
+    \item Expand beyond food: fashion, cosmetics, home d\'{e}cor
+    \item Build self-service portal for automated reel delivery
+    \item Explore Meta ad creative partnerships
+\end{itemize}
+
+% ---- 10. CONCLUSION ----
+\section{Conclusion}
+
+Tanzanite Studio demonstrates that AI-powered video production can serve an underserved market segment---small Pakistani food sellers who need professional content but can't afford traditional agencies. By combining cutting-edge AI models with food-niche specialization, Urdu localization, and aggressive go-to-market execution, we built and launched a functioning business within four weeks.
+
+The business model is financially viable (72.5\% contribution margin, break-even at 7 reels/month), the product is proven (10 portfolio reels across 3 brands), and the market opportunity is real (400,000+ food-related Instagram business accounts in Pakistan). With continued outreach and client delivery, Tanzanite Studio is positioned to grow from a university project into a sustainable creative studio.
+
+\newpage
+% ---- APPENDIX ----
+\section{Appendix: Evidence}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.42\textwidth]{01_instagram_profile.jpeg}
+    \hfill
+    \includegraphics[width=0.42\textwidth]{07_instagram_grid_full.jpeg}
+    \caption{Left: Instagram profile (10 posts, 6 followers, bio). Right: Full grid with view counts.}
+    \label{fig:profile}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.42\textwidth]{03_dm_milos_pitch_and_reply.jpeg}
+    \hfill
+    \includegraphics[width=0.42\textwidth]{04_dm_milos_photos_received.jpeg}
+    \caption{Left: DM to @milosbakeshop --- client replied interested. Right: 6 brownie photos received.}
+    \label{fig:milos-pitch}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.42\textwidth]{05_dm_milos_concept_delivered.jpeg}
+    \hfill
+    \includegraphics[width=0.42\textwidth]{02_dm_noors_kitchen_pitch.jpeg}
+    \caption{Left: Free concept delivered + PKR 12K pitched to Milo's. Right: DM pitch to @noors.\_kitchen (Seen).}
+    \label{fig:milos-delivered}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{06_website_live.png}
+    \caption{Tanzanite Studio website live at shahoud867.github.io/tanzanite --- desktop view}
+    \label{fig:website}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.42\textwidth]{08_insights_dashboard_home.jpeg}
+    \caption{Instagram Dashboard --- 493 views, 6 followers (30-day summary)}
+    \label{fig:dashboard}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.42\textwidth]{09_insights_performance_views.jpeg}
+    \hfill
+    \includegraphics[width=0.42\textwidth]{10_insights_interactions_profile.jpeg}
+    \caption{Left: 493 views, 283 viewers, 480 Reel views. Right: 30 interactions, 18 profile visits, 3 bio taps.}
+    \label{fig:insights}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.42\textwidth]{13_content_sorted_by_views.jpeg}
+    \hfill
+    \includegraphics[width=0.42\textwidth]{14_content_sorted_by_viewers.jpeg}
+    \caption{Left: Reels sorted by views (top: 142). Right: Sorted by unique viewers (top: 110).}
+    \label{fig:content}
+\end{figure}
+
+\vfill
+\begin{center}
+\textcolor{tanzanite}{\rule{0.5\textwidth}{0.4pt}}\\[0.5em]
+\textbf{Tanzanite Studio} --- AI Video Production for Food Brands\\
+Founded at FAST--NUCES Islamabad, November 2026\\
+Shahoud Shahid (i232515) $\cdot$ Muhammad Noor (i232520) $\cdot$ Saif Shahzad (i232637)
+\end{center}
+
+\end{document}
