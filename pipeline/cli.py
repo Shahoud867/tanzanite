@@ -17,6 +17,8 @@ from .preview_generator import generate_personal_preview
 from .qa_checker import run_qa_checklist
 
 
+import utils.transport
+import utils.session
 def main() -> None:
     parser = argparse.ArgumentParser(description="Tanzanite Studio AI Production CLI")
     sub = parser.add_subparsers(dest="cmd", required=True)
