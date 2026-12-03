@@ -216,7 +216,7 @@ async def submit_free_idea(
     return {
         "ok": True,
         "lead_id": lead_id,
-        "message": f"Received! Shahoud & Saif have your brief for {business}. Your custom 10-second concept will arrive on WhatsApp ({whatsapp}).",
+        "message": f"Received! Tanzanite Studio has your brief for {business}. Your custom 10-second concept will arrive on WhatsApp ({whatsapp}).",
         "photo_received": bool(saved_photo),
         "preview_url": preview_url,
         "whatsapp_prefill": wa_msg,
@@ -411,7 +411,7 @@ def create_invoice(req: InvoiceReq) -> dict[str, Any]:
     conn.close()
     today = datetime.now(timezone.utc).strftime("%d %b %Y")
     text = f"""INVOICE #{inv_no}                         Date: {today}
-From: Tanzanite Studio | tanzanitestudio.pk@gmail.com | @tanzanitestudio.pk
+From: Tanzanite Studio | +92 330 3077077 | tanzanitestudio.pk@gmail.com | @tanzanitestudio.pk
 To: {req.business}
 
 Item: {req.offer_name} (Qty: 1) — PKR {req.amount_pkr:,}

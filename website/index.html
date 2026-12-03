@@ -4,19 +4,19 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Tanzanite Studio — AI Video Studio · Product Films, Ad Sets & Reels in 48h</title>
+  <title>Tanzanite Studio — Commercial AI Video Studio · Product Films &amp; Ad Sets in 48h</title>
   <meta name="description"
-    content="Tanzanite Studio turns existing product photos into broadcast-finish vertical films and Meta ad sets in 48 hours. Real packaging locked, three tested hooks, EN + Urdu." />
+    content="Tanzanite Studio turns ordinary product photos into broadcast-finish vertical films and Meta ad sets in 48 hours. Real packaging locked, three tested hooks, EN + Urdu." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://shahoud867.github.io/tanzanite/" />
-  <meta property="og:title" content="Tanzanite Studio — AI Video Studio · Broadcast Finish in 48h" />
+  <meta property="og:title" content="Tanzanite Studio — Commercial AI Video Studio · Broadcast Finish in 48h" />
   <meta property="og:description"
     content="Ordinary product photos in. Broadcast-finish Reels and Meta ad sets out. 100% real packaging, 3 tested hooks, delivered in 48 hours." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://shahoud867.github.io/tanzanite/" />
   <meta property="og:image" content="https://shahoud867.github.io/tanzanite/assets/images/poster_showreel.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Tanzanite Studio — AI Video Studio · Broadcast Finish in 48h" />
+  <meta name="twitter:title" content="Tanzanite Studio — Commercial AI Video Studio · Broadcast Finish in 48h" />
   <meta name="twitter:description"
     content="Ordinary product photos in. Broadcast-finish Reels and Meta ad sets out in 48 hours." />
   <meta name="twitter:image" content="https://shahoud867.github.io/tanzanite/assets/images/poster_showreel.jpg" />
@@ -26,8 +26,10 @@
     "@type": "ProfessionalService",
     "name": "Tanzanite Studio",
     "url": "https://shahoud867.github.io/tanzanite/",
+    "telephone": "+923303077077",
+    "email": "tanzanitestudio.pk@gmail.com",
     "image": "https://shahoud867.github.io/tanzanite/assets/images/poster_showreel.jpg",
-    "description": "AI-first commercial video and ad creative studio turning real product photos into broadcast-finish vertical Reels and Meta ad sets in 48 hours.",
+    "description": "Commercial AI video and ad creative studio turning real product photos into broadcast-finish vertical Reels and Meta ad sets in 48 hours.",
     "areaServed": ["PK", "AE", "GB", "US"],
     "sameAs": ["https://instagram.com/tanzanitestudio.pk"]
   }
@@ -36,8 +38,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700;900&family=Geist+Mono:wght@400;500&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" />
-  <link rel="stylesheet" href="styles.css?v=5" />
+    href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;900&family=Geist+Mono:wght@400;500&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" />
+  <link rel="stylesheet" href="styles.css?v=6" />
 </head>
 
 <body>
@@ -46,17 +48,9 @@
     <div class="prog__f" id="progF"></div>
   </div>
 
-  <!-- Anime.js createAnimatable Custom Cursor (GPU Transform Only) -->
-  <div class="cur" id="curDot" aria-hidden="true"></div>
+  <!-- Interactive Media Cursor Pill (Visible only on interactive media cards) -->
   <div class="cur-r" id="curRing" aria-hidden="true">
     <div class="cur-r__inner"><span id="curLabel">PLAY</span></div>
-  </div>
-
-  <!-- VisibleAI-Style Curtain Preloader -->
-  <div class="loader" id="loader" aria-hidden="true">
-    <div class="loader__n"><span id="loadN">0</span><sup>%</sup></div>
-    <span class="mono loader__meta">Tanzanite Studio · Loading the films</span>
-    <span class="mono loader__meta2">AI video studio · EN + UR · 48h delivery</span>
   </div>
 
   <!-- Navigation Bar -->
@@ -72,9 +66,23 @@
       <a href="#method" data-i18n="nav_method">Method</a>
       <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
       <a href="#faq" data-i18n="nav_faq">FAQ</a>
+      <a href="#free-idea" data-i18n="nav_contact">Contact</a>
     </nav>
 
     <div class="nav__r">
+      <a class="nav-phone mono" href="tel:+923303077077" title="Call Tanzanite Studio">0330-3077077</a>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode" title="Toggle theme"
+        onclick="toggleTheme()">
+        <svg class="ico-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+        </svg>
+        <svg class="ico-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+        </svg>
+      </button>
       <div class="lang-pill" role="group" aria-label="Language">
         <button type="button" class="active" data-lang="en" onclick="setLang('en')">EN</button>
         <button type="button" data-lang="ur" onclick="setLang('ur')">UR</button>
@@ -91,37 +99,41 @@
     <div class="drawer__links">
       <a href="#work" onclick="toggleDrawer()"><span>Selected Work</span><span class="mono">01</span></a>
       <a href="#lab" onclick="toggleDrawer()"><span>Proof Lab</span><span class="mono">02</span></a>
-      <a href="#method" onclick="toggleDrawer()"><span>Method &amp; Blackwell GPU</span><span class="mono">03</span></a>
+      <a href="#method" onclick="toggleDrawer()"><span>Our Method</span><span class="mono">03</span></a>
       <a href="#pricing" onclick="toggleDrawer()"><span>Packages (PKR &amp; USD)</span><span class="mono">04</span></a>
-      <a href="#free-idea" onclick="toggleDrawer()"><span>Send One Photo</span><span class="mono">05</span></a>
+      <a href="#faq" onclick="toggleDrawer()"><span>FAQ</span><span class="mono">05</span></a>
+      <a href="#free-idea" onclick="toggleDrawer()"><span>Start a Project</span><span class="mono">06</span></a>
     </div>
     <div class="drawer__side">
-      <a class="arrow" href="ops.html">Founders CRM &amp; Ops Hub</a>
+      <span class="mono ac">Direct Studio Desk</span>
+      <a class="arrow" href="tel:+923303077077">Call 0330-3077077</a>
+      <a class="arrow"
+        href="https://wa.me/923303077077?text=Assalam%20o%20Alaikum%20Tanzanite%20Studio!%20I'd%20like%20to%20discuss%20a%20video%20campaign%20for%20our%20brand."
+        target="_blank" rel="noopener">WhatsApp Studio Desk</a>
+      <a class="arrow" href="mailto:tanzanitestudio.pk@gmail.com">tanzanitestudio.pk@gmail.com</a>
       <a class="arrow" href="assets/docs/Tanzanite_Studio_Price_Sheet_PKR.pdf" target="_blank">Pakistan Rate Card
         (PDF)</a>
       <a class="arrow" href="assets/docs/Tanzanite_Studio_Price_Sheet_USD.pdf" target="_blank">Global USD Rate Card
         (PDF)</a>
-      <a class="arrow"
-        href="https://wa.me/923000000000?text=Assalam%20o%20Alaikum%20Tanzanite%20Studio!%20Let's%20discuss%20a%20video%20ad%20for%20our%20brand."
-        target="_blank" rel="noopener">WhatsApp Studio Desk</a>
-      <span class="mono" style="margin-top:12px;">AI video studio · FAST-NUCES Islamabad · @tanzanitestudio.pk</span>
+      <span class="mono" style="margin-top:12px;">Commercial AI video studio · Islamabad &amp; Global · @tanzanitestudio.pk</span>
     </div>
   </div>
 
   <main id="main">
     <!-- ═══════════════════════════════════════════════════════════════
-         HERO — Architectural Wordmark + Scramble Telemetry + Draggable Shelf
+         HERO — Architectural Wordmark + Telemetry + Draggable Film Shelf
          ═══════════════════════════════════════════════════════════════ -->
     <section class="hero wrap">
       <div class="hero__top">
         <span class="mono fg">
-          <span data-scr>AI VIDEO STUDIO.</span><br />
+          <span data-scr>COMMERCIAL AI VIDEO STUDIO.</span><br />
           <span data-scr>REAL PRODUCT LOCK.</span><br />
           <span data-scr>DELIVERED IN 48 HOURS.</span>
         </span>
         <span class="mono" style="text-align:right;">
           <span data-scr>ISLAMABAD · GLOBAL REMOTE</span><br />
-          <span class="ac" data-scr>5 FOUNDING SLOTS OPEN THIS WEEK</span>
+          <a class="ac" href="https://wa.me/923303077077?text=Assalam%20o%20Alaikum%20Tanzanite%20Studio!%20Let's%20discuss%20a%20video%20ad%20for%20our%20brand."
+            target="_blank" rel="noopener">DIRECT DESK · 0330-3077077 ↗</a>
         </span>
       </div>
 
@@ -135,12 +147,12 @@
             Your ordinary product photos in. Broadcast-finish Reels and Meta ad sets out — in 48 hours. Your real
             packaging stays untouched in every shot, paired with three tested hooks and zero studio shoots.
           </p>
-          <div style="display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:26px;">
-            <a class="btn-solid" href="#free-idea" data-cur="OPEN" data-i18n="hero_cta_1">Get a free 10s concept →</a>
+          <div class="hero__actions">
+            <a class="btn-solid" href="#free-idea" data-i18n="hero_cta_1">Get a free 10s concept →</a>
             <button class="playreel-trig" type="button" data-cur="PLAY"
               onclick="openLightbox('assets/videos/00_tanzanite_showreel_45s.mp4?v=3', 'Tanzanite Studio — 45s Showreel · Every piece started from one ordinary product photo')">
               <span class="tri">▶</span>
-              <span class="mono fg" data-scr>Play the showreel · 0:45 · sound on</span>
+              <span class="mono fg">Play the showreel · 0:45 · sound on</span>
             </button>
           </div>
         </div>
@@ -161,7 +173,7 @@
         </div>
       </div>
 
-      <!-- Anime.js Draggable Film Shelf (1 active lead decoder; hover-to-play on neighbours for locked 120fps) -->
+      <!-- Draggable Film Shelf -->
       <div class="film-ribbon-wrap" id="ribbonWrap" data-cur="DRAG" aria-label="Drag to explore studio films">
         <div class="film-ribbon" id="filmRibbon">
           <div class="ribbon-plane"
@@ -173,7 +185,7 @@
           </div>
 
           <div class="ribbon-plane"
-            onclick="openLightbox('assets/videos/01_crumbsmith_hero_15s.mp4?v=3', '01 · Crumbsmith Bakehouse — Belgian Couverture Hero (Kokoro London VO)')">
+            onclick="openLightbox('assets/videos/01_crumbsmith_hero_15s.mp4?v=3', '01 · Crumbsmith Bakehouse — Belgian Couverture Hero')">
             <video class="hover-vid" src="assets/videos/01_crumbsmith_hero_15s.mp4?v=3"
               poster="assets/images/01_crumbsmith_hero_15s.jpg?v=4" muted loop playsinline preload="none"></video>
             <div class="plane-cap"><span class="mono" style="color:#fff;">01 · Crumbsmith</span><span class="mono"
@@ -189,7 +201,7 @@
           </div>
 
           <div class="ribbon-plane"
-            onclick="openLightbox('assets/videos/08_ember_winter_cinematic_15s.mp4?v=3', '08 · Ember & Elaichi F-7 — Margalla Winter Nocturne')">
+            onclick="openLightbox('assets/videos/08_ember_winter_cinematic_15s.mp4?v=3', '08 · Ember &amp; Elaichi F-7 — Margalla Winter Nocturne')">
             <video class="hover-vid" src="assets/videos/08_ember_winter_cinematic_15s.mp4?v=3"
               poster="assets/images/08_ember_winter_cinematic_15s.jpg?v=4" muted loop playsinline
               preload="none"></video>
@@ -198,7 +210,7 @@
           </div>
 
           <div class="ribbon-plane"
-            onclick="openLightbox('assets/videos/09_ember_menu_board_15s.mp4?v=3', '09 · Ember & Elaichi — Architectural Frosted Menu Screen')">
+            onclick="openLightbox('assets/videos/09_ember_menu_board_15s.mp4?v=3', '09 · Ember &amp; Elaichi — Architectural Frosted Menu Screen')">
             <video class="hover-vid" src="assets/videos/09_ember_menu_board_15s.mp4?v=3"
               poster="assets/images/09_ember_menu_board_15s.jpg?v=4" muted loop playsinline preload="none"></video>
             <div class="plane-cap"><span class="mono" style="color:#fff;">09 · Café Menu</span><span class="mono"
@@ -215,7 +227,7 @@
           </div>
         </div>
       </div>
-      <div style="display:flex;justify-content:space-between;margin-top:8px;">
+      <div class="ribbon-foot">
         <span class="mono">Drag ribbon to browse · Click any film for full quality + sound</span>
         <a class="mono fg arrow" href="#work">See all 9 pieces</a>
       </div>
@@ -228,14 +240,14 @@
       <div class="rule ac anim-rule"></div>
       <div class="eyebrow" style="margin-top:24px;">
         <span class="mono idx">01</span>
-        <span class="mono">Selected work — the whole shelf</span>
+        <span class="mono">Selected work — commercial showcase</span>
       </div>
 
       <div class="shelf-head">
         <div>
           <h2 class="h2 ur-t" data-i18n="work_h2">Nine commercial pieces. Built from static photos.</h2>
-          <p class="body" style="margin-top:12px;">Concept films produced entirely by our pipeline for three sample
-            brands—showing the exact craft, brand-calibrated voices, and ad formats you receive.</p>
+          <p class="body" style="margin-top:12px;">Produced entirely in-house across bakery, packaged D2C, and specialty
+            hospitality—showing the exact craft, voice direction, and ad formats your brand receives.</p>
         </div>
 
         <div class="seg-bar" role="tablist" aria-label="Filter portfolio">
@@ -255,15 +267,15 @@
             <video class="loop-vid" src="assets/videos/01_crumbsmith_hero_15s.mp4?v=3"
               poster="assets/images/01_crumbsmith_hero_15s.jpg?v=3" muted loop playsinline preload="metadata"
               onmouseover="this.play()" onmouseout="if(this.muted)this.pause()"></video>
-            <div class="media-top"><span class="pill-dark">01 · Sample Brand</span><span class="pill-dark">0:15</span>
+            <div class="media-top"><span class="pill-dark">01 · Hero Film</span><span class="pill-dark">0:15</span>
             </div>
             <button type="button" class="media-sound-btn"
               onclick="event.stopPropagation();toggleInlineSound(this)">Sound on</button>
           </div>
           <div class="work-info">
-            <span class="mono ac">Bakery · Hero Launch · London Neural VO</span>
+            <span class="mono ac">Bakery · Hero Launch · Editorial English VO</span>
             <h3>Crumbsmith — Dark Belgian Couverture</h3>
-            <p>Rack-focus macro opening, filmic halation grade, frosted PKR 1,200 pill, and human-grade English
+            <p>Rack-focus macro opening, filmic halation grade, frosted PKR 1,200 pill, and warm studio English
               narration.</p>
           </div>
         </article>
@@ -329,7 +341,7 @@
         <!-- 08 -->
         <article class="work-card" data-cat="cafe featured">
           <div class="work-media" data-cur="PLAY"
-            onclick="openLightbox('assets/videos/08_ember_winter_cinematic_15s.mp4?v=3', '08 · Ember & Elaichi F-7 — Margalla Winter Nocturne')">
+            onclick="openLightbox('assets/videos/08_ember_winter_cinematic_15s.mp4?v=3', '08 · Ember &amp; Elaichi F-7 — Margalla Winter Nocturne')">
             <video class="loop-vid" src="assets/videos/08_ember_winter_cinematic_15s.mp4?v=3"
               poster="assets/images/08_ember_winter_cinematic_15s.jpg?v=3" muted loop playsinline preload="metadata"
               onmouseover="this.play()" onmouseout="if(this.muted)this.pause()"></video>
@@ -341,18 +353,18 @@
           <div class="work-info">
             <span class="mono ac">Specialty Café · Nocturnal Lounge + VO</span>
             <h3>Ember &amp; Elaichi — Margalla Dusk</h3>
-            <p>Teal-and-amber winter grading, green cardamom macro, nocturnal Cm9 groove, and terrace narration.</p>
+            <p>Teal-and-amber winter grading, green cardamom macro, nocturnal lounge groove, and terrace narration.</p>
           </div>
         </article>
 
         <!-- 09 -->
         <article class="work-card" data-cat="cafe featured">
           <div class="work-media" data-cur="PLAY"
-            onclick="openLightbox('assets/videos/09_ember_menu_board_15s.mp4?v=3', '09 · Ember & Elaichi — Architectural Café Menu Screen')">
+            onclick="openLightbox('assets/videos/09_ember_menu_board_15s.mp4?v=3', '09 · Ember &amp; Elaichi — Architectural Café Menu Screen')">
             <video class="loop-vid" src="assets/videos/09_ember_menu_board_15s.mp4?v=3"
               poster="assets/images/09_ember_menu_board_15s.jpg?v=3" muted loop playsinline preload="metadata"
               onmouseover="this.play()" onmouseout="if(this.muted)this.pause()"></video>
-            <div class="media-top"><span class="pill-dark">09 · Code Motion</span><span class="pill-dark">0:15</span>
+            <div class="media-top"><span class="pill-dark">09 · Motion Menu</span><span class="pill-dark">0:15</span>
             </div>
             <button type="button" class="media-sound-btn"
               onclick="event.stopPropagation();toggleInlineSound(this)">Sound on</button>
@@ -360,7 +372,7 @@
           <div class="work-info">
             <span class="mono ac">Café Display · Frosted Glass Typography</span>
             <h3>Ember &amp; Elaichi — Winter Evening Menu</h3>
-            <p>Razor-sharp code-generated motion board over live blurred video for café TVs and Instagram Stories.</p>
+            <p>Razor-sharp animated menu board over live atmospheric video for café screens and Instagram Stories.</p>
           </div>
         </article>
 
@@ -396,14 +408,14 @@
           <div class="work-info">
             <span class="mono ac">Shopify &amp; Daraz · 100% Real Label</span>
             <h3>Jarful Achar — Gallery Packshot Lock</h3>
-            <p>Studio relighting around your real container—built for e-commerce listings with zero AI text warp.</p>
+            <p>Studio relighting around your real container—built for e-commerce listings with zero label warp.</p>
           </div>
         </article>
 
         <!-- 07 -->
         <article class="work-card" data-cat="cafe" hidden>
           <div class="work-media" data-cur="PLAY"
-            onclick="openLightbox('assets/videos/07_ember_3hooks_test_10s.mp4?v=3', '07 · Ember & Elaichi — 3-Hook Split Test')">
+            onclick="openLightbox('assets/videos/07_ember_3hooks_test_10s.mp4?v=3', '07 · Ember &amp; Elaichi — 3-Hook Split Test')">
             <video src="assets/videos/07_ember_3hooks_test_10s.mp4?v=3"
               poster="assets/images/07_ember_3hooks_test_10s.jpg?v=3" muted loop playsinline preload="none"></video>
             <div class="media-top"><span class="pill-dark">07 · 3× Hook Pack</span><span class="pill-dark">0:10</span>
@@ -463,7 +475,7 @@
             <span class="mono ac">Input vs. Output · Drag Handle</span>
             <h3 class="h3" style="margin-top:6px;">One counter photo → Broadcast grade.</h3>
             <p class="body" style="margin-top:8px;">Drag across the frame. Your real product geometry never mutates; our
-              pipeline builds warm tungsten rim-light, halation, and optical depth.</p>
+              compositing builds warm tungsten rim-light, halation, and optical depth.</p>
 
             <div class="ba-frame" id="baSlider" data-cur="DRAG">
               <img src="assets/images/compare_after_studio.jpg?v=3" alt="After studio grade" />
@@ -486,13 +498,13 @@
         <div class="lab-col-r">
           <div class="lab-surface">
             <span class="mono ac">Creative Optimization · Live Switcher</span>
-            <h3 class="h3" style="margin-top:6px;">One shoot. Three testable hooks.</h3>
-            <p class="body" style="margin-top:8px;">Generation is cheap now; selecting the winning first 2 seconds is
-              the bottleneck. Switch hooks below and tap sound to compare narration vs. pure ASMR:</p>
+            <h3 class="h3" style="margin-top:6px;">One brief. Three testable hooks.</h3>
+            <p class="body" style="margin-top:8px;">Winning the first two seconds drives ROAS. Switch hooks below and
+              tap sound to compare editorial narration against pure culinary ASMR:</p>
 
             <div class="seg-bar" role="tablist">
               <button type="button" class="seg-btn active"
-                onclick="switchLabHook('assets/videos/07_ember_hook_a_10s.mp4?v=3', 'Hook A — Curiosity Question (Kokoro London VO)', '46%', 46, this)">01
+                onclick="switchLabHook('assets/videos/07_ember_hook_a_10s.mp4?v=3', 'Hook A — Curiosity Question (Editorial English VO)', '46%', 46, this)">01
                 · Question</button>
               <button type="button" class="seg-btn"
                 onclick="switchLabHook('assets/videos/07_ember_hook_b_10s.mp4?v=3', 'Hook B — Pure Culinary ASMR (No Voiceover)', '54%', 54, this)">02
@@ -513,7 +525,7 @@
               <div>
                 <span class="mono">Active variant</span>
                 <p style="font-size:17px;font-weight:500;margin:6px 0 18px;" id="hookLabTitle">Hook A — Curiosity
-                  Question (Kokoro London VO)</p>
+                  Question (Editorial English VO)</p>
 
                 <div style="display:flex;justify-content:space-between;" class="mono">
                   <span>Benchmark 3-sec hold</span>
@@ -524,8 +536,8 @@
                 </div>
 
                 <p class="body" style="font-size:14px;margin-top:20px;">
-                  Affluent cafés &amp; bakeries never get robotic Urdu translator voices—we pair luxury spots with
-                  human-grade British/US narration or pure espresso &amp; pour ASMR.
+                  Every film is audio-directed to match your brand positioning—pairing specialty hospitality and
+                  artisanal brands with studio-grade English narration or crisp espresso &amp; pour ASMR.
                 </p>
               </div>
             </div>
@@ -535,37 +547,27 @@
     </section>
 
     <!-- ═══════════════════════════════════════════════════════════════
-         03 · METHOD — VisibleAI Five Principles + Anime.js Stagger Matrix & SVG
+         03 · METHOD — Four Commercial Standards + Scroll-Synced Workflow
          ═══════════════════════════════════════════════════════════════ -->
     <section class="sec wrap" id="method">
       <div class="rule ac anim-rule"></div>
       <div class="eyebrow" style="margin-top:24px;">
         <span class="mono idx">03</span>
-        <span class="mono">Method — how the machine works</span>
+        <span class="mono">Method — how every film is crafted</span>
       </div>
 
-      <div class="grid" style="margin-bottom:24px;">
-        <div style="grid-column:1 / 8;">
-          <h2 class="h2 ur-t" data-i18n="method_h2">Four things we hold to on every job, so nothing reads as a prompt.
+      <div class="grid" style="margin-bottom:32px;">
+        <div class="method-head-l">
+          <h2 class="h2 ur-t" data-i18n="method_h2">Four standards we hold to on every job, so nothing reads as generic.
           </h2>
         </div>
-        <div style="grid-column:8 / 13;align-self:end;">
-          <p class="body">Backed by multi-agent film planning (<em>FilmAgent</em>), automatic 5-metric <em>VBench</em>
-            selection, and a <strong>96 GB NVIDIA RTX Pro 6000 Blackwell</strong> pipeline on MoLab.</p>
+        <div class="method-head-r">
+          <p class="body">Directed by commercial editors and built around precision product lock—every frame is
+            art-directed, sound-designed, and quality-checked for broadcast polish before delivery.</p>
         </div>
       </div>
 
-      <!-- Interactive Anime.js 2D Stagger Ripple Matrix (Signature juliangarnier/anime Showcase) -->
-      <div class="stagger-stage">
-        <div class="stagger-head">
-          <span class="mono fg">Interactive Anime.js 4.5 Signal Field — Click any node to trigger multi-take evaluation
-            wave</span>
-          <span class="mono ac" id="matrixReadout">80 TAKES EVALUATED · TOP 4 SELECTED</span>
-        </div>
-        <div class="dot-matrix" id="dotMatrix" aria-label="Interactive Anime.js stagger grid"></div>
-      </div>
-
-      <!-- Numbered Editorial Rows (Exact VisibleAI /method Architecture) -->
+      <!-- Numbered Editorial Rows -->
       <div class="rule anim-rule"></div>
       <div class="grid method-row">
         <div class="method-idx"><span class="mono fg">01</span></div>
@@ -573,11 +575,11 @@
           <h3 class="h3">Product truth</h3>
         </div>
         <div class="method-copy">
-          <p class="body">Every job starts with MIT-licensed BiRefNet cutouts of your real container, brownie, or cup.
-            AI builds the scene, steam, and studio light—never redrawing your label or changing what customers receive.
-          </p>
+          <p class="body">Every campaign starts with precision studio extraction of your real container, pastry, or cup.
+            We build the scene, steam, and tungsten lighting around it—never redrawing your label or changing what
+            customers receive.</p>
         </div>
-        <div class="method-tag"><span class="mono">BiRefNet + LUT</span></div>
+        <div class="method-tag"><span class="mono">True-to-SKU</span></div>
       </div>
 
       <div class="rule anim-rule"></div>
@@ -587,25 +589,25 @@
           <h3 class="h3">Brand-matched sound</h3>
         </div>
         <div class="method-copy">
-          <p class="body">We write, board, and calibrate audio to your clientele before rendering a frame: velvety
-            Kokoro-82M English narration or pure ASMR foley for upscale urban brands; poetic bilingual titles for
-            heritage D2C.</p>
+          <p class="body">We script, storyboard, and calibrate audio to your clientele before production begins: velvety
+            English editorial narration or pure culinary ASMR for upscale urban brands, and poetic bilingual direction
+            for heritage D2C.</p>
         </div>
-        <div class="method-tag"><span class="mono">Gate 1 · Saif</span></div>
+        <div class="method-tag"><span class="mono">Sonic Direction</span></div>
       </div>
 
       <div class="rule anim-rule"></div>
       <div class="grid method-row">
         <div class="method-idx"><span class="mono fg">03</span></div>
         <div class="method-title">
-          <h3 class="h3">Blackwell 96 GB scale</h3>
+          <h3 class="h3">Multi-take creative QA</h3>
         </div>
         <div class="method-copy">
-          <p class="body">Running reactive Marimo notebooks on MoLab's NVIDIA RTX Pro 6000 Blackwell GPU (96 GB VRAM),
-            we run full 14-billion-parameter Wan 2.2 image-to-video in native bfloat16—four takes per shot, ranked by
-            VBench.</p>
+          <p class="body">Every shot is generated across multiple director takes and reviewed frame-by-frame for
+            realistic physics, lighting continuity, and clean safe-zone typography—so only broadcast-ready cuts reach
+            your ad account.</p>
         </div>
-        <div class="method-tag"><span class="mono">Gate 2 · QA</span></div>
+        <div class="method-tag"><span class="mono">Studio QA</span></div>
       </div>
 
       <div class="rule anim-rule"></div>
@@ -615,21 +617,20 @@
           <h3 class="h3">Calendar velocity</h3>
         </div>
         <div class="method-copy">
-          <p class="body">A rewrite is a re-render, not a reshoot. One brief outputs 9:16 Reels, 4:5 Meta feed ads, 1:1
-            carousels, and C2PA provenance credentials in 48 hours—turning 30 hours of shoot week into a 3-minute
-            upload.</p>
+          <p class="body">A rewrite is a fast re-edit, not a reshoot. One brief outputs 9:16 Reels, 4:5 Meta feed ads,
+            and 1:1 catalog creatives in 48 hours—turning a week-long studio shoot into a three-minute upload.</p>
         </div>
-        <div class="method-tag"><span class="mono">Gate 3 · 48h</span></div>
+        <div class="method-tag"><span class="mono">48h Delivery</span></div>
       </div>
 
-      <!-- Scroll-Drawn SVG Pipeline (`createDrawable` + `createMotionPath`) -->
+      <!-- Scroll-Drawn SVG Workflow -->
       <div class="svg-frame">
         <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:16px;">
-          <span class="mono fg">System Dataflow · Scroll-synced SVG path</span>
-          <span class="mono">3 Human Gates · Zero Unchecked Frames</span>
+          <span class="mono fg">Production Workflow · Brief to Broadcast</span>
+          <span class="mono">3 Creative Reviews · Zero Unchecked Frames</span>
         </div>
         <svg id="pipeSvg" viewBox="0 0 1080 120" width="100%" style="display:block;overflow:visible;"
-          aria-label="Pipeline diagram">
+          aria-label="Production workflow diagram">
           <path d="M 70 60 C 210 10, 270 110, 390 60 C 510 10, 570 110, 690 60 C 810 10, 880 110, 1010 60"
             stroke="var(--line)" stroke-width="2" fill="none" />
           <path id="pipePath" d="M 70 60 C 210 10, 270 110, 390 60 C 510 10, 570 110, 690 60 C 810 10, 880 110, 1010 60"
@@ -637,20 +638,20 @@
           <circle id="pipeOrb" r="5.5" fill="var(--violet)" />
 
           <g transform="translate(10, 36)">
-            <rect width="130" height="48" rx="24" fill="var(--bg)" stroke="var(--line-2)" /><text x="65" y="29"
+            <rect width="135" height="48" rx="24" fill="var(--bg)" stroke="var(--line-2)" /><text x="67.5" y="29"
               text-anchor="middle" font-family="Geist Mono" font-size="10.5" fill="var(--fg)">01 PHOTOS IN</text>
           </g>
-          <g transform="translate(320, 36)">
-            <rect width="145" height="48" rx="24" fill="var(--bg)" stroke="var(--violet)" /><text x="72" y="29"
-              text-anchor="middle" font-family="Geist Mono" font-size="10.5" fill="var(--fg)">02 GATE 1 · HOOKS</text>
+          <g transform="translate(315, 36)">
+            <rect width="155" height="48" rx="24" fill="var(--bg)" stroke="var(--violet)" /><text x="77.5" y="29"
+              text-anchor="middle" font-family="Geist Mono" font-size="10.5" fill="var(--fg)">02 SCRIPT &amp; HOOKS</text>
           </g>
-          <g transform="translate(615, 36)">
-            <rect width="155" height="48" rx="24" fill="var(--bg)" stroke="var(--line-2)" /><text x="77" y="29"
-              text-anchor="middle" font-family="Geist Mono" font-size="10.5" fill="var(--fg)">03 WAN 14B · VO</text>
+          <g transform="translate(610, 36)">
+            <rect width="165" height="48" rx="24" fill="var(--bg)" stroke="var(--line-2)" /><text x="82.5" y="29"
+              text-anchor="middle" font-family="Geist Mono" font-size="10.5" fill="var(--fg)">03 MOTION &amp; AUDIO</text>
           </g>
-          <g transform="translate(935, 36)">
-            <rect width="135" height="48" rx="24" fill="var(--violet)" /><text x="67" y="29" text-anchor="middle"
-              font-family="Geist Mono" font-size="10.5" fill="#FFFFFF">04 48H LIVE</text>
+          <g transform="translate(930, 36)">
+            <rect width="140" height="48" rx="24" fill="var(--violet)" /><text x="70" y="29" text-anchor="middle"
+              font-family="Geist Mono" font-size="10.5" fill="#FFFFFF">04 48H DELIVERY</text>
           </g>
         </svg>
       </div>
@@ -694,9 +695,9 @@
             <div class="p-num">PKR 4,000</div>
             <span class="mono">48h delivery · 100% upfront</span>
             <ul class="p-list">
-              <li>1 vertical AI film (10–20s, 1080×1920)</li>
-              <li>Real product cutout &amp; packaging lock</li>
-              <li>Kokoro neural narration or ASMR groove</li>
+              <li>1 vertical commercial film (10–20s, 1080×1920)</li>
+              <li>100% real product &amp; packaging lock</li>
+              <li>Studio narration or bespoke culinary ASMR score</li>
               <li>1 revision round + next-one-free guarantee</li>
             </ul>
           </div>
@@ -704,19 +705,20 @@
         </div>
 
         <div class="p-card ac-border">
+          <span class="p-badge mono">Most Popular</span>
           <div>
-            <span class="mono ac">02 · First 5 Clients Only</span>
+            <span class="mono ac">02 · Launch Campaign</span>
             <h3 class="h3" style="margin-top:6px;">Founding Pilot</h3>
             <div class="p-num">PKR 12,000</div>
             <span class="mono">72h delivery · 50% / 50% split</span>
             <ul class="p-list">
-              <li>3 vertical AI films + 3 matching Static Ads</li>
-              <li>Ad Creative Set upgrade (2 vids + 6 ads): PKR 15K</li>
+              <li>3 vertical commercial films + 3 matching Static Ads</li>
+              <li>Ad Creative Set upgrade (2 films + 6 ads): PKR 15K</li>
               <li>100% of PKR 12,000 credits toward Month 1 Retainer</li>
-              <li>1 revision per film + C2PA provenance</li>
+              <li>1 revision per film + full commercial rights</li>
             </ul>
           </div>
-          <a class="btn-solid" href="#free-idea" onclick="pickPackage('Founding Pilot — PKR 12,000')">Claim Founding
+          <a class="btn-solid" href="#free-idea" onclick="pickPackage('Founding Pilot — PKR 12,000')">Claim Pilot
             Slot →</a>
         </div>
 
@@ -729,8 +731,8 @@
             <ul class="p-list">
               <li>2 weekly batches + dedicated client Brand Kit</li>
               <li>Monthly 1-page results &amp; hook-winner report</li>
-              <li>Ramadan 2027 Pack (8 films, Jan): PKR 45K (10K dep.)</li>
-              <li>Agency White-Label: PKR 3,500/vid · Café Hubs: 3K</li>
+              <li>Seasonal &amp; Ramadan Campaign Packs available</li>
+              <li>White-label agency &amp; multi-outlet rates available</li>
             </ul>
           </div>
           <a class="btn-outline" href="#free-idea" onclick="pickPackage('Starter Monthly — PKR 35,000/mo')">Start
@@ -748,25 +750,26 @@
             <span class="mono">48–72h delivery · 2 revisions</span>
             <ul class="p-list">
               <li>1 × 15s vertical product film in 3 ratios (9:16, 4:5, 1:1)</li>
-              <li>100% real SKU packaging locked via BiRefNet</li>
-              <li>Human-grade British/US narration or ASMR score</li>
-              <li>Fiverr starter gigs also open ($40 / $90 / $180)</li>
+              <li>100% real SKU packaging &amp; label locked</li>
+              <li>Studio British/US narration or bespoke ASMR score</li>
+              <li>Full commercial rights &amp; ad-ready exports</li>
             </ul>
           </div>
           <a class="btn-outline" href="#free-idea" onclick="pickPackage('Global Trial Ad — $99')">Book $99 Trial →</a>
         </div>
 
         <div class="p-card ac-border">
+          <span class="p-badge mono">Most Popular</span>
           <div>
             <span class="mono ac">02 · Performance Testing</span>
             <h3 class="h3" style="margin-top:6px;">D2C Launch Pack</h3>
             <div class="p-num">$349</div>
-            <span class="mono">4-day turnaround · Compare vs. $649 avg</span>
+            <span class="mono">4-day turnaround · 4 distinct hooks</span>
             <ul class="p-list">
-              <li>4 vertical AI video ads with 4 distinct hooks</li>
-              <li>Matching frosted static creatives for Meta &amp; Shopify</li>
-              <li>Wan 2.2 14B Blackwell motion + VBench QA</li>
-              <li>C2PA Content Credentials &amp; EU Art. 50 disclosure</li>
+              <li>4 vertical video ads engineered with 4 tested hooks</li>
+              <li>Matching static creatives for Meta, TikTok &amp; Shopify</li>
+              <li>Cinema-grade motion synthesis &amp; frame-by-frame QA</li>
+              <li>Full commercial rights &amp; platform-compliant delivery</li>
             </ul>
           </div>
           <a class="btn-solid" href="#free-idea" onclick="pickPackage('Global Launch Pack — $349')">Book Launch Pack
@@ -780,56 +783,25 @@
             <div class="p-num">$899<span style="font-size:16px;color:var(--mute);">/mo</span></div>
             <span class="mono">12 ads/mo · 30s Brand Commercials from $600</span>
             <ul class="p-list">
-              <li>12 AI video ads/month + systematic hook testing</li>
-              <li>Saved Brand Kit (LUT, typography, sonic identity)</li>
+              <li>12 commercial video ads/month + systematic hook testing</li>
+              <li>Saved Brand Kit (colour grade, typography, sonic identity)</li>
               <li>Monthly creative hold-rate &amp; winner breakdown</li>
-              <li>Direct founder Slack / WhatsApp channel</li>
+              <li>Dedicated creative director WhatsApp / Slack channel</li>
             </ul>
           </div>
           <a class="btn-outline" href="#free-idea" onclick="pickPackage('Global Monthly Retainer — $899/mo')">Start
-            Velocity →</a>
+            Retainer →</a>
         </div>
       </div>
     </section>
 
     <!-- ═══════════════════════════════════════════════════════════════
-         05 · THE CO-FOUNDERS & FAQ
+         05 · FAQ — Straight Answers
          ═══════════════════════════════════════════════════════════════ -->
-    <section class="sec wrap" id="about">
-      <div class="rule ac anim-rule"></div>
-      <div class="eyebrow" style="margin-top:24px;">
-        <span class="mono idx">05</span>
-        <span class="mono">Founders — direct ownership on every cut</span>
-      </div>
-
-      <h2 class="h2">Three Data Science co-founders at FAST-NUCES Islamabad.</h2>
-
-      <div class="founders-3">
-        <div class="f-card rule">
-          <span class="mono ac">CEO · Sales &amp; Partnerships</span>
-          <h3 class="h3" style="margin:6px 0 8px;">Shahoud Shahid</h3>
-          <p class="body">Leads client strategy, café-hub &amp; white-label agency partnerships, and mandatory
-            second-founder QA sign-off before any draft ships.</p>
-        </div>
-        <div class="f-card rule">
-          <span class="mono ac">Production Lead · Creative Direction</span>
-          <h3 class="h3" style="margin:6px 0 8px;">Saif Shahzad</h3>
-          <p class="body">Directs visual Brand Kits, filmic colour grading, socio-economic voice/ASMR pairing, and
-            frame-by-frame commercial craft.</p>
-        </div>
-        <div class="f-card rule">
-          <span class="mono ac">CTO · AI Pipeline &amp; Compute</span>
-          <h3 class="h3" style="margin:6px 0 8px;">Noor Ul Haq</h3>
-          <p class="body">Architects the multi-agent scripting loop, MoLab Blackwell 96 GB Wan-14B synthesis, VBench
-            auto-evaluator, and C2PA delivery.</p>
-        </div>
-      </div>
-    </section>
-
     <section class="sec--tight wrap" id="faq">
       <div class="rule anim-rule"></div>
       <div class="eyebrow" style="margin-top:24px;">
-        <span class="mono idx">06</span>
+        <span class="mono idx">05</span>
         <span class="mono">FAQ — straight answers</span>
       </div>
 
@@ -838,28 +810,28 @@
           <span>Do you need to visit our café, bakery, or warehouse to film?</span>
           <span class="faq-sym">+</span>
         </button>
-        <div class="faq-ans">No. Everything runs remotely from 3–6 existing phone or listing photos—keeping turnaround
+        <div class="faq-ans">No. Everything runs remotely from 3–6 existing phone or catalog photos—keeping turnaround
           at 48 hours and entry pricing at PKR 4,000 ($99).</div>
       </div>
 
       <div class="faq-row">
         <button class="faq-btn" type="button" onclick="this.parentElement.classList.toggle('open')">
-          <span>Will AI distort my product label or sound robotic?</span>
+          <span>Will my product label get distorted or will the voice sound robotic?</span>
           <span class="faq-sym">+</span>
         </button>
-        <div class="faq-ans">Never. Your real product photo is extracted via BiRefNet matting so labels stay 100%
-          untouched, and robotic translator voices are banned in our QA pipeline in favour of Kokoro-82M human-grade
-          narration or pure culinary ASMR.</div>
+        <div class="faq-ans">Never. Your real product photo is precision-extracted so packaging, logos, and text stay
+          100% untouched. Robotic voices are strictly banned in our studio in favour of natural human-grade narration or
+          crisp culinary ASMR.</div>
       </div>
 
       <div class="faq-row">
         <button class="faq-btn" type="button" onclick="this.parentElement.classList.toggle('open')">
-          <span>How do AI labels, copyright, and ownership work?</span>
+          <span>How do commercial rights and file ownership work?</span>
           <span class="faq-sym">+</span>
         </button>
-        <div class="faq-ans">Every model, font, voice, and audio stem we use permits full commercial use, and you own
-          100% of the final files once paid. We preserve C2PA credentials and guide you on transparent role wording
-          ("Real product, studio scene created with AI") for Meta and YouTube compliance.</div>
+        <div class="faq-ans">Every visual asset, typeface, voiceover, and audio stem we deliver is cleared for paid
+          commercial advertising, and you own 100% of the final files once paid. We also ensure clean compliance for
+          Meta, TikTok, and YouTube ads.</div>
       </div>
 
       <div class="faq-row">
@@ -867,56 +839,73 @@
           <span>How do payments and revisions work?</span>
           <span class="faq-sym">+</span>
         </button>
-        <div class="faq-ans">Trials include 1 revision (100% upfront); Pilots and Ad Sets split 50% upfront / 50% before
-          clean HD release; Monthly retainers include 2 revisions per film. Pay via Raast, Easypaisa, JazzCash, Fiverr,
-          or Contra.</div>
+        <div class="faq-ans">Trial Reels include 1 revision (100% upfront); Pilots and Ad Sets split 50% upfront / 50%
+          before clean HD release; Monthly retainers include 2 revisions per film. Pay via Raast, Bank Transfer,
+          Easypaisa, JazzCash, or international wire/card.</div>
       </div>
     </section>
 
     <!-- ═══════════════════════════════════════════════════════════════
-         07 · SEND THE BRIEF — Working Photo Upload Portal
+         06 · CONTACT & BRIEF PORTAL — Instant Email + WhatsApp Delivery
          ═══════════════════════════════════════════════════════════════ -->
     <section class="sec wrap" id="free-idea">
       <div class="rule ac anim-rule"></div>
       <div class="eyebrow" style="margin-top:24px;">
-        <span class="mono idx">07</span>
-        <span class="mono">Start with proof — send one photo</span>
+        <span class="mono idx">06</span>
+        <span class="mono">Start with proof — send a brief or one photo</span>
       </div>
 
       <div class="grid">
         <div class="intake-col-l">
           <h2 class="h2 ur-t" data-i18n="cta_h2">Send one photo. Receive a custom 10-second concept today.</h2>
           <p class="body" style="margin-top:16px;">
-            Upload a single smartphone photo of your product. We will cut out your real item, build a private 720p
-            studio concept, and send it to your WhatsApp before you commit a rupee.
+            Share a message or attach a single smartphone photo of your product. We will prepare a custom 10-second
+            studio concept and send it directly to your WhatsApp before you commit a rupee.
           </p>
 
-          <div style="margin-top:28px;display:flex;flex-direction:column;gap:12px;">
-            <a class="btn-outline" style="width:fit-content;"
-              href="https://wa.me/923000000000?text=Assalam%20o%20Alaikum%20Tanzanite%20Studio!%20Sending%201%20photo%20for%20our%20free%2010s%20concept."
-              target="_blank" rel="noopener">
-              WhatsApp Studio directly ↗
-            </a>
-            <span class="mono">tanzanitestudio.pk@gmail.com · @tanzanitestudio.pk</span>
+          <div class="contact-card">
+            <span class="mono ac">Direct Studio Desk · Replies in &lt;2 hours</span>
+            <div class="contact-actions">
+              <a class="btn-solid"
+                href="https://wa.me/923303077077?text=Assalam%20o%20Alaikum%20Tanzanite%20Studio!%20I'd%20like%20to%20request%20a%20free%2010-second%20video%20concept%20for%20our%20brand."
+                target="_blank" rel="noopener">
+                WhatsApp · 0330-3077077 ↗
+              </a>
+              <a class="btn-outline" href="tel:+923303077077">
+                Call · +92 330 3077077
+              </a>
+            </div>
+            <div class="contact-meta">
+              <a class="mono fg" href="mailto:tanzanitestudio.pk@gmail.com">tanzanitestudio.pk@gmail.com</a>
+              <span class="mono">·</span>
+              <a class="mono" href="https://instagram.com/tanzanitestudio.pk" target="_blank"
+                rel="noopener">@tanzanitestudio.pk</a>
+            </div>
           </div>
         </div>
 
         <div class="intake-col-r">
-          <form class="swiss-form" id="freeIdeaForm" onsubmit="submitIdeaForm(event)">
+          <form class="swiss-form" id="freeIdeaForm"
+            action="https://formsubmit.co/ajax/tanzanitestudio.pk@gmail.com" method="POST"
+            enctype="multipart/form-data" onsubmit="submitIdeaForm(event)">
+            <input type="hidden" name="_subject" value="New Project Inquiry — Tanzanite Studio" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_captcha" value="false" />
+
             <div class="f-group">
               <label for="fName">Your Name *</label>
               <input id="fName" name="name" type="text" required placeholder="Sara Kaleem" />
             </div>
             <div class="f-group">
-              <label for="fBiz">Brand / Café *</label>
+              <label for="fBiz">Brand / Business *</label>
               <input id="fBiz" name="business" type="text" required placeholder="Baked Islamabad" />
             </div>
             <div class="f-group">
-              <label for="fWa">WhatsApp *</label>
-              <input id="fWa" name="whatsapp" type="tel" required placeholder="+92 300 1234567" />
+              <label for="fWa">WhatsApp / Phone *</label>
+              <input id="fWa" name="whatsapp" type="tel" required placeholder="0330 3077077" />
             </div>
             <div class="f-group">
-              <label for="fIg">Instagram / URL</label>
+              <label for="fIg">Instagram / Website / Email</label>
               <input id="fIg" name="instagram_or_web" type="text" placeholder="@yourbrand" />
             </div>
             <div class="f-group">
@@ -933,7 +922,13 @@
             </div>
 
             <div class="f-group span-2">
-              <label for="fPhoto">Product Photo (JPG / PNG / WebP)</label>
+              <label for="fMsg">Your Message / Campaign Notes</label>
+              <textarea id="fMsg" name="message" rows="3"
+                placeholder="Tell us about your product, offer, or campaign goal..."></textarea>
+            </div>
+
+            <div class="f-group span-2">
+              <label for="fPhoto">Product Photo — Optional (JPG / PNG / WebP, max 10 MB)</label>
               <div class="upload-slot" onclick="document.getElementById('fPhoto').click()">
                 <input id="fPhoto" name="photo" type="file" accept="image/*" style="display:none;"
                   onchange="showThumb(this)" />
@@ -945,7 +940,7 @@
 
             <div class="span-2">
               <button type="submit" class="btn-solid" id="submitBtn" style="width:100%;justify-content:center;">
-                Send photo &amp; request free 10s concept →
+                Send message &amp; request free 10s concept →
               </button>
             </div>
 
@@ -964,29 +959,34 @@
     <div class="foot">
       <div>
         <a class="mark" href="#"><span class="mark__o"></span><span>Tanzanite Studio</span></a>
-        <div class="mono" style="margin-top:10px;">AI video studio · Real product lock · EN + UR · Founded at FAST-NUCES
-          Islamabad</div>
-        <div class="mono">© 2026 Tanzanite Studio · Shahoud Shahid, Saif Shahzad &amp; Noor Ul Haq</div>
+        <div class="mono" style="margin-top:10px;">Commercial AI video studio · Real product lock · EN + UR · Islamabad
+          &amp; Global</div>
+        <div class="mono" style="margin-top:4px;">© 2026 Tanzanite Studio. All rights reserved.</div>
       </div>
       <div class="foot__links mono">
         <a href="#work">Work</a>
         <a href="#lab">Proof Lab</a>
         <a href="#method">Method</a>
         <a href="#pricing">Pricing</a>
-        <a class="arrow" href="ops.html">Ops Hub</a>
-        <a class="arrow" href="https://wa.me/923000000000" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="#faq">FAQ</a>
+        <a href="tel:+923303077077">0330-3077077</a>
+        <a class="arrow"
+          href="https://wa.me/923303077077?text=Assalam%20o%20Alaikum%20Tanzanite%20Studio!%20Let's%20discuss%20a%20video%20ad%20for%20our%20brand."
+          target="_blank" rel="noopener">WhatsApp</a>
       </div>
     </div>
   </footer>
 
-  <!-- Floating VisibleAI Control Chips (Theme · Motion · Sound) -->
-  <div class="chips" role="toolbar" aria-label="Studio display controls">
-    <button class="chip" id="chipTheme" type="button" onclick="toggleTheme()">DARK MODE</button>
-    <button class="chip" id="chipMotion" type="button" aria-pressed="true" onclick="toggleMotion(this)">MOTION ·
-      ON</button>
-    <button class="chip" id="chipSound" type="button" aria-pressed="false" onclick="toggleGlobalSound(this)">SOUND ·
-      OFF</button>
-  </div>
+  <!-- Sleek Floating WhatsApp Desk Button -->
+  <a class="wa-fab"
+    href="https://wa.me/923303077077?text=Assalam%20o%20Alaikum%20Tanzanite%20Studio!%20I'd%20like%20to%20discuss%20a%20video%20ad%20for%20our%20brand."
+    target="_blank" rel="noopener" aria-label="Chat on WhatsApp 0330-3077077">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path
+        d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.11.55 4.17 1.6 5.99L0 24l6.23-1.63a11.9 11.9 0 0 0 5.83 1.49h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.2-1.25-6.2-3.51-8.42zM12.07 21.84h-.01a9.89 9.89 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.6-.24-.37a9.86 9.86 0 0 1-1.52-5.28c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z" />
+    </svg>
+    <span>WhatsApp · 0330-3077077</span>
+  </a>
 
   <!-- Fullscreen Video Lightbox -->
   <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Film player"
@@ -996,7 +996,7 @@
     <p class="mono lb__cap" id="lbCap"></p>
   </div>
 
-  <script type="module" src="app.js?v=4"></script>
+  <script type="module" src="app.js?v=5"></script>
 </body>
 
 </html>
