@@ -8,6 +8,8 @@ venv/
 .ruff_cache/
 
 # Secrets & environment
+.env
+.env.*
 
 # Transient uploads, scratch jobs & local databases
 uploads/
@@ -21,5 +23,4 @@ renders/previews/_*
 exports_molab_v4/
 tanzanite_assets/
 *.zip
-config.bat
-node_modules
+node_modules/

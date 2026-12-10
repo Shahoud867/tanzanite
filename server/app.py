@@ -242,8 +242,6 @@ async def submit_client_brief(
     """Stage 1 T9 Client Onboarding Form -> validates claims & creates pipeline job folder."""
     from pipeline.intake import create_job_from_brief
 
-import utils.transport
-import utils.session
     UPLOADS_DIR.mkdir(parents=True, exist_ok=True)
     saved_paths: list[str] = []
     for up in photos:
