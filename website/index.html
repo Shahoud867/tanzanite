@@ -38,35 +38,37 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;900&family=Geist+Mono:wght@400;500&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" />
-  <link rel="stylesheet" href="styles.css?v=6" />
+    href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;900&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" />
+  <link rel="stylesheet" href="styles.css?v=7" />
 </head>
 
 <body>
-  <!-- Scroll Progress Hairline -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Global Scroll Progress Hairline -->
   <div class="prog" aria-hidden="true">
     <div class="prog__f" id="progF"></div>
   </div>
 
-  <!-- Interactive Media Cursor Pill (Visible only on interactive media cards) -->
+  <!-- Interactive Media Cursor Pill (Visible only over [data-cur] media) -->
   <div class="cur-r" id="curRing" aria-hidden="true">
     <div class="cur-r__inner"><span id="curLabel">PLAY</span></div>
   </div>
 
-  <!-- Navigation Bar -->
-  <header class="nav" aria-label="Site">
-    <a class="mark" href="#">
+  <!-- Adaptive Architectural Navigation -->
+  <header class="nav" id="siteNav" aria-label="Site navigation">
+    <a class="mark" href="#top">
       <span class="mark__o"></span>
       <span>Tanzanite Studio</span>
     </a>
 
     <nav class="nav__center" aria-label="Primary">
-      <a href="#work" data-i18n="nav_work">Work · 09</a>
-      <a href="#lab" data-i18n="nav_lab">Proof Lab</a>
-      <a href="#method" data-i18n="nav_method">Method</a>
-      <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
-      <a href="#faq" data-i18n="nav_faq">FAQ</a>
-      <a href="#free-idea" data-i18n="nav_contact">Contact</a>
+      <a href="#story" data-nav-sec="story" data-i18n="nav_story">Craft</a>
+      <a href="#work" data-nav-sec="work" data-i18n="nav_work">Work · 09</a>
+      <a href="#lab" data-nav-sec="lab" data-i18n="nav_lab">Proof Lab</a>
+      <a href="#method" data-nav-sec="method" data-i18n="nav_method">Method</a>
+      <a href="#pricing" data-nav-sec="pricing" data-i18n="nav_pricing">Pricing</a>
+      <a href="#free-idea" data-nav-sec="free-idea" data-i18n="nav_contact">Contact</a>
     </nav>
 
     <div class="nav__r">
@@ -97,11 +99,11 @@
   <!-- Full-Screen Architectural Drawer -->
   <div class="drawer" id="drawer" aria-hidden="true">
     <div class="drawer__links">
-      <a href="#work" onclick="toggleDrawer()"><span>Selected Work</span><span class="mono">01</span></a>
-      <a href="#lab" onclick="toggleDrawer()"><span>Proof Lab</span><span class="mono">02</span></a>
-      <a href="#method" onclick="toggleDrawer()"><span>Our Method</span><span class="mono">03</span></a>
-      <a href="#pricing" onclick="toggleDrawer()"><span>Packages (PKR &amp; USD)</span><span class="mono">04</span></a>
-      <a href="#faq" onclick="toggleDrawer()"><span>FAQ</span><span class="mono">05</span></a>
+      <a href="#story" onclick="toggleDrawer()"><span>The Transformation</span><span class="mono">01</span></a>
+      <a href="#work" onclick="toggleDrawer()"><span>Selected Work</span><span class="mono">02</span></a>
+      <a href="#lab" onclick="toggleDrawer()"><span>Proof Lab</span><span class="mono">03</span></a>
+      <a href="#method" onclick="toggleDrawer()"><span>Our Method</span><span class="mono">04</span></a>
+      <a href="#pricing" onclick="toggleDrawer()"><span>Packages (PKR &amp; USD)</span><span class="mono">05</span></a>
       <a href="#free-idea" onclick="toggleDrawer()"><span>Start a Project</span><span class="mono">06</span></a>
     </div>
     <div class="drawer__side">
@@ -121,366 +123,564 @@
 
   <main id="main">
     <!-- ═══════════════════════════════════════════════════════════════
-         HERO — Architectural Wordmark + Telemetry + Draggable Film Shelf
+         SCENE 01 · CINEMATIC MULTI-LAYER PARALLAX HERO
+         3 Depth Planes: Background Grid & Watermark / Midground Reels / Foreground Cinema Monolith
          ═══════════════════════════════════════════════════════════════ -->
-    <section class="hero wrap">
-      <div class="hero__top">
-        <span class="mono fg">
-          <span data-scr>COMMERCIAL AI VIDEO STUDIO.</span><br />
-          <span data-scr>REAL PRODUCT LOCK.</span><br />
-          <span data-scr>DELIVERED IN 48 HOURS.</span>
-        </span>
-        <span class="mono" style="text-align:right;">
-          <span data-scr>ISLAMABAD · GLOBAL REMOTE</span><br />
-          <a class="ac" href="https://wa.me/923303077077?text=Assalam%20o%20Alaikum%20Tanzanite%20Studio!%20Let's%20discuss%20a%20video%20ad%20for%20our%20brand."
-            target="_blank" rel="noopener">DIRECT DESK · 0330-3077077 ↗</a>
-        </span>
+    <section class="hero-scene" id="top" aria-label="Introduction">
+      <!-- Plane 01: Background Atmospheric Depth Layer (Slow scroll) -->
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-bg__grid" data-parallax-y="-60"></div>
+        <div class="hero-bg__glow" data-parallax-y="-90" data-parallax-scale="1.12"></div>
+        <div class="hero-bg__watermark" data-parallax-x="-90" data-parallax-y="40">TANZANITE</div>
       </div>
 
-      <div class="hero__wm-row">
-        <h1 class="h-word" id="heroWordmark">Tanzanite<span class="dot">.</span></h1>
-      </div>
-
-      <div class="grid hero__mid">
-        <div class="col-lead">
-          <p class="lead ur-t" id="heroLead" data-i18n="hero_lead">
-            Your ordinary product photos in. Broadcast-finish Reels and Meta ad sets out — in 48 hours. Your real
-            packaging stays untouched in every shot, paired with three tested hooks and zero studio shoots.
-          </p>
-          <div class="hero__actions">
-            <a class="btn-solid" href="#free-idea" data-i18n="hero_cta_1">Get a free 10s concept →</a>
-            <button class="playreel-trig" type="button" data-cur="PLAY"
-              onclick="openLightbox('assets/videos/00_tanzanite_showreel_45s.mp4?v=3', 'Tanzanite Studio — 45s Showreel · Every piece started from one ordinary product photo')">
-              <span class="tri">▶</span>
-              <span class="mono fg">Play the showreel · 0:45 · sound on</span>
-            </button>
-          </div>
+      <div class="wrap hero-inner">
+        <!-- Studio Telemetry Bar -->
+        <div class="hero__top hero-reveal">
+          <span class="mono fg">
+            COMMERCIAL AI VIDEO STUDIO · REAL PRODUCT LOCK · 48H DELIVERY
+          </span>
+          <span class="mono hero__top-r">
+            ISLAMABAD · GLOBAL REMOTE &nbsp;·&nbsp;
+            <a class="ac"
+              href="https://wa.me/923303077077?text=Assalam%20o%20Alaikum%20Tanzanite%20Studio!%20Let's%20discuss%20a%20video%20ad%20for%20our%20brand."
+              target="_blank" rel="noopener">DESK 0330-3077077 ↗</a>
+          </span>
         </div>
 
-        <div class="col-stats">
-          <div class="stat-block">
-            <span class="n" data-count="48" data-suffix="h">48h</span>
-            <span class="mono">Brief to first HD cut</span>
-          </div>
-          <div class="stat-block">
-            <span class="n" data-count="3" data-suffix="×">3×</span>
-            <span class="mono">Tested hooks per pack</span>
-          </div>
-          <div class="stat-block">
-            <span class="n" data-count="100" data-suffix="%">100%</span>
-            <span class="mono">Real label &amp; product</span>
-          </div>
-        </div>
-      </div>
+        <!-- Asymmetric Editorial Hero Grid -->
+        <div class="hero-stage-grid">
+          <!-- Foreground Narrative Column -->
+          <div class="hero-copy" data-parallax-y="-24">
+            <h1 class="h-hero" id="heroHeadline">
+              <span class="mask-line"><span class="mask-line__in">Ordinary photos in.</span></span>
+              <span class="mask-line"><span class="mask-line__in"><em class="serif-em">Cinema</em> out<span class="dot">.</span></span></span>
+            </h1>
 
-      <!-- Draggable Film Shelf -->
-      <div class="film-ribbon-wrap" id="ribbonWrap" data-cur="DRAG" aria-label="Drag to explore studio films">
-        <div class="film-ribbon" id="filmRibbon">
-          <div class="ribbon-plane"
-            onclick="openLightbox('assets/videos/00_tanzanite_showreel_45s.mp4?v=3', '00 · Studio Showreel (45s) · Sound On')">
-            <video class="loop-vid lead-vid" src="assets/videos/00_tanzanite_showreel_45s.mp4?v=3"
-              poster="assets/images/poster_showreel.jpg?v=4" autoplay muted loop playsinline preload="metadata"></video>
-            <div class="plane-cap"><span class="mono" style="color:#fff;">00 · Showreel</span><span class="mono"
-                style="color:#A78BFA;">0:45 ↗</span></div>
-          </div>
-
-          <div class="ribbon-plane"
-            onclick="openLightbox('assets/videos/01_crumbsmith_hero_15s.mp4?v=3', '01 · Crumbsmith Bakehouse — Belgian Couverture Hero')">
-            <video class="hover-vid" src="assets/videos/01_crumbsmith_hero_15s.mp4?v=3"
-              poster="assets/images/01_crumbsmith_hero_15s.jpg?v=4" muted loop playsinline preload="none"></video>
-            <div class="plane-cap"><span class="mono" style="color:#fff;">01 · Crumbsmith</span><span class="mono"
-                style="color:#A78BFA;">Hero ↗</span></div>
-          </div>
-
-          <div class="ribbon-plane"
-            onclick="openLightbox('assets/videos/04_jarful_story_urdu_20s.mp4?v=3', '04 · Jarful Achar Co. — Sun-Cured Heritage Story')">
-            <video class="hover-vid" src="assets/videos/04_jarful_story_urdu_20s.mp4?v=3"
-              poster="assets/images/04_jarful_story_urdu_20s.jpg?v=4" muted loop playsinline preload="none"></video>
-            <div class="plane-cap"><span class="mono" style="color:#fff;">04 · Jarful Achar</span><span class="mono"
-                style="color:#A78BFA;">Story ↗</span></div>
-          </div>
-
-          <div class="ribbon-plane"
-            onclick="openLightbox('assets/videos/08_ember_winter_cinematic_15s.mp4?v=3', '08 · Ember &amp; Elaichi F-7 — Margalla Winter Nocturne')">
-            <video class="hover-vid" src="assets/videos/08_ember_winter_cinematic_15s.mp4?v=3"
-              poster="assets/images/08_ember_winter_cinematic_15s.jpg?v=4" muted loop playsinline
-              preload="none"></video>
-            <div class="plane-cap"><span class="mono" style="color:#fff;">08 · Ember F-7</span><span class="mono"
-                style="color:#A78BFA;">Cinema ↗</span></div>
-          </div>
-
-          <div class="ribbon-plane"
-            onclick="openLightbox('assets/videos/09_ember_menu_board_15s.mp4?v=3', '09 · Ember &amp; Elaichi — Architectural Frosted Menu Screen')">
-            <video class="hover-vid" src="assets/videos/09_ember_menu_board_15s.mp4?v=3"
-              poster="assets/images/09_ember_menu_board_15s.jpg?v=4" muted loop playsinline preload="none"></video>
-            <div class="plane-cap"><span class="mono" style="color:#fff;">09 · Café Menu</span><span class="mono"
-                style="color:#A78BFA;">Motion ↗</span></div>
-          </div>
-
-          <div class="ribbon-plane"
-            onclick="openLightbox('assets/videos/02_crumbsmith_before_after_10s.mp4?v=3', '02 · Crumbsmith — Counter Snapshot to Cinema Reel Wipe')">
-            <video class="hover-vid" src="assets/videos/02_crumbsmith_before_after_10s.mp4?v=3"
-              poster="assets/images/02_crumbsmith_before_after_10s.jpg?v=4" muted loop playsinline
-              preload="none"></video>
-            <div class="plane-cap"><span class="mono" style="color:#fff;">02 · Input → Ad</span><span class="mono"
-                style="color:#A78BFA;">Wipe ↗</span></div>
-          </div>
-        </div>
-      </div>
-      <div class="ribbon-foot">
-        <span class="mono">Drag ribbon to browse · Click any film for full quality + sound</span>
-        <a class="mono fg arrow" href="#work">See all 9 pieces</a>
-      </div>
-    </section>
-
-    <!-- ═══════════════════════════════════════════════════════════════
-         01 · SELECTED WORK — AutoLayout FLIP Shelf
-         ═══════════════════════════════════════════════════════════════ -->
-    <section class="sec wrap" id="work">
-      <div class="rule ac anim-rule"></div>
-      <div class="eyebrow" style="margin-top:24px;">
-        <span class="mono idx">01</span>
-        <span class="mono">Selected work — commercial showcase</span>
-      </div>
-
-      <div class="shelf-head">
-        <div>
-          <h2 class="h2 ur-t" data-i18n="work_h2">Nine commercial pieces. Built from static photos.</h2>
-          <p class="body" style="margin-top:12px;">Produced entirely in-house across bakery, packaged D2C, and specialty
-            hospitality—showing the exact craft, voice direction, and ad formats your brand receives.</p>
-        </div>
-
-        <div class="seg-bar" role="tablist" aria-label="Filter portfolio">
-          <button type="button" class="seg-btn active" onclick="filterShelf('featured', this)">Featured · 06</button>
-          <button type="button" class="seg-btn" onclick="filterShelf('all', this)">All · 09</button>
-          <button type="button" class="seg-btn" onclick="filterShelf('bakery', this)">Bakery</button>
-          <button type="button" class="seg-btn" onclick="filterShelf('packaged', this)">Packaged D2C</button>
-          <button type="button" class="seg-btn" onclick="filterShelf('cafe', this)">Specialty Café</button>
-        </div>
-      </div>
-
-      <div class="work-grid" id="workGrid">
-        <!-- 01 -->
-        <article class="work-card" data-cat="bakery featured">
-          <div class="work-media" data-cur="PLAY"
-            onclick="openLightbox('assets/videos/01_crumbsmith_hero_15s.mp4?v=3', '01 · Crumbsmith Bakehouse — Belgian Couverture Hero')">
-            <video class="loop-vid" src="assets/videos/01_crumbsmith_hero_15s.mp4?v=3"
-              poster="assets/images/01_crumbsmith_hero_15s.jpg?v=3" muted loop playsinline preload="metadata"
-              onmouseover="this.play()" onmouseout="if(this.muted)this.pause()"></video>
-            <div class="media-top"><span class="pill-dark">01 · Hero Film</span><span class="pill-dark">0:15</span>
-            </div>
-            <button type="button" class="media-sound-btn"
-              onclick="event.stopPropagation();toggleInlineSound(this)">Sound on</button>
-          </div>
-          <div class="work-info">
-            <span class="mono ac">Bakery · Hero Launch · Editorial English VO</span>
-            <h3>Crumbsmith — Dark Belgian Couverture</h3>
-            <p>Rack-focus macro opening, filmic halation grade, frosted PKR 1,200 pill, and warm studio English
-              narration.</p>
-          </div>
-        </article>
-
-        <!-- 02 -->
-        <article class="work-card" data-cat="bakery featured">
-          <div class="work-media" data-cur="PLAY"
-            onclick="openLightbox('assets/videos/02_crumbsmith_before_after_10s.mp4?v=3', '02 · Plain Counter Photo to Cinema Reel')">
-            <video class="loop-vid" src="assets/videos/02_crumbsmith_before_after_10s.mp4?v=3"
-              poster="assets/images/02_crumbsmith_before_after_10s.jpg?v=3" muted loop playsinline preload="metadata"
-              onmouseover="this.play()" onmouseout="if(this.muted)this.pause()"></video>
-            <div class="media-top"><span class="pill-dark">02 · Before → After</span><span class="pill-dark">0:10</span>
-            </div>
-            <button type="button" class="media-sound-btn"
-              onclick="event.stopPropagation();toggleInlineSound(this)">Sound on</button>
-          </div>
-          <div class="work-info">
-            <span class="mono ac">Transformation · Pure Neo-Soul Groove</span>
-            <h3>Plain Kitchen Snapshot → Studio Reel</h3>
-            <p>Optical wipe proving we start directly from an ordinary smartphone photo on your kitchen counter.</p>
-          </div>
-        </article>
-
-        <!-- 04 -->
-        <article class="work-card" data-cat="packaged featured">
-          <div class="work-media" data-cur="PLAY"
-            onclick="openLightbox('assets/videos/04_jarful_story_urdu_20s.mp4?v=3', '04 · Jarful Achar Co. — Sun-Cured Heritage Film')">
-            <video class="loop-vid" src="assets/videos/04_jarful_story_urdu_20s.mp4?v=3"
-              poster="assets/images/04_jarful_story_urdu_20s.jpg?v=3" muted loop playsinline preload="metadata"
-              onmouseover="this.play()" onmouseout="if(this.muted)this.pause()"></video>
-            <div class="media-top"><span class="pill-dark">04 · Heritage Story</span><span class="pill-dark">0:20</span>
-            </div>
-            <button type="button" class="media-sound-btn"
-              onclick="event.stopPropagation();toggleInlineSound(this)">Sound on</button>
-          </div>
-          <div class="work-info">
-            <span class="mono ac">Packaged D2C · Bilingual Titles + Warm VO</span>
-            <h3>Jarful Achar Co. — Sun-Cured Heritage</h3>
-            <p>Poetic Roman-Urdu super-titles paired with warm human storytelling, whole spices, and real jar lock.</p>
-          </div>
-        </article>
-
-        <!-- 06 -->
-        <article class="work-card" data-cat="packaged featured">
-          <div class="work-media" data-cur="PLAY"
-            onclick="openLightbox('assets/videos/06_jarful_ad_creative_set_15s.mp4?v=3', '06 · Jarful Achar — Meta Paid Social Ad Set')">
-            <video class="loop-vid" src="assets/videos/06_jarful_ad_creative_set_15s.mp4?v=3"
-              poster="assets/images/06_jarful_ad_creative_set_15s.jpg?v=3" muted loop playsinline preload="metadata"
-              onmouseover="this.play()" onmouseout="if(this.muted)this.pause()"></video>
-            <div class="media-top"><span class="pill-dark">06 · Meta Ad Set</span><span class="pill-dark">0:15</span>
-            </div>
-            <button type="button" class="media-sound-btn"
-              onclick="event.stopPropagation();toggleInlineSound(this)">Sound on</button>
-          </div>
-          <div class="work-info">
-            <span class="mono ac">Performance Ad · Video + 3 Static Ratios</span>
-            <h3>Jarful Achar — Tasting Duo Conversion Ad</h3>
-            <p>Built for Meta &amp; TikTok ROAS: meal-upgrade hook, preservative-free proof, and PKR 1,750 duo offer.
+            <p class="lead ur-t hero-reveal" id="heroLead" data-i18n="hero_lead">
+              Broadcast-finish Reels and Meta ad sets produced from your existing product photos in 48 hours. Your real
+              packaging stays untouched in every shot, paired with three tested hooks and zero studio shoots.
             </p>
-          </div>
-        </article>
 
-        <!-- 08 -->
-        <article class="work-card" data-cat="cafe featured">
-          <div class="work-media" data-cur="PLAY"
-            onclick="openLightbox('assets/videos/08_ember_winter_cinematic_15s.mp4?v=3', '08 · Ember &amp; Elaichi F-7 — Margalla Winter Nocturne')">
-            <video class="loop-vid" src="assets/videos/08_ember_winter_cinematic_15s.mp4?v=3"
-              poster="assets/images/08_ember_winter_cinematic_15s.jpg?v=3" muted loop playsinline preload="metadata"
-              onmouseover="this.play()" onmouseout="if(this.muted)this.pause()"></video>
-            <div class="media-top"><span class="pill-dark">08 · Cinema Mood</span><span class="pill-dark">0:15</span>
+            <div class="hero__actions hero-reveal">
+              <a class="btn-solid" href="#free-idea" data-i18n="hero_cta_1">Get a free 10s concept →</a>
+              <button class="playreel-trig" type="button" data-cur="PLAY"
+                onclick="openLightbox('assets/videos/00_tanzanite_showreel_45s.mp4?v=3', 'Tanzanite Studio — 45s Showreel · Every piece started from one ordinary product photo')">
+                <span class="tri">▶</span>
+                <span class="mono fg">Play showreel · 0:45 · sound on</span>
+              </button>
             </div>
-            <button type="button" class="media-sound-btn"
-              onclick="event.stopPropagation();toggleInlineSound(this)">Sound on</button>
-          </div>
-          <div class="work-info">
-            <span class="mono ac">Specialty Café · Nocturnal Lounge + VO</span>
-            <h3>Ember &amp; Elaichi — Margalla Dusk</h3>
-            <p>Teal-and-amber winter grading, green cardamom macro, nocturnal lounge groove, and terrace narration.</p>
-          </div>
-        </article>
 
-        <!-- 09 -->
-        <article class="work-card" data-cat="cafe featured">
-          <div class="work-media" data-cur="PLAY"
-            onclick="openLightbox('assets/videos/09_ember_menu_board_15s.mp4?v=3', '09 · Ember &amp; Elaichi — Architectural Café Menu Screen')">
-            <video class="loop-vid" src="assets/videos/09_ember_menu_board_15s.mp4?v=3"
-              poster="assets/images/09_ember_menu_board_15s.jpg?v=3" muted loop playsinline preload="metadata"
-              onmouseover="this.play()" onmouseout="if(this.muted)this.pause()"></video>
-            <div class="media-top"><span class="pill-dark">09 · Motion Menu</span><span class="pill-dark">0:15</span>
+            <div class="hero-stats hero-reveal">
+              <div class="stat-block">
+                <span class="n">48h</span>
+                <span class="mono">Brief to first HD cut</span>
+              </div>
+              <div class="stat-block">
+                <span class="n">3×</span>
+                <span class="mono">Tested hooks per pack</span>
+              </div>
+              <div class="stat-block">
+                <span class="n">100%</span>
+                <span class="mono">Real label &amp; product</span>
+              </div>
             </div>
-            <button type="button" class="media-sound-btn"
-              onclick="event.stopPropagation();toggleInlineSound(this)">Sound on</button>
           </div>
-          <div class="work-info">
-            <span class="mono ac">Café Display · Frosted Glass Typography</span>
-            <h3>Ember &amp; Elaichi — Winter Evening Menu</h3>
-            <p>Razor-sharp animated menu board over live atmospheric video for café screens and Instagram Stories.</p>
-          </div>
-        </article>
 
-        <!-- 03 (Hidden on Featured, smoothly FLIP-revealed on All / Bakery) -->
-        <article class="work-card" data-cat="bakery" hidden>
-          <div class="work-media" data-cur="PLAY"
-            onclick="openLightbox('assets/videos/03_crumbsmith_deal_10s.mp4?v=3', '03 · Crumbsmith — Friday Double-Box Drop')">
-            <video src="assets/videos/03_crumbsmith_deal_10s.mp4?v=3"
-              poster="assets/images/03_crumbsmith_deal_10s.jpg?v=3" muted loop playsinline preload="none"></video>
-            <div class="media-top"><span class="pill-dark">03 · Promo Drop</span><span class="pill-dark">0:10</span>
-            </div>
-            <button type="button" class="media-sound-btn"
-              onclick="event.stopPropagation();toggleInlineSound(this)">Sound on</button>
-          </div>
-          <div class="work-info">
-            <span class="mono ac">Bakery · Weekly Offer · D2C VO</span>
-            <h3>Crumbsmith — Weekend Batch Ritual</h3>
-            <p>Fast promotional pacing designed to sell out weekend drops while preserving luxury brand feel.</p>
-          </div>
-        </article>
+          <!-- Layered 3-Plane Depth Film Stage (Mouse + Scroll Parallax) -->
+          <div class="hero-stage-visual" id="heroVisualStage" aria-label="Featured studio showreel">
+            <!-- Midground Left Depth Card -->
+            <button type="button" class="depth-card depth-card--left hero-float" data-pointer-depth="-18"
+              data-parallax-y="55" data-parallax-x="-28" data-cur="PLAY"
+              aria-label="Play Crumbsmith Hero Film"
+              onclick="openLightbox('assets/videos/01_crumbsmith_hero_15s.mp4?v=3', '01 · Crumbsmith Bakehouse — Belgian Couverture Hero')">
+              <img src="assets/images/01_crumbsmith_hero_15s.jpg?v=4" alt="Crumbsmith artisanal brownie hero frame" />
+              <span class="depth-cap mono">01 · Bakery</span>
+            </button>
 
-        <!-- 05 -->
-        <article class="work-card" data-cat="packaged" hidden>
-          <div class="work-media" data-cur="PLAY"
-            onclick="openLightbox('assets/videos/05_jarful_packshot_label_12s.mp4?v=3', '05 · Jarful Achar — Zero-Distortion SKU Packshot')">
-            <video src="assets/videos/05_jarful_packshot_label_12s.mp4?v=3"
-              poster="assets/images/05_jarful_packshot_label_12s.jpg?v=3" muted loop playsinline preload="none"></video>
-            <div class="media-top"><span class="pill-dark">05 · SKU Packshot</span><span class="pill-dark">0:12</span>
-            </div>
-            <button type="button" class="media-sound-btn"
-              onclick="event.stopPropagation();toggleInlineSound(this)">Sound on</button>
-          </div>
-          <div class="work-info">
-            <span class="mono ac">Shopify &amp; Daraz · 100% Real Label</span>
-            <h3>Jarful Achar — Gallery Packshot Lock</h3>
-            <p>Studio relighting around your real container—built for e-commerce listings with zero label warp.</p>
-          </div>
-        </article>
+            <!-- Midground Right Depth Card -->
+            <button type="button" class="depth-card depth-card--right hero-float" data-pointer-depth="22"
+              data-parallax-y="-65" data-parallax-x="28" data-cur="PLAY"
+              aria-label="Play Ember &amp; Elaichi Cinema Film"
+              onclick="openLightbox('assets/videos/08_ember_winter_cinematic_15s.mp4?v=3', '08 · Ember &amp; Elaichi F-7 — Margalla Winter Nocturne')">
+              <img src="assets/images/08_ember_winter_cinematic_15s.jpg?v=4" alt="Ember &amp; Elaichi winter cinema frame" />
+              <span class="depth-cap mono">08 · Café Mood</span>
+            </button>
 
-        <!-- 07 -->
-        <article class="work-card" data-cat="cafe" hidden>
-          <div class="work-media" data-cur="PLAY"
-            onclick="openLightbox('assets/videos/07_ember_3hooks_test_10s.mp4?v=3', '07 · Ember &amp; Elaichi — 3-Hook Split Test')">
-            <video src="assets/videos/07_ember_3hooks_test_10s.mp4?v=3"
-              poster="assets/images/07_ember_3hooks_test_10s.jpg?v=3" muted loop playsinline preload="none"></video>
-            <div class="media-top"><span class="pill-dark">07 · 3× Hook Pack</span><span class="pill-dark">0:10</span>
+            <!-- Foreground Primary Showreel Monolith -->
+            <div class="hero-monolith hero-float" data-pointer-depth="10" data-parallax-y="-18"
+              data-parallax-scale="1.05" data-cur="PLAY" role="button" tabindex="0"
+              aria-label="Open full 45-second studio showreel with sound"
+              onclick="openLightbox('assets/videos/00_tanzanite_showreel_45s.mp4?v=3', '00 · Studio Showreel (45s) · Sound On')"
+              onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLightbox('assets/videos/00_tanzanite_showreel_45s.mp4?v=3', '00 · Studio Showreel (45s) · Sound On')}">
+              <video class="loop-vid lead-vid" src="assets/videos/00_tanzanite_showreel_45s.mp4?v=3"
+                poster="assets/images/poster_showreel.jpg?v=4" autoplay muted loop playsinline
+                preload="metadata"></video>
+              <div class="monolith-top">
+                <span class="pill-dark">00 · Studio Showreel</span>
+                <span class="pill-dark">0:45</span>
+              </div>
+              <div class="monolith-bot">
+                <span class="mono" style="color:#fff;">Built from static phone photos</span>
+                <span class="mono" style="color:#A78BFA;">Sound On ↗</span>
+              </div>
             </div>
-            <button type="button" class="media-sound-btn"
-              onclick="event.stopPropagation();toggleInlineSound(this)">Sound on</button>
+
+            <!-- Floating Spec Micro-Badge (Foreground Fast Plane) -->
+            <div class="hero-spec-badge hero-float" data-pointer-depth="30" data-parallax-y="-95" aria-hidden="true">
+              <span class="spec-dot"></span>
+              <span class="mono fg">9:16 · 4:5 · 1:1 META READY</span>
+            </div>
           </div>
-          <div class="work-info">
-            <span class="mono ac">Creative Optimization · 3 Openings</span>
-            <h3>Ember &amp; Elaichi — Multi-Hook Variant</h3>
-            <p>Ships with Curiosity Debate, Pure ASMR, and PKR 199 Value openings from a single brief.</p>
-          </div>
-        </article>
+        </div>
+
+        <!-- Scroll Exploration Cue -->
+        <div class="scroll-cue hero-reveal" aria-hidden="true">
+          <span class="mono">Scroll to experience the transformation</span>
+          <span class="scroll-cue__line"><span></span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         SCENE 02 · THE TRANSFORMATION (Pinned Obsidian Cinema Interlude)
+         Scroll-scrubbed aperture wipe: Phone Snapshot -> Broadcast Studio Cut
+         ═══════════════════════════════════════════════════════════════ -->
+    <section class="story-cinema" id="story" data-dark-surface="true" aria-label="How one photo transforms">
+      <div class="story-cinema__bg" aria-hidden="true">
+        <div class="story-cinema__ambient" id="storyAmbient"></div>
+        <div class="story-cinema__grid"></div>
       </div>
 
-      <!-- Matching Multi-Ratio Static Ad Shelf -->
-      <div class="statics-band">
-        <div class="rule anim-rule"></div>
-        <div
-          style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:12px;margin-top:22px;">
-          <div>
-            <span class="mono ac">Included in Pilots &amp; Ad Creative Sets</span>
-            <h3 class="h3" style="margin-top:4px;">Matching static ad frames in all three Meta placements.</h3>
+      <div class="story-pin-wrap" id="storyPin">
+        <div class="wrap story-grid">
+          <!-- Left: 3-Beat Progressive Narrative -->
+          <div class="story-narrative">
+            <div class="eyebrow">
+              <span class="mono idx" style="color:#F1EFF8;">01</span>
+              <span class="mono" style="color:#9A96AE;">The Transformation · Scroll Sequence</span>
+            </div>
+
+            <div class="story-progress" aria-hidden="true">
+              <div class="story-progress__bar" id="storyProgBar"></div>
+            </div>
+
+            <div class="story-steps" id="storySteps">
+              <article class="story-step is-active" data-step="0">
+                <span class="mono ac-lt">Beat 01 · The Problem</span>
+                <h2 class="h2 story-h2">Traditional shoots take weeks.<br /><em class="serif-em">Feeds</em> move in hours.</h2>
+                <p class="story-p">
+                  Renting lights, styling sets, and booking crews for every menu drop or seasonal offer stalls growth.
+                  Most product brands are stuck choosing between flat phone snaps or slow, expensive shoots.
+                </p>
+              </article>
+
+              <article class="story-step" data-step="1">
+                <span class="mono ac-lt">Beat 02 · Product Truth Locked</span>
+                <h2 class="h2 story-h2">Your real packaging stays <em class="serif-em">untouched</em> in every frame.</h2>
+                <p class="story-p">
+                  We isolate your exact product, texture, and label from a single everyday snapshot—then engineer
+                  cinematic lighting, atmospheric motion, and depth around it without warping what customers buy.
+                </p>
+              </article>
+
+              <article class="story-step" data-step="2">
+                <span class="mono ac-lt">Beat 03 · Broadcast Velocity</span>
+                <h2 class="h2 story-h2">One photo in.<br />Three <em class="serif-em">tested</em> ad hooks out in 48h.</h2>
+                <p class="story-p">
+                  Every pack ships colour-graded, sound-directed for your audience (editorial English, bilingual Urdu,
+                  or pure culinary ASMR), and formatted across 9:16, 4:5, and 1:1 placements.
+                </p>
+              </article>
+            </div>
+
+            <div class="story-dots" role="tablist" aria-label="Story stage indicator">
+              <span class="story-dot is-active" data-dot="0">01 · Input</span>
+              <span class="story-dot" data-dot="1">02 · Lock</span>
+              <span class="story-dot" data-dot="2">03 · Broadcast</span>
+            </div>
           </div>
-          <span class="mono">9:16 Story · 4:5 Feed · 1:1 Square</span>
-        </div>
-        <div class="statics-3">
-          <div>
-            <img src="assets/images/jarful_achar_co_story_9x16.jpg?v=3" alt="9:16 Story static ad" loading="lazy" />
-            <span class="mono" style="display:block;margin-top:8px;">01 · Story &amp; Reel (1080×1920)</span>
-          </div>
-          <div>
-            <img src="assets/images/jarful_achar_co_feed_4x5.jpg?v=3" alt="4:5 Feed static ad" loading="lazy" />
-            <span class="mono" style="display:block;margin-top:8px;">02 · Meta Feed (1080×1350)</span>
-          </div>
-          <div>
-            <img src="assets/images/jarful_achar_co_square_1x1.jpg?v=3" alt="1:1 Square static ad" loading="lazy" />
-            <span class="mono" style="display:block;margin-top:8px;">03 · Catalog Square (1080×1080)</span>
+
+          <!-- Right: Scroll-Scrubbed Aperture Stage -->
+          <div class="story-stage">
+            <!-- Background Supporting Parallax Ghost Frame -->
+            <div class="story-ghost story-ghost--top" id="storyGhostTop" aria-hidden="true">
+              <img src="assets/images/04_jarful_story_urdu_20s.jpg?v=4" alt="" loading="lazy" />
+            </div>
+            <div class="story-ghost story-ghost--bot" id="storyGhostBot" aria-hidden="true">
+              <img src="assets/images/09_ember_menu_board_15s.jpg?v=4" alt="" loading="lazy" />
+            </div>
+
+            <!-- Main Scrubbed Transformation Viewport -->
+            <div class="story-aperture" id="storyAperture">
+              <img class="story-img story-img--after" id="storyImgAfter"
+                src="assets/images/compare_after_studio.jpg?v=3"
+                alt="Broadcast studio graded product frame" loading="lazy" />
+              <div class="story-wipe" id="storyWipe">
+                <img class="story-img story-img--before"
+                  src="assets/images/compare_before_phone.jpg?v=3"
+                  alt="Original smartphone counter photo" loading="lazy" />
+              </div>
+              <div class="story-seam" id="storySeam" aria-hidden="true"></div>
+              <span class="mono story-tag story-tag--l">RAW PHONE INPUT</span>
+              <span class="mono story-tag story-tag--r">BROADCAST STUDIO CUT</span>
+            </div>
+
+            <!-- Floating Readout Pill -->
+            <div class="story-readout" id="storyReadout" aria-live="polite">
+              <span class="spec-dot"></span>
+              <span class="mono" id="storyReadoutTxt" style="color:#F1EFF8;">STAGE 01 · ORIGINAL COUNTER SNAPSHOT</span>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ═══════════════════════════════════════════════════════════════
-         02 · INTERACTIVE PROOF LAB — Optical Wipe & 3-Hook Split Console
+         SCENE 03 · HORIZONTAL SCROLL DIRECTOR'S REEL + ARCHIVE (#work)
+         Vertical scroll drives horizontal cinema showcase on desktop
          ═══════════════════════════════════════════════════════════════ -->
-    <section class="sec wrap" id="lab">
+    <section class="sec work-section" id="work" aria-label="Selected commercial work">
+      <div class="wrap">
+        <div class="rule ac anim-rule"></div>
+        <div class="eyebrow" style="margin-top:24px;">
+          <span class="mono idx">02</span>
+          <span class="mono">Selected Work — Commercial Showcase</span>
+        </div>
+
+        <div class="shelf-head">
+          <div>
+            <h2 class="h2 ur-t reveal-up" data-i18n="work_h2">Nine commercial pieces. Built from static photos.</h2>
+            <p class="body reveal-up" style="margin-top:12px;">Produced entirely in-house across bakery, packaged D2C,
+              and specialty hospitality—showing the exact craft, voice direction, and ad formats your brand receives.</p>
+          </div>
+          <div class="reel-status mono">
+            <span>DIRECTOR'S REEL · 06 FLAGSHIP CUTS</span>
+            <div class="reel-track-bar" aria-hidden="true"><span id="reelProg"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Horizontal Scroll-Driven Cinema Track (Pinned on Desktop, Native Swipe on Mobile) -->
+      <div class="hscroll-wrap" id="hscrollWrap">
+        <div class="hscroll-track" id="hscrollTrack">
+          <article class="reel-card" data-cur="PLAY"
+            onclick="openLightbox('assets/videos/00_tanzanite_showreel_45s.mp4?v=3', '00 · Tanzanite Studio Showreel (45s) · Sound On')">
+            <div class="reel-card__media">
+              <video class="hover-vid" src="assets/videos/00_tanzanite_showreel_45s.mp4?v=3"
+                poster="assets/images/poster_showreel.jpg?v=4" muted loop playsinline preload="metadata"></video>
+              <div class="media-top"><span class="pill-dark">00 · Showreel</span><span class="pill-dark">0:45</span></div>
+            </div>
+            <div class="reel-card__meta">
+              <span class="mono ac">Studio Anthology · Sound On</span>
+              <h3>45-Second Commercial Showreel</h3>
+            </div>
+          </article>
+
+          <article class="reel-card" data-cur="PLAY"
+            onclick="openLightbox('assets/videos/01_crumbsmith_hero_15s.mp4?v=3', '01 · Crumbsmith Bakehouse — Belgian Couverture Hero')">
+            <div class="reel-card__media">
+              <video class="hover-vid" src="assets/videos/01_crumbsmith_hero_15s.mp4?v=3"
+                poster="assets/images/01_crumbsmith_hero_15s.jpg?v=4" muted loop playsinline preload="none"></video>
+              <div class="media-top"><span class="pill-dark">01 · Hero Film</span><span class="pill-dark">0:15</span></div>
+            </div>
+            <div class="reel-card__meta">
+              <span class="mono ac">Bakery · Editorial English VO</span>
+              <h3>Crumbsmith — Dark Belgian Couverture</h3>
+            </div>
+          </article>
+
+          <article class="reel-card" data-cur="PLAY"
+            onclick="openLightbox('assets/videos/04_jarful_story_urdu_20s.mp4?v=3', '04 · Jarful Achar Co. — Sun-Cured Heritage Story')">
+            <div class="reel-card__media">
+              <video class="hover-vid" src="assets/videos/04_jarful_story_urdu_20s.mp4?v=3"
+                poster="assets/images/04_jarful_story_urdu_20s.jpg?v=4" muted loop playsinline preload="none"></video>
+              <div class="media-top"><span class="pill-dark">04 · Heritage Story</span><span class="pill-dark">0:20</span></div>
+            </div>
+            <div class="reel-card__meta">
+              <span class="mono ac">Packaged D2C · Bilingual Titles</span>
+              <h3>Jarful Achar — Sun-Cured Heritage</h3>
+            </div>
+          </article>
+
+          <article class="reel-card" data-cur="PLAY"
+            onclick="openLightbox('assets/videos/08_ember_winter_cinematic_15s.mp4?v=3', '08 · Ember &amp; Elaichi F-7 — Margalla Winter Nocturne')">
+            <div class="reel-card__media">
+              <video class="hover-vid" src="assets/videos/08_ember_winter_cinematic_15s.mp4?v=3"
+                poster="assets/images/08_ember_winter_cinematic_15s.jpg?v=4" muted loop playsinline preload="none"></video>
+              <div class="media-top"><span class="pill-dark">08 · Cinema Mood</span><span class="pill-dark">0:15</span></div>
+            </div>
+            <div class="reel-card__meta">
+              <span class="mono ac">Specialty Café · Nocturnal Lounge</span>
+              <h3>Ember &amp; Elaichi — Margalla Dusk</h3>
+            </div>
+          </article>
+
+          <article class="reel-card" data-cur="PLAY"
+            onclick="openLightbox('assets/videos/09_ember_menu_board_15s.mp4?v=3', '09 · Ember &amp; Elaichi — Architectural Menu Display')">
+            <div class="reel-card__media">
+              <video class="hover-vid" src="assets/videos/09_ember_menu_board_15s.mp4?v=3"
+                poster="assets/images/09_ember_menu_board_15s.jpg?v=4" muted loop playsinline preload="none"></video>
+              <div class="media-top"><span class="pill-dark">09 · Motion Menu</span><span class="pill-dark">0:15</span></div>
+            </div>
+            <div class="reel-card__meta">
+              <span class="mono ac">Café Display · Frosted Typography</span>
+              <h3>Ember &amp; Elaichi — Winter Evening Menu</h3>
+            </div>
+          </article>
+
+          <article class="reel-card" data-cur="PLAY"
+            onclick="openLightbox('assets/videos/02_crumbsmith_before_after_10s.mp4?v=3', '02 · Crumbsmith — Counter Snapshot to Cinema Reel Wipe')">
+            <div class="reel-card__media">
+              <video class="hover-vid" src="assets/videos/02_crumbsmith_before_after_10s.mp4?v=3"
+                poster="assets/images/02_crumbsmith_before_after_10s.jpg?v=4" muted loop playsinline preload="none"></video>
+              <div class="media-top"><span class="pill-dark">02 · Input → Ad</span><span class="pill-dark">0:10</span></div>
+            </div>
+            <div class="reel-card__meta">
+              <span class="mono ac">Transformation · Optical Wipe</span>
+              <h3>Plain Counter Snapshot → Studio Reel</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Full Interactive Filterable Catalog (All 9 Pieces) -->
+      <div class="wrap archive-band">
+        <div class="shelf-head" style="margin-bottom:24px;">
+          <div>
+            <span class="mono ac">Complete Studio Catalog</span>
+            <h3 class="h3" style="margin-top:4px;">Filter by vertical &amp; preview with sound.</h3>
+          </div>
+          <div class="seg-bar" role="tablist" aria-label="Filter portfolio">
+            <button type="button" class="seg-btn active" onclick="filterShelf('featured', this)">Featured · 06</button>
+            <button type="button" class="seg-btn" onclick="filterShelf('all', this)">All · 09</button>
+            <button type="button" class="seg-btn" onclick="filterShelf('bakery', this)">Bakery</button>
+            <button type="button" class="seg-btn" onclick="filterShelf('packaged', this)">Packaged D2C</button>
+            <button type="button" class="seg-btn" onclick="filterShelf('cafe', this)">Specialty Café</button>
+          </div>
+        </div>
+
+        <div class="work-grid" id="workGrid">
+          <!-- 01 -->
+          <article class="work-card" data-cat="bakery featured">
+            <div class="work-media" data-cur="PLAY"
+              onclick="openLightbox('assets/videos/01_crumbsmith_hero_15s.mp4?v=3', '01 · Crumbsmith Bakehouse — Belgian Couverture Hero')">
+              <video class="loop-vid" src="assets/videos/01_crumbsmith_hero_15s.mp4?v=3"
+                poster="assets/images/01_crumbsmith_hero_15s.jpg?v=3" muted loop playsinline preload="none"
+                onmouseover="this.play().catch(()=>{})" onmouseout="if(this.muted)this.pause()"></video>
+              <div class="media-top"><span class="pill-dark">01 · Hero Film</span><span class="pill-dark">0:15</span></div>
+              <button type="button" class="media-sound-btn"
+                onclick="event.stopPropagation();toggleInlineSound(this)">Sound on</button>
+            </div>
+            <div class="work-info">
+              <span class="mono ac">Bakery · Hero Launch · Editorial English VO</span>
+              <h3>Crumbsmith — Dark Belgian Couverture</h3>
+              <p>Rack-focus macro opening, filmic halation grade, frosted PKR 1,200 pill, and warm studio English narration.</p>
+            </div>
+          </article>
+
+          <!-- 02 -->
+          <article class="work-card" data-cat="bakery featured">
+            <div class="work-media" data-cur="PLAY"
+              onclick="openLightbox('assets/videos/02_crumbsmith_before_after_10s.mp4?v=3', '02 · Plain Counter Photo to Cinema Reel')">
+              <video class="loop-vid" src="assets/videos/02_crumbsmith_before_after_10s.mp4?v=3"
+                poster="assets/images/02_crumbsmith_before_after_10s.jpg?v=3" muted loop playsinline preload="none"
+                onmouseover="this.play().catch(()=>{})" onmouseout="if(this.muted)this.pause()"></video>
+              <div class="media-top"><span class="pill-dark">02 · Before → After</span><span class="pill-dark">0:10</span></div>
+              <button type="button" class="media-sound-btn"
+                onclick="event.stopPropagation();toggleInlineSound(this)">Sound on</button>
+            </div>
+            <div class="work-info">
+              <span class="mono ac">Transformation · Pure Neo-Soul Groove</span>
+              <h3>Plain Kitchen Snapshot → Studio Reel</h3>
+              <p>Optical wipe proving we start directly from an ordinary smartphone photo on your kitchen counter.</p>
+            </div>
+          </article>
+
+          <!-- 04 -->
+          <article class="work-card" data-cat="packaged featured">
+            <div class="work-media" data-cur="PLAY"
+              onclick="openLightbox('assets/videos/04_jarful_story_urdu_20s.mp4?v=3', '04 · Jarful Achar Co. — Sun-Cured Heritage Film')">
+              <video class="loop-vid" src="assets/videos/04_jarful_story_urdu_20s.mp4?v=3"
+                poster="assets/images/04_jarful_story_urdu_20s.jpg?v=3" muted loop playsinline preload="none"
+                onmouseover="this.play().catch(()=>{})" onmouseout="if(this.muted)this.pause()"></video>
+              <div class="media-top"><span class="pill-dark">04 · Heritage Story</span><span class="pill-dark">0:20</span></div>
+              <button type="button" class="media-sound-btn"
+                onclick="event.stopPropagation();toggleInlineSound(this)">Sound on</button>
+            </div>
+            <div class="work-info">
+              <span class="mono ac">Packaged D2C · Bilingual Titles + Warm VO</span>
+              <h3>Jarful Achar Co. — Sun-Cured Heritage</h3>
+              <p>Poetic Roman-Urdu super-titles paired with warm human storytelling, whole spices, and real jar lock.</p>
+            </div>
+          </article>
+
+          <!-- 06 -->
+          <article class="work-card" data-cat="packaged featured">
+            <div class="work-media" data-cur="PLAY"
+              onclick="openLightbox('assets/videos/06_jarful_ad_creative_set_15s.mp4?v=3', '06 · Jarful Achar — Meta Paid Social Ad Set')">
+              <video class="loop-vid" src="assets/videos/06_jarful_ad_creative_set_15s.mp4?v=3"
+                poster="assets/images/06_jarful_ad_creative_set_15s.jpg?v=3" muted loop playsinline preload="none"
+                onmouseover="this.play().catch(()=>{})" onmouseout="if(this.muted)this.pause()"></video>
+              <div class="media-top"><span class="pill-dark">06 · Meta Ad Set</span><span class="pill-dark">0:15</span></div>
+              <button type="button" class="media-sound-btn"
+                onclick="event.stopPropagation();toggleInlineSound(this)">Sound on</button>
+            </div>
+            <div class="work-info">
+              <span class="mono ac">Performance Ad · Video + 3 Static Ratios</span>
+              <h3>Jarful Achar — Tasting Duo Conversion Ad</h3>
+              <p>Built for Meta &amp; TikTok ROAS: meal-upgrade hook, preservative-free proof, and PKR 1,750 duo offer.</p>
+            </div>
+          </article>
+
+          <!-- 08 -->
+          <article class="work-card" data-cat="cafe featured">
+            <div class="work-media" data-cur="PLAY"
+              onclick="openLightbox('assets/videos/08_ember_winter_cinematic_15s.mp4?v=3', '08 · Ember &amp; Elaichi F-7 — Margalla Winter Nocturne')">
+              <video class="loop-vid" src="assets/videos/08_ember_winter_cinematic_15s.mp4?v=3"
+                poster="assets/images/08_ember_winter_cinematic_15s.jpg?v=3" muted loop playsinline preload="none"
+                onmouseover="this.play().catch(()=>{})" onmouseout="if(this.muted)this.pause()"></video>
+              <div class="media-top"><span class="pill-dark">08 · Cinema Mood</span><span class="pill-dark">0:15</span></div>
+              <button type="button" class="media-sound-btn"
+                onclick="event.stopPropagation();toggleInlineSound(this)">Sound on</button>
+            </div>
+            <div class="work-info">
+              <span class="mono ac">Specialty Café · Nocturnal Lounge + VO</span>
+              <h3>Ember &amp; Elaichi — Margalla Dusk</h3>
+              <p>Teal-and-amber winter grading, green cardamom macro, nocturnal lounge groove, and terrace narration.</p>
+            </div>
+          </article>
+
+          <!-- 09 -->
+          <article class="work-card" data-cat="cafe featured">
+            <div class="work-media" data-cur="PLAY"
+              onclick="openLightbox('assets/videos/09_ember_menu_board_15s.mp4?v=3', '09 · Ember &amp; Elaichi — Architectural Café Menu Screen')">
+              <video class="loop-vid" src="assets/videos/09_ember_menu_board_15s.mp4?v=3"
+                poster="assets/images/09_ember_menu_board_15s.jpg?v=3" muted loop playsinline preload="none"
+                onmouseover="this.play().catch(()=>{})" onmouseout="if(this.muted)this.pause()"></video>
+              <div class="media-top"><span class="pill-dark">09 · Motion Menu</span><span class="pill-dark">0:15</span></div>
+              <button type="button" class="media-sound-btn"
+                onclick="event.stopPropagation();toggleInlineSound(this)">Sound on</button>
+            </div>
+            <div class="work-info">
+              <span class="mono ac">Café Display · Frosted Glass Typography</span>
+              <h3>Ember &amp; Elaichi — Winter Evening Menu</h3>
+              <p>Razor-sharp animated menu board over live atmospheric video for café screens and Instagram Stories.</p>
+            </div>
+          </article>
+
+          <!-- 03 -->
+          <article class="work-card" data-cat="bakery" hidden>
+            <div class="work-media" data-cur="PLAY"
+              onclick="openLightbox('assets/videos/03_crumbsmith_deal_10s.mp4?v=3', '03 · Crumbsmith — Friday Double-Box Drop')">
+              <video src="assets/videos/03_crumbsmith_deal_10s.mp4?v=3"
+                poster="assets/images/03_crumbsmith_deal_10s.jpg?v=3" muted loop playsinline preload="none"
+                onmouseover="this.play().catch(()=>{})" onmouseout="if(this.muted)this.pause()"></video>
+              <div class="media-top"><span class="pill-dark">03 · Promo Drop</span><span class="pill-dark">0:10</span></div>
+              <button type="button" class="media-sound-btn"
+                onclick="event.stopPropagation();toggleInlineSound(this)">Sound on</button>
+            </div>
+            <div class="work-info">
+              <span class="mono ac">Bakery · Weekly Offer · D2C VO</span>
+              <h3>Crumbsmith — Weekend Batch Ritual</h3>
+              <p>Fast promotional pacing designed to sell out weekend drops while preserving luxury brand feel.</p>
+            </div>
+          </article>
+
+          <!-- 05 -->
+          <article class="work-card" data-cat="packaged" hidden>
+            <div class="work-media" data-cur="PLAY"
+              onclick="openLightbox('assets/videos/05_jarful_packshot_label_12s.mp4?v=3', '05 · Jarful Achar — Zero-Distortion SKU Packshot')">
+              <video src="assets/videos/05_jarful_packshot_label_12s.mp4?v=3"
+                poster="assets/images/05_jarful_packshot_label_12s.jpg?v=3" muted loop playsinline preload="none"
+                onmouseover="this.play().catch(()=>{})" onmouseout="if(this.muted)this.pause()"></video>
+              <div class="media-top"><span class="pill-dark">05 · SKU Packshot</span><span class="pill-dark">0:12</span></div>
+              <button type="button" class="media-sound-btn"
+                onclick="event.stopPropagation();toggleInlineSound(this)">Sound on</button>
+            </div>
+            <div class="work-info">
+              <span class="mono ac">Shopify &amp; Daraz · 100% Real Label</span>
+              <h3>Jarful Achar — Gallery Packshot Lock</h3>
+              <p>Studio relighting around your real container—built for e-commerce listings with zero label warp.</p>
+            </div>
+          </article>
+
+          <!-- 07 -->
+          <article class="work-card" data-cat="cafe" hidden>
+            <div class="work-media" data-cur="PLAY"
+              onclick="openLightbox('assets/videos/07_ember_3hooks_test_10s.mp4?v=3', '07 · Ember &amp; Elaichi — 3-Hook Split Test')">
+              <video src="assets/videos/07_ember_3hooks_test_10s.mp4?v=3"
+                poster="assets/images/07_ember_3hooks_test_10s.jpg?v=3" muted loop playsinline preload="none"
+                onmouseover="this.play().catch(()=>{})" onmouseout="if(this.muted)this.pause()"></video>
+              <div class="media-top"><span class="pill-dark">07 · 3× Hook Pack</span><span class="pill-dark">0:10</span></div>
+              <button type="button" class="media-sound-btn"
+                onclick="event.stopPropagation();toggleInlineSound(this)">Sound on</button>
+            </div>
+            <div class="work-info">
+              <span class="mono ac">Creative Optimization · 3 Openings</span>
+              <h3>Ember &amp; Elaichi — Multi-Hook Variant</h3>
+              <p>Ships with Curiosity Debate, Pure ASMR, and PKR 199 Value openings from a single brief.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Multi-Ratio Meta Static Ad Shelf (3-Plane Staggered Vertical Parallax) -->
+        <div class="statics-band">
+          <div class="rule anim-rule"></div>
+          <div class="statics-head">
+            <div>
+              <span class="mono ac">Included in Pilots &amp; Ad Creative Sets</span>
+              <h3 class="h3" style="margin-top:4px;">Matching static ad frames in all three Meta placements.</h3>
+            </div>
+            <span class="mono">9:16 Story · 4:5 Feed · 1:1 Square</span>
+          </div>
+          <div class="statics-3">
+            <div class="static-tile" data-parallax-y="26">
+              <div class="static-tile__frame">
+                <img src="assets/images/jarful_achar_co_story_9x16.jpg?v=3" alt="9:16 Story static ad" loading="lazy" />
+              </div>
+              <span class="mono" style="display:block;margin-top:10px;">01 · Story &amp; Reel (1080×1920)</span>
+            </div>
+            <div class="static-tile" data-parallax-y="-18">
+              <div class="static-tile__frame">
+                <img src="assets/images/jarful_achar_co_feed_4x5.jpg?v=3" alt="4:5 Feed static ad" loading="lazy" />
+              </div>
+              <span class="mono" style="display:block;margin-top:10px;">02 · Meta Feed (1080×1350)</span>
+            </div>
+            <div class="static-tile" data-parallax-y="34">
+              <div class="static-tile__frame">
+                <img src="assets/images/jarful_achar_co_square_1x1.jpg?v=3" alt="1:1 Square static ad" loading="lazy" />
+              </div>
+              <span class="mono" style="display:block;margin-top:10px;">03 · Catalog Square (1080×1080)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         SCENE 04 · INTERACTIVE PROOF LAB — Optical Wipe & 3-Hook Switcher
+         ═══════════════════════════════════════════════════════════════ -->
+    <section class="sec wrap" id="lab" aria-label="Interactive proof lab">
       <div class="rule ac anim-rule"></div>
       <div class="eyebrow" style="margin-top:24px;">
-        <span class="mono idx">02</span>
-        <span class="mono">Proof Lab — inspect the transformation</span>
+        <span class="mono idx">03</span>
+        <span class="mono">Proof Lab — Inspect the Craft Hands-On</span>
       </div>
 
       <div class="grid">
-        <div class="lab-col-l">
-          <div class="lab-surface">
+        <div class="lab-col-l" data-parallax-y="18">
+          <div class="lab-surface reveal-up">
             <span class="mono ac">Input vs. Output · Drag Handle</span>
             <h3 class="h3" style="margin-top:6px;">One counter photo → Broadcast grade.</h3>
             <p class="body" style="margin-top:8px;">Drag across the frame. Your real product geometry never mutates; our
               compositing builds warm tungsten rim-light, halation, and optical depth.</p>
 
             <div class="ba-frame" id="baSlider" data-cur="DRAG">
-              <img src="assets/images/compare_after_studio.jpg?v=3" alt="After studio grade" />
+              <img src="assets/images/compare_after_studio.jpg?v=3" alt="After studio grade" loading="lazy" />
               <div class="ba-clip" id="baBeforeWrap">
-                <img src="assets/images/compare_before_phone.jpg?v=3" id="baBeforeImg" alt="Before phone snapshot" />
+                <img src="assets/images/compare_before_phone.jpg?v=3" id="baBeforeImg" alt="Before phone snapshot"
+                  loading="lazy" />
               </div>
               <span class="mono ba-lbl l">Phone input</span>
               <span class="mono ba-lbl r">Studio output</span>
@@ -495,8 +695,8 @@
           </div>
         </div>
 
-        <div class="lab-col-r">
-          <div class="lab-surface">
+        <div class="lab-col-r" data-parallax-y="-18">
+          <div class="lab-surface reveal-up">
             <span class="mono ac">Creative Optimization · Live Switcher</span>
             <h3 class="h3" style="margin-top:6px;">One brief. Three testable hooks.</h3>
             <p class="body" style="margin-top:8px;">Winning the first two seconds drives ROAS. Switch hooks below and
@@ -528,7 +728,7 @@
                   Question (Editorial English VO)</p>
 
                 <div style="display:flex;justify-content:space-between;" class="mono">
-                  <span>Benchmark 3-sec hold</span>
+                  <span>Illustrative 3-sec hold</span>
                   <span class="fg" id="hookHoldNum">46%</span>
                 </div>
                 <div class="meter-line">
@@ -547,130 +747,135 @@
     </section>
 
     <!-- ═══════════════════════════════════════════════════════════════
-         03 · METHOD — Four Commercial Standards + Scroll-Synced Workflow
+         SCENE 05 · STICKY METHOD + SCROLL-SCRUBBED WORKFLOW SVG (#method)
          ═══════════════════════════════════════════════════════════════ -->
-    <section class="sec wrap" id="method">
+    <section class="sec wrap" id="method" aria-label="Production method">
       <div class="rule ac anim-rule"></div>
       <div class="eyebrow" style="margin-top:24px;">
-        <span class="mono idx">03</span>
-        <span class="mono">Method — how every film is crafted</span>
+        <span class="mono idx">04</span>
+        <span class="mono">Method — How Every Film Is Crafted</span>
       </div>
 
-      <div class="grid" style="margin-bottom:32px;">
-        <div class="method-head-l">
-          <h2 class="h2 ur-t" data-i18n="method_h2">Four standards we hold to on every job, so nothing reads as generic.
-          </h2>
+      <div class="method-split">
+        <!-- Sticky Left Editorial Thesis -->
+        <div class="method-sticky">
+          <span class="mono ac" id="methodCounter">STANDARD 01 / 04</span>
+          <h2 class="h2 ur-t" style="margin-top:10px;" data-i18n="method_h2">Four standards we hold to on every job, so
+            nothing reads as <em class="serif-em">generic</em>.</h2>
+          <p class="body" style="margin-top:16px;">Directed by commercial editors and built around precision product
+            lock—every frame is art-directed, sound-designed, and quality-checked for broadcast polish before delivery.
+          </p>
+          <a class="btn-outline" href="#free-idea" style="margin-top:24px;width:fit-content;">Request a custom concept →</a>
         </div>
-        <div class="method-head-r">
-          <p class="body">Directed by commercial editors and built around precision product lock—every frame is
-            art-directed, sound-designed, and quality-checked for broadcast polish before delivery.</p>
+
+        <!-- Scrolling Right Editorial Pillars -->
+        <div class="method-list">
+          <article class="method-card reveal-up" data-method-step="01 / 04">
+            <div class="rule anim-rule"></div>
+            <div class="method-card__inner">
+              <div class="method-card__top">
+                <span class="mono fg method-num">01</span>
+                <span class="mono ac">True-to-SKU</span>
+              </div>
+              <h3 class="h3">Product truth</h3>
+              <p class="body">Every campaign starts with precision studio extraction of your real container, pastry, or
+                cup. We build the scene, steam, and tungsten lighting around it—never redrawing your label or changing
+                what customers receive.</p>
+            </div>
+          </article>
+
+          <article class="method-card reveal-up" data-method-step="02 / 04">
+            <div class="rule anim-rule"></div>
+            <div class="method-card__inner">
+              <div class="method-card__top">
+                <span class="mono fg method-num">02</span>
+                <span class="mono ac">Sonic Direction</span>
+              </div>
+              <h3 class="h3">Brand-matched sound</h3>
+              <p class="body">We script, storyboard, and calibrate audio to your clientele before production begins:
+                velvety English editorial narration or pure culinary ASMR for upscale urban brands, and poetic bilingual
+                direction for heritage D2C.</p>
+            </div>
+          </article>
+
+          <article class="method-card reveal-up" data-method-step="03 / 04">
+            <div class="rule anim-rule"></div>
+            <div class="method-card__inner">
+              <div class="method-card__top">
+                <span class="mono fg method-num">03</span>
+                <span class="mono ac">Studio QA</span>
+              </div>
+              <h3 class="h3">Multi-take creative QA</h3>
+              <p class="body">Every shot is generated across multiple director takes and reviewed frame-by-frame for
+                realistic physics, lighting continuity, and clean safe-zone typography—so only broadcast-ready cuts
+                reach your ad account.</p>
+            </div>
+          </article>
+
+          <article class="method-card reveal-up" data-method-step="04 / 04">
+            <div class="rule anim-rule"></div>
+            <div class="method-card__inner">
+              <div class="method-card__top">
+                <span class="mono fg method-num">04</span>
+                <span class="mono ac">48h Delivery</span>
+              </div>
+              <h3 class="h3">Calendar velocity</h3>
+              <p class="body">A rewrite is a fast re-edit, not a reshoot. One brief outputs 9:16 Reels, 4:5 Meta feed
+                ads, and 1:1 catalog creatives in 48 hours—turning a week-long studio shoot into a three-minute upload.
+              </p>
+            </div>
+          </article>
         </div>
       </div>
 
-      <!-- Numbered Editorial Rows -->
-      <div class="rule anim-rule"></div>
-      <div class="grid method-row">
-        <div class="method-idx"><span class="mono fg">01</span></div>
-        <div class="method-title">
-          <h3 class="h3">Product truth</h3>
-        </div>
-        <div class="method-copy">
-          <p class="body">Every campaign starts with precision studio extraction of your real container, pastry, or cup.
-            We build the scene, steam, and tungsten lighting around it—never redrawing your label or changing what
-            customers receive.</p>
-        </div>
-        <div class="method-tag"><span class="mono">True-to-SKU</span></div>
-      </div>
-
-      <div class="rule anim-rule"></div>
-      <div class="grid method-row">
-        <div class="method-idx"><span class="mono fg">02</span></div>
-        <div class="method-title">
-          <h3 class="h3">Brand-matched sound</h3>
-        </div>
-        <div class="method-copy">
-          <p class="body">We script, storyboard, and calibrate audio to your clientele before production begins: velvety
-            English editorial narration or pure culinary ASMR for upscale urban brands, and poetic bilingual direction
-            for heritage D2C.</p>
-        </div>
-        <div class="method-tag"><span class="mono">Sonic Direction</span></div>
-      </div>
-
-      <div class="rule anim-rule"></div>
-      <div class="grid method-row">
-        <div class="method-idx"><span class="mono fg">03</span></div>
-        <div class="method-title">
-          <h3 class="h3">Multi-take creative QA</h3>
-        </div>
-        <div class="method-copy">
-          <p class="body">Every shot is generated across multiple director takes and reviewed frame-by-frame for
-            realistic physics, lighting continuity, and clean safe-zone typography—so only broadcast-ready cuts reach
-            your ad account.</p>
-        </div>
-        <div class="method-tag"><span class="mono">Studio QA</span></div>
-      </div>
-
-      <div class="rule anim-rule"></div>
-      <div class="grid method-row">
-        <div class="method-idx"><span class="mono fg">04</span></div>
-        <div class="method-title">
-          <h3 class="h3">Calendar velocity</h3>
-        </div>
-        <div class="method-copy">
-          <p class="body">A rewrite is a fast re-edit, not a reshoot. One brief outputs 9:16 Reels, 4:5 Meta feed ads,
-            and 1:1 catalog creatives in 48 hours—turning a week-long studio shoot into a three-minute upload.</p>
-        </div>
-        <div class="method-tag"><span class="mono">48h Delivery</span></div>
-      </div>
-
-      <!-- Scroll-Drawn SVG Workflow -->
-      <div class="svg-frame">
-        <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:16px;">
+      <!-- Scroll-Scrubbed SVG Production Workflow -->
+      <div class="svg-frame" id="workflowFrame">
+        <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:18px;">
           <span class="mono fg">Production Workflow · Brief to Broadcast</span>
           <span class="mono">3 Creative Reviews · Zero Unchecked Frames</span>
         </div>
-        <svg id="pipeSvg" viewBox="0 0 1080 120" width="100%" style="display:block;overflow:visible;"
+        <svg id="pipeSvg" viewBox="0 0 1080 124" width="100%" style="display:block;overflow:visible;"
           aria-label="Production workflow diagram">
-          <path d="M 70 60 C 210 10, 270 110, 390 60 C 510 10, 570 110, 690 60 C 810 10, 880 110, 1010 60"
+          <path d="M 76 62 C 210 12, 270 112, 392 62 C 512 12, 572 112, 692 62 C 812 12, 882 112, 1002 62"
             stroke="var(--line)" stroke-width="2" fill="none" />
-          <path id="pipePath" d="M 70 60 C 210 10, 270 110, 390 60 C 510 10, 570 110, 690 60 C 810 10, 880 110, 1010 60"
-            stroke="var(--violet)" stroke-width="2.5" fill="none" />
-          <circle id="pipeOrb" r="5.5" fill="var(--violet)" />
+          <path id="pipePath" d="M 76 62 C 210 12, 270 112, 392 62 C 512 12, 572 112, 692 62 C 812 12, 882 112, 1002 62"
+            stroke="var(--violet)" stroke-width="2.6" fill="none" stroke-linecap="round" />
+          <circle id="pipeOrb" cx="76" cy="62" r="6" fill="var(--violet)" />
 
-          <g transform="translate(10, 36)">
-            <rect width="135" height="48" rx="24" fill="var(--bg)" stroke="var(--line-2)" /><text x="67.5" y="29"
-              text-anchor="middle" font-family="Geist Mono" font-size="10.5" fill="var(--fg)">01 PHOTOS IN</text>
+          <g class="pipe-node" data-node="0" transform="translate(10, 38)">
+            <rect width="136" height="48" rx="24" fill="var(--bg)" stroke="var(--line-2)" />
+            <text x="68" y="29" text-anchor="middle" font-family="Geist Mono" font-size="10.5" fill="var(--fg)">01 PHOTOS IN</text>
           </g>
-          <g transform="translate(315, 36)">
-            <rect width="155" height="48" rx="24" fill="var(--bg)" stroke="var(--violet)" /><text x="77.5" y="29"
-              text-anchor="middle" font-family="Geist Mono" font-size="10.5" fill="var(--fg)">02 SCRIPT &amp; HOOKS</text>
+          <g class="pipe-node" data-node="1" transform="translate(314, 38)">
+            <rect width="156" height="48" rx="24" fill="var(--bg)" stroke="var(--line-2)" />
+            <text x="78" y="29" text-anchor="middle" font-family="Geist Mono" font-size="10.5" fill="var(--fg)">02 SCRIPT &amp; HOOKS</text>
           </g>
-          <g transform="translate(610, 36)">
-            <rect width="165" height="48" rx="24" fill="var(--bg)" stroke="var(--line-2)" /><text x="82.5" y="29"
-              text-anchor="middle" font-family="Geist Mono" font-size="10.5" fill="var(--fg)">03 MOTION &amp; AUDIO</text>
+          <g class="pipe-node" data-node="2" transform="translate(608, 38)">
+            <rect width="168" height="48" rx="24" fill="var(--bg)" stroke="var(--line-2)" />
+            <text x="84" y="29" text-anchor="middle" font-family="Geist Mono" font-size="10.5" fill="var(--fg)">03 MOTION &amp; AUDIO</text>
           </g>
-          <g transform="translate(930, 36)">
-            <rect width="140" height="48" rx="24" fill="var(--violet)" /><text x="70" y="29" text-anchor="middle"
-              font-family="Geist Mono" font-size="10.5" fill="#FFFFFF">04 48H DELIVERY</text>
+          <g class="pipe-node" data-node="3" transform="translate(930, 38)">
+            <rect width="140" height="48" rx="24" fill="var(--violet)" stroke="var(--violet)" />
+            <text x="70" y="29" text-anchor="middle" font-family="Geist Mono" font-size="10.5" fill="#FFFFFF">04 48H DELIVERY</text>
           </g>
         </svg>
       </div>
     </section>
 
     <!-- ═══════════════════════════════════════════════════════════════
-         04 · PRICING — Pakistan (PKR) & Global (USD)
+         SCENE 06 · PRICING — Pakistan (PKR) & Global (USD)
          ═══════════════════════════════════════════════════════════════ -->
-    <section class="sec wrap" id="pricing">
+    <section class="sec wrap" id="pricing" aria-label="Pricing packages">
       <div class="rule ac anim-rule"></div>
       <div class="eyebrow" style="margin-top:24px;">
-        <span class="mono idx">04</span>
-        <span class="mono">Pricing — clear scope, published rates</span>
+        <span class="mono idx">05</span>
+        <span class="mono">Pricing — Clear Scope, Published Rates</span>
       </div>
 
       <div class="shelf-head">
         <div>
-          <h2 class="h2 ur-t" data-i18n="price_h2">Start with one risk-free Trial Reel. Scale on retainers.</h2>
-          <p class="body" style="margin-top:10px;" id="trialNote">
+          <h2 class="h2 ur-t reveal-up" data-i18n="price_h2">Start with one risk-free Trial Reel. Scale on retainers.</h2>
+          <p class="body reveal-up" style="margin-top:10px;" id="trialNote">
             Not sure yet? Book 1 Trial Reel for <strong>PKR 4,000</strong> (48h). If it doesn't beat your last post,
             your next Reel is free.
           </p>
@@ -688,7 +893,7 @@
 
       <!-- PKR Shelf -->
       <div class="price-grid" id="pkrShelf">
-        <div class="p-card">
+        <div class="p-card reveal-up">
           <div>
             <span class="mono">01 · Remove Risk</span>
             <h3 class="h3" style="margin-top:6px;">Trial Reel</h3>
@@ -704,7 +909,7 @@
           <a class="btn-outline" href="#free-idea" onclick="pickPackage('Trial Reel — PKR 4,000')">Book Trial Reel →</a>
         </div>
 
-        <div class="p-card ac-border">
+        <div class="p-card ac-border reveal-up" data-parallax-y="-16">
           <span class="p-badge mono">Most Popular</span>
           <div>
             <span class="mono ac">02 · Launch Campaign</span>
@@ -722,7 +927,7 @@
             Slot →</a>
         </div>
 
-        <div class="p-card">
+        <div class="p-card reveal-up">
           <div>
             <span class="mono">03 · Monthly Calendar</span>
             <h3 class="h3" style="margin-top:6px;">Starter &amp; Growth</h3>
@@ -796,17 +1001,17 @@
     </section>
 
     <!-- ═══════════════════════════════════════════════════════════════
-         05 · FAQ — Straight Answers
+         FAQ — Straight Answers
          ═══════════════════════════════════════════════════════════════ -->
-    <section class="sec--tight wrap" id="faq">
+    <section class="sec--tight wrap" id="faq" aria-label="Frequently asked questions">
       <div class="rule anim-rule"></div>
       <div class="eyebrow" style="margin-top:24px;">
-        <span class="mono idx">05</span>
-        <span class="mono">FAQ — straight answers</span>
+        <span class="mono idx">06</span>
+        <span class="mono">FAQ — Straight Answers</span>
       </div>
 
       <div class="faq-row open">
-        <button class="faq-btn" type="button" onclick="this.parentElement.classList.toggle('open')">
+        <button class="faq-btn" type="button" aria-expanded="true" onclick="toggleFaq(this)">
           <span>Do you need to visit our café, bakery, or warehouse to film?</span>
           <span class="faq-sym">+</span>
         </button>
@@ -815,7 +1020,7 @@
       </div>
 
       <div class="faq-row">
-        <button class="faq-btn" type="button" onclick="this.parentElement.classList.toggle('open')">
+        <button class="faq-btn" type="button" aria-expanded="false" onclick="toggleFaq(this)">
           <span>Will my product label get distorted or will the voice sound robotic?</span>
           <span class="faq-sym">+</span>
         </button>
@@ -825,7 +1030,7 @@
       </div>
 
       <div class="faq-row">
-        <button class="faq-btn" type="button" onclick="this.parentElement.classList.toggle('open')">
+        <button class="faq-btn" type="button" aria-expanded="false" onclick="toggleFaq(this)">
           <span>How do commercial rights and file ownership work?</span>
           <span class="faq-sym">+</span>
         </button>
@@ -835,7 +1040,7 @@
       </div>
 
       <div class="faq-row">
-        <button class="faq-btn" type="button" onclick="this.parentElement.classList.toggle('open')">
+        <button class="faq-btn" type="button" aria-expanded="false" onclick="toggleFaq(this)">
           <span>How do payments and revisions work?</span>
           <span class="faq-sym">+</span>
         </button>
@@ -846,18 +1051,19 @@
     </section>
 
     <!-- ═══════════════════════════════════════════════════════════════
-         06 · CONTACT & BRIEF PORTAL — Instant Email + WhatsApp Delivery
+         SCENE 07 · CONTACT & BRIEF PORTAL — Dual-Channel Delivery
          ═══════════════════════════════════════════════════════════════ -->
-    <section class="sec wrap" id="free-idea">
+    <section class="sec wrap contact-sec" id="free-idea" aria-label="Start a project">
+      <div class="contact-watermark" data-parallax-x="70" aria-hidden="true">START</div>
       <div class="rule ac anim-rule"></div>
       <div class="eyebrow" style="margin-top:24px;">
-        <span class="mono idx">06</span>
-        <span class="mono">Start with proof — send a brief or one photo</span>
+        <span class="mono idx">07</span>
+        <span class="mono">Start With Proof — Send a Brief or One Photo</span>
       </div>
 
       <div class="grid">
-        <div class="intake-col-l">
-          <h2 class="h2 ur-t" data-i18n="cta_h2">Send one photo. Receive a custom 10-second concept today.</h2>
+        <div class="intake-col-l reveal-up">
+          <h2 class="h2 ur-t" data-i18n="cta_h2">Send one photo. Receive a custom 10-second <em class="serif-em">concept</em> today.</h2>
           <p class="body" style="margin-top:16px;">
             Share a message or attach a single smartphone photo of your product. We will prepare a custom 10-second
             studio concept and send it directly to your WhatsApp before you commit a rupee.
@@ -884,7 +1090,7 @@
           </div>
         </div>
 
-        <div class="intake-col-r">
+        <div class="intake-col-r reveal-up">
           <form class="swiss-form" id="freeIdeaForm"
             action="https://formsubmit.co/ajax/tanzanitestudio.pk@gmail.com" method="POST"
             enctype="multipart/form-data" onsubmit="submitIdeaForm(event)">
@@ -902,7 +1108,7 @@
             </div>
             <div class="f-group">
               <label for="fWa">WhatsApp / Phone *</label>
-              <input id="fWa" name="whatsapp" type="tel" required placeholder="0330 3077077" />
+              <input id="fWa" name="whatsapp" type="tel" required placeholder="+92 300 1234567" />
             </div>
             <div class="f-group">
               <label for="fIg">Instagram / Website / Email</label>
@@ -929,7 +1135,9 @@
 
             <div class="f-group span-2">
               <label for="fPhoto">Product Photo — Optional (JPG / PNG / WebP, max 10 MB)</label>
-              <div class="upload-slot" onclick="document.getElementById('fPhoto').click()">
+              <div class="upload-slot" role="button" tabindex="0"
+                onclick="document.getElementById('fPhoto').click()"
+                onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();document.getElementById('fPhoto').click()}">
                 <input id="fPhoto" name="photo" type="file" accept="image/*" style="display:none;"
                   onchange="showThumb(this)" />
                 <span class="mono fg" id="dropTxt">Click to attach 1 product photo (phone snapshots welcome)</span>
@@ -958,17 +1166,17 @@
     <div class="rule"></div>
     <div class="foot">
       <div>
-        <a class="mark" href="#"><span class="mark__o"></span><span>Tanzanite Studio</span></a>
+        <a class="mark" href="#top"><span class="mark__o"></span><span>Tanzanite Studio</span></a>
         <div class="mono" style="margin-top:10px;">Commercial AI video studio · Real product lock · EN + UR · Islamabad
           &amp; Global</div>
         <div class="mono" style="margin-top:4px;">© 2026 Tanzanite Studio. All rights reserved.</div>
       </div>
       <div class="foot__links mono">
+        <a href="#story">Craft</a>
         <a href="#work">Work</a>
         <a href="#lab">Proof Lab</a>
         <a href="#method">Method</a>
         <a href="#pricing">Pricing</a>
-        <a href="#faq">FAQ</a>
         <a href="tel:+923303077077">0330-3077077</a>
         <a class="arrow"
           href="https://wa.me/923303077077?text=Assalam%20o%20Alaikum%20Tanzanite%20Studio!%20Let's%20discuss%20a%20video%20ad%20for%20our%20brand."
@@ -977,7 +1185,7 @@
     </div>
   </footer>
 
-  <!-- Sleek Floating WhatsApp Desk Button -->
+  <!-- Floating WhatsApp Desk Button -->
   <a class="wa-fab"
     href="https://wa.me/923303077077?text=Assalam%20o%20Alaikum%20Tanzanite%20Studio!%20I'd%20like%20to%20discuss%20a%20video%20ad%20for%20our%20brand."
     target="_blank" rel="noopener" aria-label="Chat on WhatsApp 0330-3077077">
@@ -996,7 +1204,11 @@
     <p class="mono lb__cap" id="lbCap"></p>
   </div>
 
-  <script type="module" src="app.js?v=5"></script>
+  <!-- Self-Hosted Production Motion Libraries (GSAP 3.12 + ScrollTrigger + Lenis) -->
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+  <script src="vendor/lenis.min.js" defer></script>
+  <script type="module" src="app.js?v=7"></script>
 </body>
 
 </html>
