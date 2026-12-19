@@ -170,24 +170,12 @@ export function registerGlobalHandlers() {
     refreshScroll();
   };
 
-  window.switchLabHook = (src, title, pctTxt, pctVal, btn) => {
+  window.switchLabHook = (src, title, btn) => {
     btn.parentElement.querySelectorAll('.seg-btn').forEach((b) => b.classList.remove('active'));
     btn.classList.add('active');
 
     const tEl = document.getElementById('hookLabTitle');
-    const nEl = document.getElementById('hookHoldNum');
-    const meter = document.getElementById('hookMeter');
     if (tEl) tEl.textContent = title;
-    if (nEl) nEl.textContent = pctTxt;
-
-    const gsap = getGsap();
-    if (meter) {
-      if (gsap && !isReducedMotion()) {
-        gsap.to(meter, { width: `${pctVal}%`, duration: 0.45, ease: 'power3.out' });
-      } else {
-        meter.style.width = `${pctVal}%`;
-      }
-    }
 
     const v = document.getElementById('hookLabVideo');
     if (v) {
@@ -322,9 +310,9 @@ export function registerGlobalHandlers() {
       nav_pricing: 'Pricing',
       nav_contact: 'Contact',
       nav_cta: 'Free 10s concept →',
-      hero_lead: 'Broadcast-finish Reels and Meta ad sets produced from your existing product photos in 48 hours. Your real packaging stays untouched in every shot, paired with three tested hooks and zero studio shoots.',
+      hero_lead: 'Broadcast-finish Reels and Meta ad sets produced from your existing product photos in 48 hours. Your real packaging stays untouched in every shot, paired with three different hooks and zero studio shoots.',
       hero_cta_1: 'Get a free 10s concept →',
-      work_h2: 'Nine commercial pieces. Built from static photos.',
+      work_h2: 'Nine concept films. Built from static photos.',
       method_h2: 'Four standards we hold to on every job, so nothing reads as generic.',
       price_h2: 'Start with one risk-free Trial Reel. Scale on retainers.',
       cta_h2: 'Send one photo. Receive a custom 10-second concept today.'
